@@ -55,8 +55,8 @@ export default function SubscriptionTable() {
   return (
     <div className="w-full bg-surface border border-border rounded-card shadow-card flex flex-col overflow-hidden">
       {/* Search Header */}
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 border-b border-divider bg-elevated/40">
-        <div className="flex items-center gap-2 bg-surface border border-border rounded-xl px-3 py-1.5 w-full sm:w-80 shadow-xs">
+      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4 p-4 md:p-5 border-b border-divider bg-elevated/40">
+        <div className="relative flex items-center h-11 w-full sm:w-96 bg-surface border border-border-medium rounded-xl px-3.5 focus-within:border-primary focus-within:ring-2 focus-within:ring-primary/20 transition-all shadow-xs">
           <svg className="w-4 h-4 text-text-muted shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
             <path strokeLinecap="round" strokeLinejoin="round" d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z" />
           </svg>
@@ -65,19 +65,20 @@ export default function SubscriptionTable() {
             placeholder="Search by host, email or plan..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
-            className="bg-transparent border-none outline-none text-text-primary text-xs placeholder:text-text-muted w-full ml-1 font-sans font-semibold"
+            className="!bg-transparent !border-none !outline-none text-text-primary text-xs placeholder:text-text-muted w-full ml-2.5 font-sans font-medium focus:ring-0"
           />
           {search && (
             <button
               onClick={() => setSearch("")}
-              className="text-text-muted hover:text-text-primary text-xs font-bold"
+              className="p-1 rounded-md text-text-muted hover:text-text-primary hover:bg-elevated transition-colors text-xs font-bold"
+              aria-label="Clear search"
             >
               ✕
             </button>
           )}
         </div>
         {isFetching && !isLoading && (
-          <span className="font-sans text-[11px] text-text-brand font-bold animate-pulse">
+          <span className="font-sans text-[11px] text-text-brand font-bold animate-pulse self-end sm:self-center">
             Updating...
           </span>
         )}

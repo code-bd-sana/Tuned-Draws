@@ -35,7 +35,7 @@ export default function DashboardShell({ account, children }: DashboardShellProp
   const subtitle = `${portalName} / ${title}`;
 
   return (
-    <div className="min-h-screen bg-[#14110F] bg-tachometer-grid text-white flex flex-col lg:flex-row w-full overflow-hidden">
+    <div className="wedding-dashboard min-h-screen bg-[#faf7f2] text-[#1a1510] flex flex-col lg:flex-row w-full overflow-hidden selection:bg-[#94632F] selection:text-white">
       
       {/* Desktop Sidebar (hidden on mobile/tablet) */}
       <DashboardSidebar account={account} />
@@ -48,7 +48,7 @@ export default function DashboardShell({ account, children }: DashboardShellProp
       />
 
       {/* Main Content Area - shifts based on sidebar on desktop */}
-      <div className="flex-1 flex flex-col min-w-0 w-full lg:w-[calc(100%-260px)] lg:ml-[260px] min-h-screen relative">
+      <div className="flex-1 flex flex-col min-w-0 w-full lg:w-[calc(100%-260px)] lg:ml-[260px] min-h-screen relative bg-[#faf7f2]">
         
         {/* Shared Topbar */}
         <DashboardTopbar 

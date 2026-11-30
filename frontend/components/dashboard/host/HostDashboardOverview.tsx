@@ -55,7 +55,22 @@ export default function HostDashboardOverview() {
   ];
 
   return (
-    <div className="flex flex-col gap-[20px] w-full max-w-[1660px] mx-auto p-4 sm:p-6 lg:p-8">
+    <div className="flex flex-col gap-[24px] w-full max-w-[1660px] mx-auto p-4 sm:p-6 lg:p-8 animate-fadeIn">
+      {/* Wedding Supplier Banner */}
+      <div className="wedding-dashboard-banner p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 relative overflow-hidden">
+        <div className="flex flex-col gap-2 relative z-10 max-w-2xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#2b221a]/85 border border-[#d4a863]/30 text-[#e6bd7c] text-[10px] font-bold uppercase tracking-[0.2em] w-fit shadow-xs">
+            <span>✨</span> Supplier Host Portal
+          </div>
+          <h1 className="font-serif text-3xl sm:text-4xl text-[#fffaf1] tracking-tight">
+            Wedding Partner Dashboard
+          </h1>
+          <p className="font-sans text-xs sm:text-sm text-[#eee7db]/90 leading-relaxed">
+            Monitor competition ticket volume, track customer participation, and review net earnings in real time.
+          </p>
+        </div>
+      </div>
+
       {/* KPI Grid */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[20px] w-full">
         {kpiStats.map((stat) => (

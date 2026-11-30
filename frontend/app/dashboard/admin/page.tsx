@@ -46,33 +46,36 @@ export default function AdminDashboardPage() {
 
   return (
     <div className="flex flex-col gap-8 p-6 lg:p-8 max-w-[1660px] mx-auto w-full animate-fadeIn">
-      {/* Page Header & Quick Command Bar */}
-      <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-4 pb-2 border-b border-white/5">
-        <div className="flex flex-col gap-1.5">
+      {/* Wedding Admin Banner */}
+      <div className="wedding-dashboard-banner p-6 sm:p-8 flex flex-col xl:flex-row xl:items-center justify-between gap-6 relative overflow-hidden">
+        <div className="flex flex-col gap-2 relative z-10 max-w-2xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#2b221a]/85 border border-[#d4a863]/30 text-[#e6bd7c] text-[10px] font-bold uppercase tracking-[0.2em] w-fit shadow-xs">
+            <span>✨</span> Executive Platform Control
+          </div>
           <div className="flex items-center gap-3">
-            <h1 className="font-heading font-black text-2xl lg:text-3xl text-white uppercase tracking-tight">
-              System Admin Overview
+            <h1 className="font-serif text-3xl sm:text-4xl text-[#fffaf1] tracking-tight">
+              Platform Administration
             </h1>
-            <div className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[11px] font-bold uppercase tracking-wider shadow-[0_0_12px_rgba(16,185,129,0.15)]">
+            <div className="hidden sm:inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-[10px] font-bold uppercase tracking-wider shadow-[0_0_12px_rgba(16,185,129,0.2)]">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
               Live Operational
             </div>
           </div>
-          <p className="font-sans text-xs text-[#B6AA9C]">
-            Real-time platform metrics, merchant verification queue, revenue breakdown, and growth analytics.
+          <p className="font-sans text-xs sm:text-sm text-[#eee7db]/90 leading-relaxed">
+            Real-time competition operations, supplier approval pipeline, ticket assignment, and system finances.
           </p>
         </div>
 
         {/* Quick Nav Actions */}
-        <div className="flex items-center flex-wrap gap-2.5">
+        <div className="flex items-center flex-wrap gap-2.5 relative z-10">
           <Link
             href="/dashboard/admin/approvals"
-            className="flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 border border-white/10 hover:border-[#D4A863]/40 hover:bg-[#D4A863]/10 text-white font-heading font-bold text-xs uppercase tracking-wider transition-all duration-200 group"
+            className="flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#211b16]/90 border border-[#d4a863]/30 hover:border-[#d4a863] text-[#fffaf1] font-heading font-bold text-xs uppercase tracking-wider transition-all duration-200 group shadow-sm"
           >
             <FileCheck2 className="w-4 h-4 text-[#D4A863]" />
             <span>Approvals</span>
             {overview?.awaitingReview.count ? (
-              <span className="px-1.5 py-0.5 rounded-md bg-[#94632F] text-white text-[10px] font-black">
+              <span className="px-2 py-0.5 rounded-md bg-[#94632F] text-white text-[10px] font-black">
                 {overview.awaitingReview.count}
               </span>
             ) : null}

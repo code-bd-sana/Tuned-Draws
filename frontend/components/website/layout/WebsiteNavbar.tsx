@@ -14,8 +14,8 @@ const weddingNavLinks = [
   { label: 'Competitions', href: '/live-raffles' },
   { label: 'Winners', href: '/winners' },
   { label: 'How It Works', href: '/how-it-works' },
-  { label: 'For Suppliers', href: '/host/register' },
-  { label: 'About', href: '/overview' },
+  { label: 'Pricing', href: '/pricing' },
+  { label: 'Verified Hosts', href: '/verified-hosts' },
   { label: 'Contact', href: '/contact' },
 ];
 

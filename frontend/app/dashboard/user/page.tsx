@@ -191,28 +191,31 @@ export default function UserDashboardPage() {
 
   return (
     <div className="flex flex-col gap-6 p-6 lg:p-8 max-w-[1660px] mx-auto w-full animate-fadeIn">
-      {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="flex flex-col gap-1">
-          <h1 className="font-heading font-black text-2xl lg:text-3xl text-white uppercase tracking-tight">
-            Player Dashboard
+      {/* Wedding Luxury Header Banner */}
+      <div className="wedding-dashboard-banner p-6 sm:p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 relative overflow-hidden">
+        <div className="flex flex-col gap-2 relative z-10 max-w-2xl">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#2b221a]/85 border border-[#d4a863]/30 text-[#e6bd7c] text-[10px] font-bold uppercase tracking-[0.2em] w-fit shadow-xs">
+            <span>✨</span> Your Wedding Journey
+          </div>
+          <h1 className="font-serif text-3xl sm:text-4xl text-[#fffaf1] tracking-tight">
+            Welcome back, {firstName}
           </h1>
-          <p className="font-sans text-xs text-[#B6AA9C]">
-            Welcome back, {firstName}! Track your active competition entries, ticket spend, and recent prize wins.
+          <p className="font-sans text-xs sm:text-sm text-[#eee7db]/90 leading-relaxed">
+            Track your dream wedding draws, ticket reservations, and celebration winnings in one place.
           </p>
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 relative z-10 shrink-0">
           <Link
             href="/dashboard/user/winners"
-            className="px-4 py-2 rounded-xl bg-[#211C18] border border-white/10 hover:bg-white/5 text-white font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-1.5 shadow-sm"
+            className="px-5 py-2.5 rounded-xl bg-[#211b16]/90 border border-[#d4a863]/30 hover:border-[#d4a863] text-[#fffaf1] font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center gap-2 shadow-sm"
           >
             <span>🏆</span> My Winnings ({totalWins})
           </Link>
           <Link
             href="/live-raffles"
-            className="btn-glossy-red px-4 py-2 rounded-xl text-white font-heading font-bold text-xs uppercase tracking-wider shadow-md active:scale-98 transition-all flex items-center gap-1.5"
+            className="btn-racing-red px-5 py-2.5 rounded-xl font-heading font-bold text-xs uppercase tracking-wider shadow-md active:scale-98 transition-all flex items-center gap-2"
           >
-            <span>🎯</span> Browse Draws
+            <span>💍</span> Explore Draws
           </Link>
         </div>
       </div>

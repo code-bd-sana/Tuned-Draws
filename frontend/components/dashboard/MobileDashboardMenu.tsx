@@ -7,7 +7,7 @@ import { DashboardAccount } from "../../types/dashboard.types";
 import { dashboardNavigation } from "../../config/dashboard-navigation.config";
 import { cn } from "../../lib/utils";
 import Image from "next/image";
-import FairwayDrawsLogo from "../website/shared/FairwayDrawsLogo";
+import TunedDrawsBrandLogo from "../shared/TunedDrawsBrandLogo";
 import { useLogout } from "../../hooks/useAuthHooks";
 
 interface MobileDashboardMenuProps {
@@ -37,16 +37,16 @@ export default function MobileDashboardMenu({ account, isOpen, onClose }: Mobile
       />
 
       <div className={cn(
-        "fixed inset-y-0 left-0 w-[280px] bg-[#211C18] border-r border-white/10 z-50 flex flex-col transform transition-transform duration-300 ease-in-out lg:hidden shadow-2xl backdrop-blur-md",
+        "fixed inset-y-0 left-0 w-[280px] bg-[#1c1713] border-r border-[#d4a863]/20 z-50 flex flex-col transform transition-transform duration-300 ease-in-out lg:hidden shadow-2xl backdrop-blur-md",
         isOpen ? "translate-x-0" : "-translate-x-full"
       )}>
-        <div className="h-[88px] flex items-center justify-between px-6 border-b border-white/10 shrink-0 bg-[#14110F]/50">
+        <div className="h-[88px] flex items-center justify-between px-6 border-b border-[#d4a863]/15 shrink-0 bg-[#14100c]/80">
           <div onClick={onClose}>
-            <FairwayDrawsLogo variant="light" size="sm" href="/dashboard" priority />
+            <TunedDrawsBrandLogo size="sm" href="/dashboard" />
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 text-[#B6AA9C] hover:text-white rounded-xl hover:bg-white/10 transition-colors cursor-pointer"
+            className="p-1.5 text-[#e5dbcd] hover:text-white rounded-xl hover:bg-white/10 transition-colors cursor-pointer"
           >
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" strokeWidth={2} stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />

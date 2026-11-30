@@ -603,6 +603,248 @@
   color: #D4A863 !important;
 }
 
+/* ==========================================================================
+   Wedding Luxury Dashboard Styling (.wedding-dashboard)
+   Transforms user, host, and admin dashboard surfaces into elegant,
+   warm ivory editorial aesthetic matching the homepage visual language,
+   complete with floral ambient radial glows, romantic Georgia typography,
+   delicate gold hairline borders, and botanical wedding accents.
+   ========================================================================== */
+.wedding-dashboard {
+  --color-bg: #faf7f2;
+  --color-surface: #ffffff;
+  --color-elevated: #fcfaf7;
+  --color-accent-bg: rgba(212, 168, 99, 0.1);
+  --color-text-primary: #1a1510;
+  --color-text-secondary: #3d342a;
+  --color-text-muted: #6e6255;
+  --color-text-brand: #8d632b;
+  --color-text-accent: #8d632b;
+  --color-border: rgba(184, 132, 61, 0.22);
+  --color-border-medium: rgba(184, 132, 61, 0.32);
+  --color-divider: rgba(184, 132, 61, 0.14);
+}
+
+.wedding-dashboard .font-heading,
+.wedding-dashboard h1,
+.wedding-dashboard h2,
+.wedding-dashboard h3,
+.wedding-dashboard h4 {
+  font-family: Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.025em;
+}
+
+/* Main background with subtle romantic floral ambiance */
+.wedding-dashboard main {
+  background-color: #faf6f0 !important;
+  background-image: 
+    radial-gradient(ellipse at 10% 8%, rgba(212, 168, 99, 0.12), transparent 42%),
+    radial-gradient(ellipse at 92% 12%, rgba(212, 168, 99, 0.1), transparent 45%),
+    radial-gradient(ellipse at 88% 90%, rgba(212, 168, 99, 0.08), transparent 50%),
+    radial-gradient(ellipse at 12% 88%, rgba(245, 230, 211, 0.7), transparent 45%),
+    radial-gradient(ellipse at 50% 50%, rgba(255, 250, 242, 0.6), transparent 70%) !important;
+}
+
+/* Card surfaces & panels: warm cream linen cards with champagne gold borders */
+.wedding-dashboard main [class*="bg-[#211C18]"],
+.wedding-dashboard main [class*="bg-[#14110F]"],
+.wedding-dashboard main .bg-surface {
+  background: linear-gradient(180deg, #ffffff 0%, #fffdfa 100%) !important;
+  border: 1px solid rgba(184, 132, 61, 0.22) !important;
+  box-shadow: 0 10px 30px rgba(82, 59, 31, 0.05), 0 1px 3px rgba(82, 59, 31, 0.03) !important;
+  border-radius: 16px !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.wedding-dashboard main [class*="bg-[#211C18]"]:hover,
+.wedding-dashboard main .bg-surface:hover {
+  border-color: rgba(184, 132, 61, 0.38) !important;
+  box-shadow: 0 14px 36px rgba(82, 59, 31, 0.08) !important;
+}
+
+/* Stat card highlights and metric typography */
+.wedding-dashboard main [class*="bg-[#211C18]"] p[class*="text-3xl"],
+.wedding-dashboard main [class*="bg-[#211C18]"] p[class*="text-4xl"],
+.wedding-dashboard main .bg-surface p[class*="text-2xl"],
+.wedding-dashboard main .bg-surface p[class*="text-3xl"] {
+  font-family: Georgia, 'Times New Roman', serif !important;
+  color: #241b13 !important;
+  letter-spacing: -0.02em;
+}
+
+/* Stat label headers */
+.wedding-dashboard main [class*="bg-[#211C18]"] p[class*="uppercase"],
+.wedding-dashboard main .bg-surface p[class*="uppercase"] {
+  color: #8d632b !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.12em !important;
+  font-size: 10px !important;
+}
+
+/* Wedding Hero Banner Header for Dashboards */
+.wedding-dashboard-banner {
+  background: linear-gradient(90deg, rgba(23, 19, 14, 0.94) 0%, rgba(33, 27, 21, 0.88) 50%, rgba(23, 19, 14, 0.72) 100%), url('/images/wedding-flowers.png') center/cover !important;
+  border: 1px solid rgba(212, 168, 99, 0.35) !important;
+  box-shadow: 0 12px 36px rgba(43, 31, 19, 0.18) !important;
+  border-radius: 20px !important;
+}
+.wedding-dashboard-banner h1,
+.wedding-dashboard-banner h2 {
+  color: #fffaf1 !important;
+  font-family: Georgia, 'Times New Roman', serif !important;
+}
+.wedding-dashboard-banner p {
+  color: #eee7db !important;
+}
+
+/* Elevated chips, sub-cards, table headers, and pill backgrounds */
+.wedding-dashboard main [class*="bg-[#302820]"],
+.wedding-dashboard main .bg-elevated {
+  background-color: #fbf8f3 !important;
+  border-color: rgba(184, 132, 61, 0.18) !important;
+}
+
+/* Table header & row styling */
+.wedding-dashboard main tr th,
+.wedding-dashboard main tr[class*="bg-elevated"] {
+  background-color: #f7f1e8 !important;
+  color: #3b3024 !important;
+  font-family: Georgia, 'Times New Roman', serif !important;
+  font-weight: 600 !important;
+  border-bottom: 1px solid rgba(184, 132, 61, 0.18) !important;
+}
+
+.wedding-dashboard main tr:hover {
+  background-color: rgba(245, 236, 224, 0.4) !important;
+}
+
+/* Borders in dashboard content */
+.wedding-dashboard main [class*="border-white/"],
+.wedding-dashboard main [class*="border-border"] {
+  border-color: rgba(184, 132, 61, 0.2) !important;
+}
+
+.wedding-dashboard main [class*="divide-white/"],
+.wedding-dashboard main [class*="divide-border"] {
+  border-color: rgba(184, 132, 61, 0.15) !important;
+}
+
+/* Text color adaptations */
+.wedding-dashboard main .text-white,
+.wedding-dashboard main [class*="text-white"],
+.wedding-dashboard main [class*="text-[#E5DCCD]"],
+.wedding-dashboard main [class*="text-text-primary"] {
+  color: #1a1510 !important;
+}
+
+.wedding-dashboard main [class*="text-[#B6AA9C]"],
+.wedding-dashboard main [class*="text-[#9CA3AF]"],
+.wedding-dashboard main [class*="text-[#6B7280]"],
+.wedding-dashboard main [class*="text-text-muted"] {
+  color: #6e6255 !important;
+}
+
+.wedding-dashboard main [class*="text-[#D4A863]"],
+.wedding-dashboard main [class*="text-[#d4a863]"],
+.wedding-dashboard main [class*="text-text-brand"] {
+  color: #8d632b !important;
+}
+
+/* Input elements inside dashboard forms & search bars */
+.wedding-dashboard main input:not([type="checkbox"]):not([type="radio"]),
+.wedding-dashboard main textarea,
+.wedding-dashboard main select {
+  background-color: #ffffff;
+  border: 1px solid rgba(184, 132, 61, 0.28);
+  color: #1a1510 !important;
+  border-radius: 10px;
+}
+.wedding-dashboard main input:not([type="checkbox"]):not([type="radio"]):focus,
+.wedding-dashboard main textarea:focus,
+.wedding-dashboard main select:focus {
+  border-color: #8d632b;
+  box-shadow: 0 0 0 3px rgba(184, 132, 61, 0.15);
+}
+.wedding-dashboard main input::placeholder,
+.wedding-dashboard main textarea::placeholder {
+  color: #8d7e6f !important;
+}
+
+/* Allow transparent inputs in search bar wrappers */
+.wedding-dashboard main [class*="bg-transparent"],
+.wedding-dashboard main input[class*="bg-transparent"] {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Buttons in dashboard */
+.wedding-dashboard main .btn-racing-red,
+.wedding-dashboard main .btn-glossy-red {
+  background: linear-gradient(135deg, #e4c17e 0%, #bd873d 100%) !important;
+  color: #241a0e !important;
+  border: 1px solid #b98744 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 14px rgba(141, 99, 43, 0.22) !important;
+  font-weight: 700 !important;
+}
+
+.wedding-dashboard main .btn-racing-red:hover,
+.wedding-dashboard main .btn-glossy-red:hover {
+  background: linear-gradient(135deg, #ecd19a 0%, #c99347 100%) !important;
+  transform: translateY(-1px);
+}
+
+.wedding-dashboard main .btn-racing-red *,
+.wedding-dashboard main .btn-glossy-red * {
+  color: #241a0e !important;
+}
+
+/* Badges and action pills: green success, amber warnings */
+.wedding-dashboard main [class*="bg-emerald-"],
+.wedding-dashboard main [class*="bg-[#16A34A]"],
+.wedding-dashboard main [class*="bg-[#16a34a]"] {
+  background-color: #edf7ee !important;
+  border: 1px solid rgba(34, 197, 94, 0.35) !important;
+  color: #1b6336 !important;
+}
+.wedding-dashboard main [class*="bg-emerald-"] *,
+.wedding-dashboard main [class*="bg-[#16A34A]"] *,
+.wedding-dashboard main [class*="bg-[#16a34a]"] * {
+  color: #1b6336 !important;
+}
+
+.wedding-dashboard main [class*="bg-red-"],
+.wedding-dashboard main [class*="bg-[#DC2626]"] {
+  background-color: #fdf2f2 !important;
+  border: 1px solid rgba(239, 68, 68, 0.3) !important;
+  color: #991b1b !important;
+}
+.wedding-dashboard main [class*="bg-red-"] *,
+.wedding-dashboard main [class*="bg-[#DC2626]"] * {
+  color: #991b1b !important;
+}
+
+/* Modal overlays in dashboard */
+.wedding-dashboard .fixed.inset-0[class*="bg-black/"],
+.wedding-dashboard [class*="bg-black/60"],
+.wedding-dashboard [class*="bg-black/70"],
+.wedding-dashboard [class*="bg-black/80"] {
+  background-color: rgba(23, 19, 14, 0.72) !important;
+  backdrop-filter: blur(4px) !important;
+}
+
+/* Modals & popup dialogs */
+.wedding-dashboard [role="dialog"],
+.wedding-dashboard .fixed [class*="bg-[#211C18]"],
+.wedding-dashboard .fixed [class*="bg-surface"] {
+  background-color: #ffffff !important;
+  border: 1px solid rgba(184, 132, 61, 0.25) !important;
+  box-shadow: 0 25px 60px rgba(64, 46, 25, 0.18) !important;
+  color: #1a1510 !important;
+  border-radius: 16px !important;
+}
+
 :root {
   /* Semantic Colors - Tuned Draws Automotive Theme */
   --color-bg: #14110F;

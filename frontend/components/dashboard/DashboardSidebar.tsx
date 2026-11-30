@@ -7,7 +7,7 @@ import { DashboardAccount } from "../../types/dashboard.types";
 import { dashboardNavigation } from "../../config/dashboard-navigation.config";
 import { cn } from "../../lib/utils";
 import Image from "next/image";
-import FairwayDrawsLogo from "../website/shared/FairwayDrawsLogo";
+import TunedDrawsBrandLogo from "../shared/TunedDrawsBrandLogo";
 import { useLogout } from "../../hooks/useAuthHooks";
 import { useAdminOverviewStats } from "../../hooks/useAdminHooks";
 
@@ -33,11 +33,13 @@ export default function DashboardSidebar({ account }: DashboardSidebarProps) {
   };
 
   return (
-    <aside className="hidden lg:flex flex-col w-[260px] h-screen bg-[#211C18] border-r border-white/10 fixed left-0 top-0 z-40 shadow-2xl backdrop-blur-md">
+    <aside className="hidden lg:flex flex-col w-[260px] h-screen bg-[#18130f] border-r border-[#d4a863]/25 fixed left-0 top-0 z-40 shadow-2xl backdrop-blur-md">
 
-      {/* Brand / Logo Area */}
-      <div className="h-[88px] flex items-center justify-center border-b border-white/10 shrink-0 w-full px-5 bg-[#14110F]/50">
-        <FairwayDrawsLogo variant="light" size="md" href="/dashboard" priority />
+      {/* Brand / Logo Area with warm floral glow backdrop */}
+      <div className="h-[96px] flex flex-col items-center justify-center border-b border-[#d4a863]/20 shrink-0 w-full px-5 bg-[#120e0b]/90 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-b from-[#d4a863]/10 to-transparent pointer-events-none" />
+        <TunedDrawsBrandLogo size="md" href="/dashboard" />
+        <span className="font-serif italic text-[11px] text-[#e6bd7c]/70 tracking-wide mt-1">Wedding &amp; Honeymoon Draws</span>
       </div>
 
       {/* Navigation */}
@@ -60,14 +62,14 @@ export default function DashboardSidebar({ account }: DashboardSidebarProps) {
               className={cn(
                 "flex items-center gap-[12px] h-[42px] pl-[16px] pr-[16px] rounded-xl transition-all duration-200 group font-sans w-full",
                 isActive
-                  ? "bg-[#D4A863]/15 border-l-4 border-[#D4A863] text-white font-bold shadow-[0_0_15px_rgba(212,168,99,0.2)]"
-                  : "bg-transparent border-l-4 border-transparent text-[#B6AA9C] hover:text-white hover:bg-white/5"
+                  ? "bg-[#D4A863]/20 border-l-4 border-[#D4A863] text-[#fffaf1] font-bold shadow-[0_0_15px_rgba(212,168,99,0.25)]"
+                  : "bg-transparent border-l-4 border-transparent text-[#e5dbcd]/75 hover:text-[#fffaf1] hover:bg-white/5"
               )}
             >
-              <item.icon className={cn("w-5 h-5 shrink-0 transition-colors", isActive ? "text-[#D4A863]" : "text-[#B6AA9C] group-hover:text-white")} />
+              <item.icon className={cn("w-5 h-5 shrink-0 transition-colors", isActive ? "text-[#D4A863]" : "text-[#d4c6b5] group-hover:text-[#fffaf1]")} />
               <span className={cn(
                 "text-[14px] font-medium leading-[normal] truncate",
-                isActive ? "text-white font-bold" : "text-[#B6AA9C] group-hover:text-white"
+                isActive ? "text-[#fffaf1] font-bold" : "text-[#e5dbcd]/85 group-hover:text-[#fffaf1]"
               )}>
                 {item.label}
               </span>
@@ -105,9 +107,9 @@ export default function DashboardSidebar({ account }: DashboardSidebarProps) {
       </nav>
 
       {/* Profile Section (Bottom) */}
-      <div className="border-t border-white/10 w-full shrink-0 bg-[#14110F]/70">
+      <div className="border-t border-[#d4a863]/20 w-full shrink-0 bg-[#14100c]/90">
         <div className="flex items-center gap-[12px] pb-[17px] pt-[16px] px-[20px] w-full cursor-pointer hover:bg-white/5 transition-colors">
-          <div className="w-[42px] h-[42px] shrink-0 rounded-full border border-white/15 bg-[#302820] flex items-center justify-center relative overflow-hidden shadow-md">
+          <div className="w-[42px] h-[42px] shrink-0 rounded-full border border-[#d4a863]/30 bg-[#2b221a] flex items-center justify-center relative overflow-hidden shadow-md">
              {/* eslint-disable-next-line @next/next/no-img-element */}
              <img
                src={account.avatar}
