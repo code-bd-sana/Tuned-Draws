@@ -27,7 +27,7 @@ export default function Home() {
       <WebsiteNavbar />
 
       {/* Main Page Content */}
-      <main className='home-wedding flex-grow'>
+      <main className='home-wedding min-h-screen flex flex-col bg-[#14110F] text-white flex-grow'>
         <HeroSection />
 
         <FeaturedCompetitionsSection />

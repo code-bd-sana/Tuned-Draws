@@ -45,15 +45,15 @@ export default function FeaturedCompetitionsSection() {
     carouselRef.current?.scrollBy({ left: dir === 'left' ? -370 : 370, behavior: 'smooth' });
 
   return (
-    <section id="live-draws" className="wedding-light wedding-competitions relative border-t border-[#e9ddca] py-16 sm:py-24">
+    <section id="live-draws" className="relative border-t border-white/10 bg-[#14110F] bg-tachometer-grid py-16 sm:py-24 text-white">
       <div className="container-custom">
 
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-10">
           <div>
-            <div className="wedding-eyebrow mb-3 flex items-center gap-3"><span className="h-px w-8 bg-[#c8a36f]" /> Featured competitions</div>
-            <h2 className="text-4xl sm:text-5xl">
-              Win Incredible <span className="italic text-[#ad824a]">Wedding Prizes</span>
+            <div className="wedding-eyebrow mb-3 flex items-center gap-3 text-[#D4A863]"><span className="h-px w-8 bg-[#D4A863]" /> Featured competitions</div>
+            <h2 className="text-4xl sm:text-5xl text-white">
+              Win Incredible <span className="italic text-[#D4A863]">Wedding Prizes</span>
             </h2>
             <p className="font-sans text-sm text-[#B6AA9C] mt-2 max-w-md">
               Discover competitions and special prizes from wedding suppliers and hosts.
@@ -92,14 +92,20 @@ export default function FeaturedCompetitionsSection() {
             >
               {draws.map((draw) => (
                 <div key={draw.id} className="snap-center shrink-0 w-[85vw] sm:w-[320px] lg:w-[330px]">
-                  <article className="h-full overflow-hidden rounded-sm border border-[#e5dacb] bg-white shadow-[0_8px_30px_rgba(59,42,23,0.07)]">
-                    <Link href={`/live-raffles/${draw.slug || draw.id}`} className="relative block h-56 overflow-hidden bg-[#eee6da]">
+                  <article className="h-full overflow-hidden rounded-xl border border-white/10 bg-[#211C18] shadow-[0_8px_30px_rgba(0,0,0,0.5)] transition-all hover:border-[#D4A863]/40">
+                    <Link href={`/live-raffles/${draw.slug || draw.id}`} className="relative block h-56 overflow-hidden bg-[#302820]">
                       <Image src={draw.image || '/images/wedding-flowers.png'} alt={draw.title} fill sizes="(max-width: 640px) 85vw, 330px" className="object-cover transition-transform duration-500 hover:scale-105" unoptimized />
                     </Link>
                     <div className="p-5">
-                      <p className="wedding-eyebrow mb-2">Live competition</p>
-                      <h3 className="min-h-14 font-serif text-xl leading-snug text-[#211b16]">{draw.title}</h3>
-                      <div className="mt-4 flex items-end justify-between border-t border-[#eee5d9] pt-4"><div><span className="block text-[10px] uppercase tracking-wider text-[#82786b]">Ticket price</span><strong className="text-lg text-[#9a6929]">{formatCurrency(draw.ticketPrice)}</strong></div><span className="text-xs text-[#746c61]">{draw.soldTickets} / {draw.totalTickets} tickets</span></div>
+                      <p className="wedding-eyebrow mb-2 text-[#D4A863]">Live competition</p>
+                      <h3 className="min-h-14 font-serif text-xl leading-snug text-white">{draw.title}</h3>
+                      <div className="mt-4 flex items-end justify-between border-t border-white/10 pt-4">
+                        <div>
+                          <span className="block text-[10px] uppercase tracking-wider text-[#B6AA9C]">Ticket price</span>
+                          <strong className="text-lg text-[#D4A863]">{formatCurrency(draw.ticketPrice)}</strong>
+                        </div>
+                        <span className="text-xs text-[#B6AA9C]">{draw.soldTickets} / {draw.totalTickets} tickets</span>
+                      </div>
                       <Link href={`/live-raffles/${draw.slug || draw.id}`} className="btn-racing-red mt-5 block rounded-full px-5 py-3 text-center text-xs font-bold uppercase tracking-wider">View competition →</Link>
                     </div>
                   </article>
@@ -120,8 +126,8 @@ export default function FeaturedCompetitionsSection() {
           </div>
         ) : (
           <div>
-            <div className="mb-7 flex items-start gap-3 rounded-lg border border-[#e8d8c1] bg-[#fffaf3] px-5 py-4 text-sm text-[#6d5a41]">
-              <span aria-hidden="true" className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#bc9057]" />
+            <div className="mb-7 flex items-start gap-3 rounded-xl border border-[#D4A863]/30 bg-[#211C18] px-5 py-4 text-sm text-[#E5DCCD]">
+              <span aria-hidden="true" className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#D4A863] animate-pulse" />
               <p>{failed ? 'Wedding competitions are temporarily unavailable. Please check back shortly.' : 'No live wedding competitions yet. Explore these ideas while new prizes are being prepared.'}</p>
             </div>
             <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-4">
@@ -131,9 +137,9 @@ export default function FeaturedCompetitionsSection() {
                 { src: '/images/wedding-reception.png', label: 'Beautiful celebrations' },
                 { src: '/images/wedding-flowers.png', label: 'The special details' },
               ].map(item => (
-                <article key={item.label} className="group overflow-hidden rounded-lg border border-[#e7dac9] bg-[#fffdf9] shadow-[0_8px_30px_rgba(59,42,23,0.07)]">
-                  <div className="relative aspect-[4/3] overflow-hidden bg-[#eee6da] sm:aspect-[4/4.2]"><Image src={item.src} alt="" fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 25vw" unoptimized={item.label === 'Bridal style'} className="object-cover transition-transform duration-500 group-hover:scale-105" /><span className="absolute left-3 top-3 rounded-full bg-[#17130f]/80 px-3 py-1.5 text-[9px] font-bold uppercase tracking-wider text-[#f2dfbd]">Inspiration</span></div>
-                  <div className="p-4 sm:p-5"><p className="wedding-eyebrow mb-2">For your special day</p><h3 className="font-serif text-lg leading-tight sm:text-xl">{item.label}</h3><p className="mt-2 hidden text-xs leading-relaxed text-[#766c60] sm:block">{item.detail || 'Thoughtful inspiration for your celebration'}</p></div>
+                <article key={item.label} className="group overflow-hidden rounded-xl border border-white/10 bg-[#211C18] shadow-[0_8px_30px_rgba(0,0,0,0.5)] transition-all hover:border-[#D4A863]/40">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-[#302820] sm:aspect-[4/4.2]"><Image src={item.src} alt="" fill sizes="(max-width: 640px) 50vw, (max-width: 1024px) 50vw, 25vw" unoptimized={item.label === 'Bridal style'} className="object-cover transition-transform duration-500 group-hover:scale-105" /><span className="absolute left-3 top-3 rounded-full bg-[#17130f]/80 px-3 py-1.5 text-[9px] font-bold uppercase tracking-wider text-[#D4A863]">Inspiration</span></div>
+                  <div className="p-4 sm:p-5"><p className="wedding-eyebrow mb-2 text-[#D4A863]">For your special day</p><h3 className="font-serif text-lg leading-tight sm:text-xl text-white">{item.label}</h3><p className="mt-2 hidden text-xs leading-relaxed text-[#B6AA9C] sm:block">{item.detail || 'Thoughtful inspiration for your celebration'}</p></div>
                 </article>
               ))}
             </div>

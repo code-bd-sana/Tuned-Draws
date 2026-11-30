@@ -35,13 +35,13 @@ export default function HeroSection() {
           </div>
         </div>
       </section>
-      <section className="wedding-benefits bg-[#faf6ef] text-[#17130f]">
+      <section className="wedding-benefits border-y border-white/10 bg-[#171310] text-white">
         <div className="container-custom grid grid-cols-2 gap-y-7 py-8 md:grid-cols-4">
           {benefits.map(({ icon: Icon, title, text }) => (
-            <div key={title} className="flex flex-col items-center gap-2 px-3 text-center md:border-r md:border-[#dcc9ad] md:last:border-0">
-              <Icon className="h-8 w-8 text-[#a97831]" strokeWidth={1.4} />
-              <h2 className="text-[11px] font-bold uppercase tracking-wider">{title}</h2>
-              <p className="text-xs text-[#625c53]">{text}</p>
+            <div key={title} className="flex flex-col items-center gap-2 px-3 text-center md:border-r md:border-white/10 md:last:border-0">
+              <Icon className="h-8 w-8 text-[#D4A863]" strokeWidth={1.4} />
+              <h2 className="text-[11px] font-bold uppercase tracking-wider text-white">{title}</h2>
+              <p className="text-xs text-[#B6AA9C]">{text}</p>
             </div>
           ))}
         </div>

@@ -72,7 +72,7 @@ export default function InstantWinsSection() {
       });
 
   return (
-    <section id="instant-wins" className="wedding-light py-20 bg-[#14110F] border-t border-white/10 relative">
+    <section id="instant-wins" className="py-20 bg-[#14110F] border-t border-white/10 relative">
       <div className="container-custom">
 
         {/* Section Header */}

@@ -3,7 +3,7 @@ import { ArrowRight } from 'lucide-react';
 
 export default function NewsletterSection() {
   return (
-    <section className="wedding-closing relative overflow-hidden py-16 text-white sm:py-20">
+    <section className="wedding-closing relative overflow-hidden border-t border-white/10 py-16 text-white sm:py-20">
       <div className="container-custom relative z-10 flex flex-col items-center justify-between gap-8 text-center md:flex-row md:text-left">
         <div>
           <p className="wedding-eyebrow mb-3 text-[#e1bd83]">Your day, made special</p>
