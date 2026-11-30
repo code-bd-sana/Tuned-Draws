@@ -60,11 +60,7 @@ export default function HostAuthBrandPanel({
   };
 
   return (
-    <div className="relative isolate flex h-full flex-col justify-between overflow-hidden border-b border-white/10 bg-[#14110F] bg-tachometer-grid px-6 py-8 md:px-[60px] lg:px-[70px] md:py-[50px] lg:py-[64px] lg:min-h-screen lg:border-r lg:border-b-0 text-white">
-      {/* Ambient Crimson Glow */}
-      <div className="pointer-events-none absolute top-0 left-0 w-80 h-80 bg-[#94632F] opacity-[0.09] blur-[130px] rounded-full" />
-      <div className="pointer-events-none absolute bottom-1/4 right-0 w-64 h-64 bg-[#9B6A2F] opacity-[0.06] blur-[110px] rounded-full" />
-
+    <div className="relative isolate flex h-full flex-col justify-between overflow-hidden border-b border-[rgba(126,93,47,0.18)] bg-[#fbf9f5] px-6 py-8 md:px-[60px] lg:px-[70px] md:py-[50px] lg:py-[64px] lg:min-h-screen lg:border-r lg:border-b-0 text-[#1a1510]">
       {/* Top Branding Logo */}
       <div className="relative z-10">
         <TunedDrawsBrandLogo subtitle="HOST PARTNER NETWORK" />
@@ -75,33 +71,33 @@ export default function HostAuthBrandPanel({
         {/* Header Text Group */}
         <div className="flex flex-col gap-4 items-start">
           {/* Badge */}
-          <div className="self-start bg-[#211C18] border border-[#D4A863]/30 px-3.5 py-1.5 rounded-full shadow-[0_0_12px_rgba(212,168,99,0.15)] flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-[#94632F] animate-pulse" />
-            <p className="font-sans font-bold text-[10px] md:text-xs text-[#D4A863] tracking-widest uppercase">
+          <div className="self-start bg-[#fbf5e9] border border-[rgba(126,93,47,0.25)] px-3.5 py-1.5 rounded-full shadow-xs flex items-center gap-2">
+            <span className="w-2 h-2 rounded-full bg-[#8d632b] animate-pulse" />
+            <p className="font-sans font-bold text-[10px] md:text-xs text-[#8d632b] tracking-widest uppercase">
               {mode === "login" ? "HOST COMMAND CENTER" : "VERIFIED HOST NETWORK"}
             </p>
           </div>
 
           {/* Hero Headlines */}
           <div className="flex flex-col gap-2">
-            <h1 className="font-heading font-black text-3xl md:text-[42px] text-white leading-[1.15] tracking-tight select-none">
+            <h1 className="font-serif font-bold text-3xl md:text-[40px] text-[#1a1510] leading-[1.15] tracking-tight select-none">
               {mode === "login" ? (
                 <>
-                  <span className="metallic-text block">MANAGE YOUR DRAWS.</span>
-                  <span className="text-[#D4A863] drop-shadow-[0_0_20px_rgba(212,168,99,0.5)]">
-                    HOST PORTAL LOGIN.
+                  <span className="block">Manage your draws.</span>
+                  <span className="italic text-[#8d632b]">
+                    Host portal login.
                   </span>
                 </>
               ) : (
                 <>
-                  <span className="metallic-text block">RUN YOUR OWN RAFFLES.</span>
-                  <span className="text-[#D4A863] drop-shadow-[0_0_20px_rgba(212,168,99,0.5)]">
-                    BECOME A VERIFIED HOST.
+                  <span className="block">Host your competitions.</span>
+                  <span className="italic text-[#8d632b]">
+                    Become a verified host.
                   </span>
                 </>
               )}
             </h1>
-            <p className="font-sans font-normal text-sm md:text-base text-[#9CA3AF] leading-relaxed max-w-md">
+            <p className="font-sans font-normal text-sm md:text-base text-[#6e6255] leading-relaxed max-w-md">
               {mode === "login"
                 ? "Log in to manage your competitions, monitor live ticket sales, and track your host earnings."
                 : "Apply to share your business and create competitions for your audience."}
@@ -117,16 +113,16 @@ export default function HostAuthBrandPanel({
               {trustStats.map((stat, i) => (
                 <div
                   key={i}
-                  className="flex items-start gap-3.5 p-3.5 rounded-xl bg-[#211C18]/80 border border-white/5 hover:border-[#D4A863]/30 transition-all duration-200 group"
+                  className="flex items-start gap-3.5 p-3.5 rounded-xl bg-white border border-[rgba(126,93,47,0.18)] shadow-xs transition-all duration-200 group"
                 >
-                  <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-[#302820] border border-[#D4A863]/25 shrink-0 group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(212,168,99,0.15)]">
+                  <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-[#fbf5e9] border border-[rgba(126,93,47,0.22)] shrink-0 shadow-xs">
                     {stat.icon}
                   </div>
                   <div className="flex flex-col gap-0.5">
-                    <span className="font-sans font-bold text-xs md:text-sm text-white group-hover:text-[#D4A863] transition-colors">
+                    <span className="font-serif font-bold text-sm text-[#1a1510] group-hover:text-[#8d632b] transition-colors">
                       {stat.label}
                     </span>
-                    <span className="font-sans text-[11px] text-[#B6AA9C] leading-snug">
+                    <span className="font-sans text-[11px] text-[#6e6255] leading-snug">
                       {stat.description}
                     </span>
                   </div>
@@ -148,11 +144,11 @@ export default function HostAuthBrandPanel({
                         className={cn(
                           "flex items-center justify-center w-8 h-8 rounded-xl border transition-all duration-300 font-heading text-xs font-bold",
                           status === "active" &&
-                            "bg-gradient-to-r from-[#94632F] to-[#70471F] border-[#D4A863] text-white shadow-[0_0_15px_rgba(212,168,99,0.5)] ring-4 ring-[#D4A863]/20",
+                            "bg-[#8d632b] border-[#8d632b] text-white shadow-sm ring-4 ring-[#8d632b]/20",
                           status === "completed" &&
-                            "bg-[#D4A863]/20 border-[#D4A863]/60 text-[#D4A863]",
+                            "bg-[#fbf5e9] border-[#8d632b] text-[#8d632b]",
                           status === "inactive" &&
-                            "bg-[#211C18] border-white/10 text-[#6B7280]"
+                            "bg-white border-[rgba(126,93,47,0.2)] text-[#9c8e7f]"
                         )}
                       >
                         {status === "completed" ? (
@@ -167,8 +163,8 @@ export default function HostAuthBrandPanel({
                             className={cn(
                               "w-0.5 h-7 transition-colors duration-300",
                               status === "completed" || status === "active"
-                                ? "bg-[#D4A863]/60"
-                                : "bg-white/10"
+                                ? "bg-[#8d632b]/60"
+                                : "bg-[rgba(126,93,47,0.18)]"
                             )}
                           />
                         </div>
@@ -180,9 +176,9 @@ export default function HostAuthBrandPanel({
                       <p
                         className={cn(
                           "font-sans text-sm transition-colors duration-300 whitespace-nowrap",
-                          status === "active" && "text-white font-bold tracking-tight",
-                          status === "completed" && "text-[#E5DCCD] font-semibold",
-                          status === "inactive" && "text-[#6B7280] font-medium"
+                          status === "active" && "text-[#1a1510] font-bold tracking-tight",
+                          status === "completed" && "text-[#1a1510] font-medium",
+                          status === "inactive" && "text-[#9c8e7f] font-normal"
                         )}
                       >
                         {stepItem.label}
@@ -197,18 +193,18 @@ export default function HostAuthBrandPanel({
       </div>
 
       {/* Bottom Footer Copy */}
-      <div className="relative z-10 mt-8 lg:mt-0 pt-6 border-t border-white/10 lg:border-t-0 flex flex-wrap items-center gap-3 text-[11px] text-[#B6AA9C]">
+      <div className="relative z-10 mt-8 lg:mt-0 pt-6 border-t border-[rgba(126,93,47,0.15)] lg:border-t-0 flex flex-wrap items-center gap-3 text-[11px] text-[#6e6255]">
         <span>© {new Date().getFullYear()} Wedding Draws Ltd</span>
         <span>•</span>
-        <Link href="/privacy-policy" className="hover:text-white transition-colors">
+        <Link href="/privacy" className="hover:text-[#1a1510] transition-colors">
           Privacy Policy
         </Link>
         <span>•</span>
-        <Link href="/terms-and-conditions" className="hover:text-white transition-colors">
+        <Link href="/terms" className="hover:text-[#1a1510] transition-colors">
           Terms & Conditions
         </Link>
         <span>•</span>
-        <Link href="/login" className="text-[#D4A863] hover:underline font-semibold ml-auto">
+        <Link href="/login" className="text-[#8d632b] hover:underline font-semibold ml-auto">
           Player Login →
         </Link>
       </div>

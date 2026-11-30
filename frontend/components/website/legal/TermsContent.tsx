@@ -56,19 +56,19 @@ export default function TermsContent() {
     <div className="legal-campaign w-full pt-24 pb-20">
       
       {/* Top Banner */}
-      <div className="border-b border-[#2D3C13] bg-[#111210]/60 backdrop-blur-md py-12 mb-12">
+      <div className="border-b border-[rgba(126,93,47,0.15)] bg-[#fbf9f5] py-12 mb-12">
         <div className="container-custom max-w-6xl mx-auto px-4">
           <div className="flex flex-col gap-3">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1A230A] border border-[#43581E] text-[#8CB34A] text-xs font-semibold w-fit">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-[rgba(126,93,47,0.25)] text-[#8d632b] text-xs font-semibold w-fit shadow-xs">
               <span>📜 Official Legal Documentation</span>
             </div>
-            <h1 className="font-heading font-extrabold text-3xl sm:text-5xl text-white tracking-tight">
-              Terms & Conditions
+            <h1 className="font-['Georgia',serif] font-normal text-3xl sm:text-5xl text-[#1a1510] tracking-tight">
+              Terms &amp; Conditions
             </h1>
-            <p className="font-sans text-sm sm:text-base text-[#B6AA9C] max-w-2xl">
+            <p className="font-sans text-sm sm:text-base text-[#6e6255] max-w-2xl">
               Official rules governing all prize competitions, free postal entries, eligibility, anti-money laundering policies, and fair play on Wedding Draws.
             </p>
-            <div className="flex items-center gap-4 text-xs font-sans text-[#B6AA9C]/80 pt-2">
+            <div className="flex items-center gap-4 text-xs font-sans text-[#6e6255] pt-2">
               <span>Last Updated: July 2026</span>
               <span>•</span>
               <span>Effective Version: 2.4</span>
@@ -83,8 +83,8 @@ export default function TermsContent() {
           
           {/* Left Table of Contents */}
           <aside className="lg:col-span-4 hidden lg:block">
-            <div className="sticky top-28 bg-[#211C18] border border-white/10 rounded-2xl p-5 space-y-2 shadow-xl">
-              <h3 className="font-heading font-bold text-xs text-white uppercase tracking-wider mb-3 px-2">
+            <div className="sticky top-28 bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] rounded-2xl p-5 space-y-2 shadow-sm">
+              <h3 className="font-sans font-bold text-xs text-[#1a1510] uppercase tracking-wider mb-3 px-2">
                 Table of Contents
               </h3>
               <nav className="flex flex-col space-y-1">
@@ -95,8 +95,8 @@ export default function TermsContent() {
                     className={cn(
                       "text-left px-3 py-2 rounded-xl text-xs font-sans transition-all duration-200 truncate cursor-pointer",
                       activeSection === sec.id
-                        ? "bg-[#94632F] text-white font-semibold border-l-2 border-white pl-3 shadow-md"
-                        : "text-[#B6AA9C] hover:bg-[#302820] hover:text-white"
+                        ? "bg-white text-[#8d632b] font-bold border-l-2 border-[#8d632b] pl-3 shadow-xs"
+                        : "text-[#6e6255] hover:bg-white hover:text-[#1a1510]"
                     )}
                   >
                     {sec.title}
@@ -104,10 +104,10 @@ export default function TermsContent() {
                 ))}
               </nav>
               
-              <div className="pt-4 border-t border-white/10 mt-4">
+              <div className="pt-4 border-t border-[rgba(126,93,47,0.15)] mt-4">
                 <Link
                   href="/contact"
-                  className="w-full py-2.5 px-4 rounded-xl bg-[#94632F] hover:bg-[#9B6A2F] border border-[#D4A863] text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-md"
+                  className="w-full btn-racing-red py-2.5 px-4 rounded-xl text-white text-xs font-semibold flex items-center justify-center gap-2 transition-all shadow-sm"
                 >
                   ✉️ Need Legal Help? Contact Us
                 </Link>

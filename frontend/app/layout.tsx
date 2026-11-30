@@ -27,7 +27,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning className={`${spaceGrotesk.variable} ${inter.variable} h-full antialiased`}>
-      <body suppressHydrationWarning className="min-h-full flex flex-col bg-[#14110F] text-[#F3F4F6]">
+      <body suppressHydrationWarning className="min-h-full flex flex-col bg-white text-[#1a1510] overflow-x-hidden">
         <Providers>{children}</Providers>
         <Toaster 
           position="bottom-right"

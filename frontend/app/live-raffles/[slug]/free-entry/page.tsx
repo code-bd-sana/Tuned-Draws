@@ -20,38 +20,38 @@ export default async function FreeEntryPage({ params }: PageProps) {
   return (
     <>
       <WebsiteNavbar />
-      <main className="flex-grow bg-[#14110F] bg-tachometer-grid pt-28 pb-20 text-white selection:bg-[#94632F] selection:text-white">
+      <main className="wedding-page flex-grow bg-white pt-28 pb-20 text-[#1a1510] selection:bg-[#b8843d] selection:text-white">
         <div className="container-custom max-w-3xl">
           <Link
             href={`/live-raffles/${slug}`}
-            className="text-xs font-heading font-bold uppercase tracking-wider text-[#B6AA9C] hover:text-[#D4A863] transition-colors flex items-center gap-1.5 mb-8 w-fit"
+            className="text-xs font-heading font-bold uppercase tracking-wider text-[#6e6255] hover:text-[#8d632b] transition-colors flex items-center gap-1.5 mb-8 w-fit"
           >
             ← Back to Competition
           </Link>
           
-          <div className="rounded-2xl border border-white/10 bg-[#211C18] p-6 shadow-2xl md:p-10">
-            <h1 className="font-heading font-black text-3xl text-white mb-6 uppercase tracking-tight">
+          <div className="rounded-2xl border border-[rgba(126,93,47,0.18)] bg-white p-6 shadow-[0_4px_20px_rgba(0,0,0,0.06)] md:p-10">
+            <h1 className="font-serif text-3xl text-[#1a1510] mb-6">
               Free Postal Entry Protocol
             </h1>
             
-            <div className="space-y-6 text-sm text-[#B6AA9C] leading-relaxed font-sans">
+            <div className="space-y-6 text-sm text-[#6e6255] leading-relaxed font-sans">
               <p>
                 To enter this competition for free by post, you must send an unenclosed postcard containing the following information:
               </p>
               
-              <ul className="list-disc pl-5 space-y-2 text-[#D4A863]">
-                <li><span className="text-[#E5DCCD]">The title of the wedding competition you wish to enter.</span></li>
-                <li><span className="text-[#E5DCCD]">Your full legal name and residential address.</span></li>
-                <li><span className="text-[#E5DCCD]">Your date of birth (you must be 18 or older).</span></li>
-                <li><span className="text-[#E5DCCD]">Your contact telephone number and registered account email address.</span></li>
-                <li><span className="text-[#E5DCCD]">The correct answer to the competition qualifying question (if applicable).</span></li>
+              <ul className="list-disc pl-5 space-y-2 text-[#8d632b]">
+                <li><span className="text-[#1a1510]">The title of the wedding competition you wish to enter.</span></li>
+                <li><span className="text-[#1a1510]">Your full legal name and residential address.</span></li>
+                <li><span className="text-[#1a1510]">Your date of birth (you must be 18 or older).</span></li>
+                <li><span className="text-[#1a1510]">Your contact telephone number and registered account email address.</span></li>
+                <li><span className="text-[#1a1510]">The correct answer to the competition qualifying question (if applicable).</span></li>
               </ul>
               
-              <div className="bg-[#302820] border border-white/10 p-5 rounded-xl my-6">
-                <h3 className="font-heading font-bold text-white mb-2 uppercase text-xs tracking-wider">
+              <div className="bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] p-5 rounded-xl my-6">
+                <h3 className="font-heading font-bold text-[#8d632b] mb-2 uppercase text-xs tracking-wider">
                   Send your entry to:
                 </h3>
-                <p className="text-[#E5DCCD] font-mono text-xs leading-relaxed">
+                <p className="text-[#1a1510] font-mono text-xs leading-relaxed">
                   Wedding Draws Ltd<br />
                   Synergy House, Lawson Street<br />
                   North Shields<br />
@@ -59,10 +59,10 @@ export default async function FreeEntryPage({ params }: PageProps) {
                 </p>
               </div>
               
-              <p className="font-bold text-white font-heading text-xs uppercase tracking-wider">
+              <p className="font-bold text-[#1a1510] font-heading text-xs uppercase tracking-wider">
                 Regulatory Requirements:
               </p>
-              <ul className="list-disc pl-5 space-y-2 text-[#B6AA9C]">
+              <ul className="list-disc pl-5 space-y-2 text-[#6e6255]">
                 <li>Postal entries are limited to one entry per household per competition.</li>
                 <li>Your entry must arrive before the closing date of the draw. Entries received after this date will not be processed.</li>
                 <li>All free entries must be handwritten and clearly legible. Illegible entries will be disqualified.</li>

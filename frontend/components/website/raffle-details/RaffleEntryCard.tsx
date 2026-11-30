@@ -618,7 +618,7 @@ export default function RaffleEntryCard({ raffle }: RaffleEntryCardProps) {
               type="button"
               onClick={handleAddToBasket}
               disabled={isEnded || isPersonalLimitReached || isPurchasing}
-              className="w-full h-12 rounded-xl font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 bg-white/5 border border-white/20 text-white hover:border-[#D4A863] hover:text-[#D4A863] hover:bg-[#D4A863]/10 shadow-xs active:scale-98 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full h-12 rounded-xl font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center gap-2 bg-white border border-[rgba(126,93,47,0.25)] text-[#1a1510] hover:border-[#8d632b] hover:text-[#8d632b] hover:bg-[#fbf5e9] shadow-xs active:scale-98 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
             >
               <svg
                 xmlns='http://www.w3.org/2000/svg'
@@ -643,8 +643,8 @@ export default function RaffleEntryCard({ raffle }: RaffleEntryCardProps) {
             disabled={isEnded || isPersonalLimitReached || isPurchasing}
             className={`w-full h-12 rounded-xl font-heading font-bold text-xs uppercase tracking-wider transition-all flex items-center justify-center shadow-md active:scale-98 cursor-pointer ${
               isEnded || isPersonalLimitReached || isPurchasing
-                ? 'bg-elevated border border-border text-text-muted cursor-not-allowed'
-                : 'bg-primary hover:bg-primary-hover text-white'
+                ? 'bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] text-[#6e6255] cursor-not-allowed'
+                : 'btn-racing-red text-[#241a0e]'
             }`}
           >
             {isPurchasing ? (

@@ -74,15 +74,15 @@ export default function PricingPlanCard({ plan, billingCycle, dbPlan }: PricingP
   return (
     <div
       className={cn(
-        "relative flex w-full flex-col rounded-2xl p-7 sm:p-8 backdrop-blur-md transition-all duration-300 hover:-translate-y-2",
+        "relative flex w-full flex-col rounded-2xl p-7 sm:p-8 backdrop-blur-md transition-all duration-300 hover:-translate-y-1",
         plan.isFeatured
-          ? "border-2 border-[#D4A863] bg-[#211C18] shadow-[0_0_35px_rgba(212,168,99,0.25)] ring-1 ring-[#D4A863]/50"
-          : "border border-white/10 bg-[#211C18]/80 hover:border-[#D4A863]/40 hover:shadow-[0_10px_30px_rgba(212,168,99,0.15)]"
+          ? "border-2 border-[#8d632b] bg-white shadow-xl ring-1 ring-[#8d632b]/40"
+          : "border border-[rgba(126,93,47,0.18)] bg-white shadow-[0_4px_20px_rgba(0,0,0,0.05)] hover:border-[rgba(126,93,47,0.35)] hover:shadow-[0_8px_30px_rgba(148,103,40,0.1)]"
       )}
     >
       {/* Featured Ribbon Badge */}
       {plan.isFeatured && plan.badgeLabel && (
-        <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-[#94632F] to-[#70471F] text-white rounded-full px-4 py-1 shadow-[0_0_15px_rgba(212,168,99,0.5)] font-heading font-black text-[10px] tracking-widest uppercase flex items-center gap-1.5">
+        <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-[#b8843d] to-[#8d632b] text-white rounded-full px-4 py-1 shadow-sm font-heading font-bold text-[10px] tracking-widest uppercase flex items-center gap-1.5">
           <span className="h-1.5 w-1.5 rounded-full bg-white animate-pulse" />
           <span>{plan.badgeLabel}</span>
         </div>
@@ -90,38 +90,38 @@ export default function PricingPlanCard({ plan, billingCycle, dbPlan }: PricingP
 
       {/* Plan Header */}
       <div className="flex flex-col items-start mb-6">
-        <h3 className="font-heading font-black text-xl text-white uppercase tracking-wider">
+        <h3 className="font-serif font-bold text-2xl text-[#1a1510]">
           {plan.name}
         </h3>
 
         {/* Price Tag */}
         <div className="flex items-baseline gap-1.5 mt-3">
-          <span className="font-heading font-black text-4xl sm:text-5xl text-white select-none tracking-tight">
+          <span className="font-serif font-bold text-4xl sm:text-5xl text-[#1a1510] select-none tracking-tight">
             £{price}
           </span>
-          <span className="font-sans text-xs font-bold text-[#B6AA9C] select-none">
+          <span className="font-sans text-xs font-bold text-[#6e6255] select-none">
             {price === 0 ? " forever" : "/month"}
           </span>
         </div>
 
         {isYearly && plan.monthlyPrice > 0 ? (
-          <span className="font-heading font-bold text-[10px] uppercase tracking-wider text-[#D4A863] mt-2 select-none bg-[#D4A863]/10 border border-[#D4A863]/30 px-2.5 py-0.5 rounded-full shadow-[0_0_10px_rgba(212,168,99,0.15)]">
+          <span className="font-heading font-bold text-[10px] uppercase tracking-wider text-[#8d632b] mt-2 select-none bg-[#fbf5e9] border border-[rgba(126,93,47,0.22)] px-2.5 py-0.5 rounded-full shadow-xs">
             £{price * 12}/yr billed annually (Save 20%)
           </span>
         ) : !isYearly && plan.monthlyPrice > 0 ? (
-          <span className="font-sans text-xs text-[#B6AA9C] mt-2 select-none">
+          <span className="font-sans text-xs text-[#6e6255] mt-2 select-none">
             Billed monthly
           </span>
         ) : null}
       </div>
 
       {/* Commission Level Label */}
-      <div className="inline-flex items-center bg-[#D4A863]/10 border border-[#D4A863]/25 px-3.5 py-1.5 rounded-full text-xs font-heading font-black text-white select-none w-fit mb-6 uppercase tracking-wider">
-        <span className="text-[#D4A863] mr-1.5">●</span> {plan.commissionLabel}
+      <div className="inline-flex items-center bg-[#fbf5e9] border border-[rgba(126,93,47,0.22)] px-3.5 py-1.5 rounded-full text-xs font-heading font-bold text-[#8d632b] select-none w-fit mb-6 uppercase tracking-wider">
+        <span className="text-[#8d632b] mr-1.5">●</span> {plan.commissionLabel}
       </div>
 
       {/* Divider */}
-      <div className="h-px bg-white/10 w-full mb-6" />
+      <div className="h-px bg-[rgba(126,93,47,0.12)] w-full mb-6" />
 
       {/* Feature List */}
       <ul className="flex-1 flex flex-col gap-3.5 mb-8">
@@ -130,32 +130,32 @@ export default function PricingPlanCard({ plan, billingCycle, dbPlan }: PricingP
             key={feature.id}
             className={cn(
               "flex items-center gap-3 font-sans text-xs md:text-sm font-medium transition-all duration-200",
-              feature.included ? "text-[#E5DCCD]" : "text-[#B6AA9C]/40 line-through"
+              feature.included ? "text-[#1a1510]" : "text-[#6e6255]/40 line-through"
             )}
           >
             {/* Check or Dash SVG icon */}
             {feature.included ? (
-              <div className="w-5 h-5 rounded-full bg-[#D4A863]/15 border border-[#D4A863]/30 flex items-center justify-center shrink-0">
+              <div className="w-5 h-5 rounded-full bg-[#fbf5e9] border border-[rgba(126,93,47,0.25)] flex items-center justify-center shrink-0">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
                   viewBox="0 0 24 24"
                   strokeWidth={3}
                   stroke="currentColor"
-                  className="w-3.5 h-3.5 text-[#D4A863]"
+                  className="w-3.5 h-3.5 text-[#8d632b]"
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" d="m4.5 12.75 6 6 9-13.5" />
                 </svg>
               </div>
             ) : (
-              <div className="w-5 h-5 rounded-full bg-white/5 border border-white/5 flex items-center justify-center shrink-0">
+              <div className="w-5 h-5 rounded-full bg-[#fbf9f5] border border-[rgba(126,93,47,0.15)] flex items-center justify-center shrink-0">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
                   viewBox="0 0 24 24"
                   strokeWidth={2.5}
                   stroke="currentColor"
-                  className="w-3.5 h-3.5 text-white/20"
+                  className="w-3.5 h-3.5 text-[#6e6255]/30"
                 >
                   <path strokeLinecap="round" strokeLinejoin="round" d="M5 12h14" />
                 </svg>
@@ -171,7 +171,7 @@ export default function PricingPlanCard({ plan, billingCycle, dbPlan }: PricingP
         {plan.isFeatured ? (
           <button
             type="button"
-            className="w-full py-3.5 rounded-xl font-heading text-xs font-black uppercase tracking-wider text-white bg-gradient-to-r from-[#94632F] to-[#70471F] shadow-[0_0_20px_rgba(212,168,99,0.4)] transition-all duration-300 hover:shadow-[0_0_30px_rgba(212,168,99,0.7)] hover:scale-[1.02] active:scale-98 disabled:opacity-50 cursor-pointer flex justify-center items-center gap-2"
+            className="btn-racing-red w-full py-3.5 rounded-xl font-heading text-xs font-bold uppercase tracking-wider text-[#241a0e] shadow-md transition-all duration-300 hover:scale-[1.01] active:scale-98 disabled:opacity-50 cursor-pointer flex justify-center items-center gap-2"
             onClick={handleSubscribe}
             disabled={loading}
           >
@@ -180,7 +180,7 @@ export default function PricingPlanCard({ plan, billingCycle, dbPlan }: PricingP
         ) : (
           <button
             type="button"
-            className="w-full py-3.5 rounded-xl font-heading text-xs font-black uppercase tracking-wider text-white border border-white/20 bg-white/5 backdrop-blur-md transition-all duration-300 hover:border-white/40 hover:bg-white/10 hover:scale-[1.02] active:scale-98 disabled:opacity-50 cursor-pointer flex justify-center items-center gap-2"
+            className="w-full py-3.5 rounded-xl font-heading text-xs font-bold uppercase tracking-wider text-[#1a1510] border border-[rgba(126,93,47,0.25)] bg-white transition-all duration-300 hover:border-[#8d632b] hover:text-[#8d632b] hover:scale-[1.01] active:scale-98 disabled:opacity-50 cursor-pointer flex justify-center items-center gap-2 shadow-xs"
             onClick={handleSubscribe}
             disabled={loading}
           >

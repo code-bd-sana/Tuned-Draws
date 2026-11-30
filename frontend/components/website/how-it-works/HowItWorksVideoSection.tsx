@@ -42,14 +42,13 @@ export default function HowItWorksVideoSection() {
           onClick={() => setModalOpen(true)}
           className="relative w-full max-w-[1010px] aspect-[1010/526] rounded-card border border-border overflow-hidden cursor-pointer shadow-card group hover:border-primary transition-all duration-500 ease-out"
         >
-          {/* Card background 3D illustration image */}
+          {/* Card background wedding illustration image */}
           <Image
-            src="http://localhost:3845/assets/526657551df58b8e03d621873eaa6a0575eb6137.png"
+            src="/images/wedding-reception.png"
             alt="Watch How Wedding Draws Works"
             fill
             sizes="(max-width: 768px) 100vw, 1010px"
-            className="object-cover opacity-80 group-hover:scale-[1.02] group-hover:opacity-95 transition-all duration-700 ease-out"
-            unoptimized
+            className="object-cover opacity-85 group-hover:scale-[1.02] group-hover:opacity-95 transition-all duration-700 ease-out"
           />
 
           {/* Red play button circle overlay */}

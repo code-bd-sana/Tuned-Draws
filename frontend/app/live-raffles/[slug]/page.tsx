@@ -183,9 +183,9 @@ export default async function LiveRaffleDetailPage({ params }: PageProps) {
       {/* Sticky top navbar */}
       <WebsiteNavbar />
 
-      <main className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white pt-20 md:pt-[68px] selection:bg-[#94632F] selection:text-white">
+      <main className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510] pt-20 md:pt-[68px] selection:bg-[#b8843d] selection:text-white">
         {/* Main Details Section */}
-        <section className="py-10 md:py-14 flex-grow">
+        <section className="py-10 md:py-14 flex-grow bg-white">
           <div className="container-custom">
 
             {/* Grid Layout: two-column desktop, single-column stacked mobile */}
@@ -205,7 +205,7 @@ export default async function LiveRaffleDetailPage({ params }: PageProps) {
 
                 {/* Title & Badges */}
                 <div className="flex flex-col gap-3 mt-2">
-                  <h1 className="font-heading font-black text-3xl md:text-4xl text-white tracking-tight">
+                  <h1 className="font-serif text-3xl md:text-4xl text-[#1a1510] tracking-tight">
                     {raffle.title}
                   </h1>
 

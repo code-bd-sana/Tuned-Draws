@@ -15,42 +15,42 @@ export default function HostRulesPage() {
   return (
     <>
       <WebsiteNavbar />
-      <main className="flex-grow bg-[#14110F] bg-tachometer-grid pt-28 pb-24 text-white selection:bg-[#94632F] selection:text-white">
+      <main className="wedding-page flex-grow bg-white pt-28 pb-24 text-[#1a1510] selection:bg-[#94632F] selection:text-white">
         <div className="container-custom max-w-4xl mx-auto px-4">
           <Link
             href="/"
-            className="text-xs font-semibold text-[#B6AA9C] hover:text-white transition-colors inline-flex items-center gap-1.5 mb-8"
+            className="text-xs font-semibold text-[#6e6255] hover:text-[#8d632b] transition-colors inline-flex items-center gap-1.5 mb-8"
           >
             <ArrowLeft className="w-4 h-4" />
             Back to Home
           </Link>
 
-          <div className="rounded-2xl border border-white/10 bg-[#211C18] p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+          <div className="rounded-2xl border border-[rgba(126,93,47,0.18)] bg-white p-6 sm:p-10 shadow-[0_4px_20px_rgba(0,0,0,0.05)] relative overflow-hidden">
             {/* Header accent */}
             <div className="flex items-center gap-2 mb-2">
-              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider bg-[#D4A863]/10 border border-[#D4A863]/30 text-[#D4A863]">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider bg-[#fbf9f5] border border-[rgba(126,93,47,0.25)] text-[#8d632b]">
                 <ShieldCheck className="w-3.5 h-3.5" />
                 Verified Merchant Standard
               </span>
             </div>
 
-            <h1 className="font-heading font-black text-3xl sm:text-4xl text-white uppercase tracking-tight mb-4">
+            <h1 className="font-['Georgia',serif] font-normal text-3xl sm:text-4xl text-[#1a1510] tracking-tight mb-4">
               Host Rules &amp; Operational Standards
             </h1>
 
-            <p className="font-sans text-sm text-[#B6AA9C] leading-relaxed mb-8">
-              As a Verified Host on <strong className="text-white">Wedding Draws</strong>, you are expected to maintain the highest standards of integrity, transparency, and timely customer service. Please review our mandatory guidelines below.
+            <p className="font-sans text-sm text-[#6e6255] leading-relaxed mb-8">
+              As a Verified Host on <strong className="text-[#1a1510]">Wedding Draws</strong>, you are expected to maintain the highest standards of integrity, transparency, and timely customer service. Please review our mandatory guidelines below.
             </p>
 
             {/* Operational Standards Grid */}
-            <div className="space-y-6 text-sm text-[#B6AA9C] leading-relaxed font-sans">
+            <div className="space-y-6 text-sm text-[#6e6255] leading-relaxed font-sans">
               {/* Rule 1 */}
-              <div className="p-5 rounded-xl bg-white/5 border border-white/5 hover:border-white/10 transition-colors">
+              <div className="p-5 rounded-xl bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] hover:border-[rgba(126,93,47,0.3)] transition-colors">
                 <div className="flex items-center gap-3 mb-2.5">
-                  <div className="w-8 h-8 rounded-lg bg-[#D4A863]/10 border border-[#D4A863]/30 flex items-center justify-center text-[#D4A863] shrink-0">
+                  <div className="w-8 h-8 rounded-lg bg-white border border-[rgba(126,93,47,0.25)] flex items-center justify-center text-[#8d632b] shrink-0 shadow-xs">
                     <Award className="w-4 h-4" />
                   </div>
-                  <h3 className="font-heading font-black text-base text-white uppercase tracking-wide">
+                  <h3 className="font-['Georgia',serif] font-bold text-base text-[#1a1510] tracking-wide">
                     1. Prize Authenticity &amp; Accuracy
                   </h3>
                 </div>
@@ -60,12 +60,12 @@ export default function HostRulesPage() {
               </div>
 
               {/* Rule 2 */}
-              <div className="p-5 rounded-xl bg-white/5 border border-white/5 hover:border-white/10 transition-colors">
+              <div className="p-5 rounded-xl bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] hover:border-[rgba(126,93,47,0.3)] transition-colors">
                 <div className="flex items-center gap-3 mb-2.5">
-                  <div className="w-8 h-8 rounded-lg bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 shrink-0">
+                  <div className="w-8 h-8 rounded-lg bg-blue-50 border border-blue-200 flex items-center justify-center text-blue-600 shrink-0">
                     <Radio className="w-4 h-4" />
                   </div>
-                  <h3 className="font-heading font-black text-base text-white uppercase tracking-wide">
+                  <h3 className="font-['Georgia',serif] font-bold text-base text-[#1a1510] tracking-wide">
                     2. Live Draws &amp; Random Number Audit
                   </h3>
                 </div>
@@ -75,12 +75,12 @@ export default function HostRulesPage() {
               </div>
 
               {/* Rule 3 */}
-              <div className="p-5 rounded-xl bg-white/5 border border-white/5 hover:border-white/10 transition-colors">
+              <div className="p-5 rounded-xl bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] hover:border-[rgba(126,93,47,0.3)] transition-colors">
                 <div className="flex items-center gap-3 mb-2.5">
-                  <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 shrink-0">
+                  <div className="w-8 h-8 rounded-lg bg-emerald-50 border border-emerald-200 flex items-center justify-center text-emerald-600 shrink-0">
                     <Truck className="w-4 h-4" />
                   </div>
-                  <h3 className="font-heading font-black text-base text-white uppercase tracking-wide">
+                  <h3 className="font-['Georgia',serif] font-bold text-base text-[#1a1510] tracking-wide">
                     3. Dispatch &amp; Prize Delivery Timeline
                   </h3>
                 </div>
@@ -90,12 +90,12 @@ export default function HostRulesPage() {
               </div>
 
               {/* Rule 4 */}
-              <div className="p-5 rounded-xl bg-white/5 border border-white/5 hover:border-white/10 transition-colors">
+              <div className="p-5 rounded-xl bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] hover:border-[rgba(126,93,47,0.3)] transition-colors">
                 <div className="flex items-center gap-3 mb-2.5">
-                  <div className="w-8 h-8 rounded-lg bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 shrink-0">
+                  <div className="w-8 h-8 rounded-lg bg-amber-50 border border-amber-200 flex items-center justify-center text-amber-600 shrink-0">
                     <AlertCircle className="w-4 h-4" />
                   </div>
-                  <h3 className="font-heading font-black text-base text-white uppercase tracking-wide">
+                  <h3 className="font-['Georgia',serif] font-bold text-base text-[#1a1510] tracking-wide">
                     4. Anti-Fraud &amp; Zero Shill Policy
                   </h3>
                 </div>
@@ -104,15 +104,15 @@ export default function HostRulesPage() {
                 </p>
               </div>
 
-              <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
-                <p className="text-xs text-[#B6AA9C]">
+              <div className="mt-10 pt-6 border-t border-[rgba(126,93,47,0.15)] flex flex-col sm:flex-row items-center justify-between gap-4">
+                <p className="text-xs text-[#6e6255]">
                   Need guidance on host compliance or draw scheduling?
                 </p>
                 <Link
                   href="/contact"
-                  className="px-5 py-2.5 rounded-xl bg-[#94632F] hover:bg-[#9B6A2F] text-white font-heading font-bold text-xs uppercase tracking-wider transition-all shadow-[0_0_15px_rgba(212,168,99,0.35)] shrink-0"
+                  className="btn-racing-red px-5 py-2.5 rounded-xl text-white font-heading font-black text-xs uppercase tracking-wider transition-all shadow-[0_4px_14px_rgba(141,99,43,0.3)] shrink-0"
                 >
-                  Contact Support Crew
+                  Contact Concierge Team
                 </Link>
               </div>
             </div>

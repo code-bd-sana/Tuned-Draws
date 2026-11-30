@@ -18,26 +18,23 @@ export default function WinnerHighlightCard() {
   );
 
   return (
-    <section className="select-none border-t border-white/10 bg-[#14110F] py-16 md:py-24 text-white relative">
-      {/* Ambient Red Glow */}
-      <div className="pointer-events-none absolute top-1/2 left-1/4 -translate-y-1/2 w-[500px] h-[300px] bg-[#D4A863]/8 rounded-full blur-[140px]" />
-
+    <section className="select-none border-t border-[rgba(126,93,47,0.18)] bg-[#fbf9f5] py-16 md:py-24 text-[#1a1510] relative">
       <div className="container-custom relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 md:gap-14 items-center max-w-6xl mx-auto">
           
           {/* LEFT: Featured Winner Photo Card */}
           <div className="lg:col-span-6 w-full">
-            <div className="relative w-full h-[320px] sm:h-[380px] md:h-[420px] rounded-2xl border border-white/10 overflow-hidden bg-[#211C18] shadow-2xl group">
+            <div className="relative w-full h-[320px] sm:h-[380px] md:h-[420px] rounded-2xl border border-[rgba(126,93,47,0.18)] overflow-hidden bg-white shadow-xl group">
               <Image
                 src="/images/wedding-flowers.png"
                 alt="Ivory and blush wedding flowers"
                 fill
                 sizes="(max-width: 1024px) 100vw, 500px"
-                className="object-cover opacity-85 group-hover:scale-105 transition-transform duration-500"
+                className="object-cover group-hover:scale-105 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#14110F] via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#14110F]/60 via-transparent to-transparent" />
               {/* Overlay Label Badge */}
-              <div className="absolute bottom-5 left-5 bg-[#14110F]/85 backdrop-blur-md border border-white/15 px-4 py-1.5 rounded-full text-[10px] font-heading font-black text-[#D4A863] tracking-widest uppercase shadow-md">
+              <div className="absolute bottom-5 left-5 bg-white/95 backdrop-blur-md border border-[rgba(126,93,47,0.2)] px-4 py-1.5 rounded-full text-[10px] font-heading font-bold text-[#8d632b] tracking-widest uppercase shadow-md">
                 Moments to celebrate
               </div>
             </div>
@@ -47,15 +44,15 @@ export default function WinnerHighlightCard() {
           <div className="lg:col-span-6 flex flex-col gap-6 text-left">
             <div className="shrink-0">{quoteIcon}</div>
             
-            <p className="font-heading font-black text-xl sm:text-2xl md:text-3xl text-white leading-relaxed uppercase tracking-tight">
+            <p className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#1a1510] leading-snug tracking-tight">
               Every celebration begins with a dream. Discover the stories and prizes shared by our community.
             </p>
 
-            <div className="flex flex-col gap-1 border-l-2 border-[#D4A863] pl-4">
-              <span className="font-heading font-black text-sm sm:text-base text-white">
+            <div className="flex flex-col gap-1 border-l-2 border-[#8d632b] pl-4">
+              <span className="font-serif font-bold text-base sm:text-lg text-[#1a1510]">
                 Your story could be next
               </span>
-              <span className="font-sans text-xs sm:text-sm text-[#B6AA9C]">
+              <span className="font-sans text-xs sm:text-sm text-[#6e6255]">
                 Explore competitions and discover something special.
               </span>
             </div>

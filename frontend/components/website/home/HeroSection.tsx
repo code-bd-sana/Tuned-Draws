@@ -25,7 +25,7 @@ export default function HeroSection() {
             <p className="wedding-hero-description mx-auto mt-6 max-w-md text-base leading-relaxed text-[#eee7db]/85 lg:mx-0 sm:text-lg">Discover beautiful prizes, unforgettable experiences and special touches for your big day from wedding suppliers.</p>
             <div className="wedding-hero-actions mt-9 flex flex-wrap justify-center gap-4 lg:justify-start">
               <Link href="/live-raffles" className="btn-racing-red inline-flex items-center justify-center gap-4 rounded-full px-8 py-4 text-xs font-bold uppercase tracking-wider">Explore competitions <ArrowRight className="h-4 w-4" /></Link>
-              <Link href="/how-it-works" className="inline-flex items-center justify-center rounded-full border border-[#d4ad6f]/70 bg-black/20 px-8 py-4 text-xs font-bold uppercase tracking-wider text-white transition hover:bg-white/10">How it works</Link>
+              <Link href="/how-it-works" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#e7c48d] bg-white px-8 py-4 text-xs font-bold uppercase tracking-wider text-[#17120d] shadow-[0_4px_24px_rgba(0,0,0,0.35)] transition-all duration-300 hover:bg-[#e7c48d] hover:border-[#e7c48d] hover:text-[#17120d] hover:shadow-[0_0_25px_rgba(231,196,141,0.6)]">How it works</Link>
             </div>
             <div className="mt-10 hidden max-w-xl grid-cols-3 gap-4 border-t border-[#d8c3a0]/25 pt-6 text-left md:grid">
               <div className="flex items-center gap-3"><Diamond className="h-6 w-6 shrink-0 text-[#d4ad6f]" strokeWidth={1.4} /><span className="text-[10px] uppercase tracking-wider text-white/70"><strong className="block font-serif text-sm normal-case tracking-normal text-[#edca8d]">Special prizes</strong>For your big day</span></div>
@@ -35,13 +35,13 @@ export default function HeroSection() {
           </div>
         </div>
       </section>
-      <section className="wedding-benefits border-y border-white/10 bg-[#171310] text-white">
+      <section className="wedding-benefits bg-[#faf6ef] text-[#17130f]">
         <div className="container-custom grid grid-cols-2 gap-y-7 py-8 md:grid-cols-4">
           {benefits.map(({ icon: Icon, title, text }) => (
-            <div key={title} className="flex flex-col items-center gap-2 px-3 text-center md:border-r md:border-white/10 md:last:border-0">
-              <Icon className="h-8 w-8 text-[#D4A863]" strokeWidth={1.4} />
-              <h2 className="text-[11px] font-bold uppercase tracking-wider text-white">{title}</h2>
-              <p className="text-xs text-[#B6AA9C]">{text}</p>
+            <div key={title} className="flex flex-col items-center gap-2 px-3 text-center md:border-r md:border-[#dcc9ad] md:last:border-0">
+              <Icon className="h-8 w-8 text-[#a97831]" strokeWidth={1.4} />
+              <h2 className="text-[11px] font-bold uppercase tracking-wider">{title}</h2>
+              <p className="text-xs text-[#625c53]">{text}</p>
             </div>
           ))}
         </div>

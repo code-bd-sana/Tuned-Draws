@@ -61,7 +61,7 @@ export default async function AdminPage() {
     <>
       <WebsiteNavbar />
 
-      <main className="min-h-screen flex flex-col bg-bg pt-20 lg:pt-[66px] pb-12 relative">
+      <main className="wedding-page min-h-screen flex flex-col bg-bg pt-20 lg:pt-[66px] pb-12 relative">
         <div className="container-custom flex-1 flex flex-col justify-center">
           {isAuthenticated ? (
             <LeadsTable initialLeads={leads} />

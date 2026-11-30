@@ -14,7 +14,7 @@ export default function TermsPage() {
   return (
     <>
       <WebsiteNavbar />
-      <main className="min-h-screen bg-[#14110F] bg-tachometer-grid text-white">
+      <main className="wedding-page min-h-screen bg-white text-[#1a1510]">
         <TermsContent />
       </main>
       <WebsiteFooter />

@@ -22,7 +22,7 @@ export default function WinnersPage() {
       {/* Sticky top navbar */}
       <WebsiteNavbar />
 
-      <main className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white selection:bg-[#94632F] selection:text-white">
+      <main className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510] selection:bg-[#b8843d] selection:text-white">
         {/* Page Hero with stats counters */}
         <WinnersHero />
 

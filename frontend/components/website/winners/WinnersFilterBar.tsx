@@ -20,7 +20,7 @@ export default function WinnersFilterBar({
   setSortBy,
 }: WinnersFilterBarProps) {
   return (
-    <div className="sticky top-[60px] md:top-[68px] z-30 select-none border-y border-white/10 bg-[#14110F]/90 py-3.5 shadow-[0_8px_30px_rgba(0,0,0,0.7)] backdrop-blur-xl">
+    <div className="sticky top-[60px] md:top-[68px] z-30 select-none border-y border-[rgba(126,93,47,0.18)] bg-white/95 py-3.5 shadow-sm backdrop-blur-md">
       <div className="container-custom flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
         
         {/* Timeline Toggles */}
@@ -28,10 +28,10 @@ export default function WinnersFilterBar({
           <button
             onClick={() => setActiveTab("all")}
             className={cn(
-              "px-4 py-2 rounded-xl border font-heading text-xs font-black uppercase tracking-wider transition-all duration-200 cursor-pointer shrink-0 select-none",
+              "px-4 py-2 rounded-xl border font-heading text-xs font-bold uppercase tracking-wider transition-all duration-200 cursor-pointer shrink-0 select-none",
               activeTab === "all"
-                ? "bg-[#94632F] border-[#D4A863] text-white shadow-[0_0_15px_rgba(212,168,99,0.4)]"
-                : "border-white/10 bg-[#211C18] text-[#B6AA9C] hover:border-[#D4A863]/40 hover:text-white"
+                ? "bg-[#8d632b] border-[#8d632b] text-white shadow-sm"
+                : "border-[rgba(126,93,47,0.2)] bg-white text-[#6e6255] hover:border-[#8d632b]/60 hover:text-[#1a1510]"
             )}
           >
             All Time
@@ -39,10 +39,10 @@ export default function WinnersFilterBar({
           <button
             onClick={() => setActiveTab("month")}
             className={cn(
-              "px-4 py-2 rounded-xl border font-heading text-xs font-black uppercase tracking-wider transition-all duration-200 cursor-pointer shrink-0 select-none",
+              "px-4 py-2 rounded-xl border font-heading text-xs font-bold uppercase tracking-wider transition-all duration-200 cursor-pointer shrink-0 select-none",
               activeTab === "month"
-                ? "bg-[#94632F] border-[#D4A863] text-white shadow-[0_0_15px_rgba(212,168,99,0.4)]"
-                : "border-white/10 bg-[#211C18] text-[#B6AA9C] hover:border-[#D4A863]/40 hover:text-white"
+                ? "bg-[#8d632b] border-[#8d632b] text-white shadow-sm"
+                : "border-[rgba(126,93,47,0.2)] bg-white text-[#6e6255] hover:border-[#8d632b]/60 hover:text-[#1a1510]"
             )}
           >
             This Month
@@ -50,10 +50,10 @@ export default function WinnersFilterBar({
           <button
             onClick={() => setActiveTab("week")}
             className={cn(
-              "px-4 py-2 rounded-xl border font-heading text-xs font-black uppercase tracking-wider transition-all duration-200 cursor-pointer shrink-0 select-none",
+              "px-4 py-2 rounded-xl border font-heading text-xs font-bold uppercase tracking-wider transition-all duration-200 cursor-pointer shrink-0 select-none",
               activeTab === "week"
-                ? "bg-[#94632F] border-[#D4A863] text-white shadow-[0_0_15px_rgba(212,168,99,0.4)]"
-                : "border-white/10 bg-[#211C18] text-[#B6AA9C] hover:border-[#D4A863]/40 hover:text-white"
+                ? "bg-[#8d632b] border-[#8d632b] text-white shadow-sm"
+                : "border-[rgba(126,93,47,0.2)] bg-white text-[#6e6255] hover:border-[#8d632b]/60 hover:text-[#1a1510]"
             )}
           >
             This Week
@@ -65,15 +65,15 @@ export default function WinnersFilterBar({
           <select
             value={sortBy}
             onChange={(e) => setSortBy(e.target.value as "newest" | "oldest")}
-            className="w-full appearance-none rounded-xl border border-white/10 bg-[#211C18] px-4 py-2.5 font-heading text-xs font-bold uppercase tracking-wider text-[#E5DCCD] transition-colors duration-200 hover:border-[#D4A863]/40 cursor-pointer outline-none focus:border-[#D4A863]"
+            className="w-full appearance-none rounded-xl border border-[rgba(126,93,47,0.2)] bg-white px-4 py-2.5 font-heading text-xs font-bold uppercase tracking-wider text-[#1a1510] transition-colors duration-200 hover:border-[#8d632b]/60 cursor-pointer outline-none focus:border-[#8d632b]"
             aria-label="Sort Winner Records"
           >
-            <option value="newest" className="bg-[#211C18] text-white">Newest First</option>
-            <option value="oldest" className="bg-[#211C18] text-white">Oldest First</option>
+            <option value="newest" className="bg-white text-[#1a1510]">Newest First</option>
+            <option value="oldest" className="bg-white text-[#1a1510]">Oldest First</option>
           </select>
           
           {/* Custom Select Chevron Icon */}
-          <div className="absolute inset-y-0 right-4 flex items-center pointer-events-none text-[#D4A863]">
+          <div className="absolute inset-y-0 right-4 flex items-center pointer-events-none text-[#8d632b]">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"

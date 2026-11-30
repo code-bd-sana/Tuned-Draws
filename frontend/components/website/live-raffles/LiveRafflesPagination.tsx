@@ -20,7 +20,7 @@ export default function LiveRafflesPagination({
   const pages = Array.from({ length: totalPages }, (_, i) => i + 1);
 
   return (
-    <div className="flex items-center justify-center gap-2 py-8 mt-12 border-t border-white/10 font-sans">
+    <div className="flex items-center justify-center gap-2 py-8 mt-12 border-t border-[rgba(126,93,47,0.15)] font-sans">
       {/* Prev Button */}
       <button
         onClick={() => currentPage > 1 && onPageChange(currentPage - 1)}
@@ -28,8 +28,8 @@ export default function LiveRafflesPagination({
         className={cn(
           "px-4 py-2 text-xs font-heading font-bold uppercase tracking-wider rounded-xl border select-none transition-all duration-200",
           currentPage === 1
-            ? "border-white/5 text-[#B6AA9C]/40 bg-[#211C18]/40 cursor-not-allowed"
-            : "border-white/10 text-[#E5DCCD] hover:text-white hover:border-[#D4A863]/50 bg-[#211C18] cursor-pointer"
+            ? "border-[rgba(126,93,47,0.1)] text-[#6e6255]/40 bg-[#fbf9f5] cursor-not-allowed"
+            : "border-[rgba(126,93,47,0.2)] text-[#1a1510] hover:text-[#8d632b] hover:border-[#8d632b] bg-white cursor-pointer shadow-sm"
         )}
       >
         ← Prev
@@ -42,10 +42,10 @@ export default function LiveRafflesPagination({
             key={p}
             onClick={() => onPageChange(p)}
             className={cn(
-              "w-9 h-9 text-xs font-heading font-black rounded-xl border flex items-center justify-center transition-all duration-200 cursor-pointer select-none",
+              "w-9 h-9 text-xs font-heading font-bold rounded-xl border flex items-center justify-center transition-all duration-200 cursor-pointer select-none",
               currentPage === p
-                ? "bg-[#94632F] border-[#D4A863] text-white shadow-[0_0_15px_rgba(212,168,99,0.4)]"
-                : "bg-[#211C18] border-white/10 text-[#B6AA9C] hover:text-white hover:border-[#D4A863]/40"
+                ? "bg-[#8d632b] border-[#8d632b] text-white shadow-sm"
+                : "bg-white border-[rgba(126,93,47,0.2)] text-[#6e6255] hover:text-[#1a1510] hover:border-[#8d632b]"
             )}
           >
             {p}
@@ -60,8 +60,8 @@ export default function LiveRafflesPagination({
         className={cn(
           "px-4 py-2 text-xs font-heading font-bold uppercase tracking-wider rounded-xl border select-none transition-all duration-200",
           currentPage === totalPages
-            ? "border-white/5 text-[#B6AA9C]/40 bg-[#211C18]/40 cursor-not-allowed"
-            : "border-white/10 text-[#E5DCCD] hover:text-white hover:border-[#D4A863]/50 bg-[#211C18] cursor-pointer"
+            ? "border-[rgba(126,93,47,0.1)] text-[#6e6255]/40 bg-[#fbf9f5] cursor-not-allowed"
+            : "border-[rgba(126,93,47,0.2)] text-[#1a1510] hover:text-[#8d632b] hover:border-[#8d632b] bg-white cursor-pointer shadow-sm"
         )}
       >
         Next →

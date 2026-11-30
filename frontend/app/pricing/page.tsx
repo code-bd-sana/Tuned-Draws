@@ -22,7 +22,7 @@ export default function PricingPage() {
       {/* Sticky top navbar */}
       <WebsiteNavbar />
 
-      <main className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white">
+      <main className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510]">
         {/* Hero Section & Plan Grid switcher */}
         <PricingHero />
 

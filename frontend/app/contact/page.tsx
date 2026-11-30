@@ -22,12 +22,12 @@ export default function ContactPage() {
       {/* Sticky top navbar */}
       <WebsiteNavbar />
 
-      <main className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white">
+      <main className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510]">
         {/* Page Hero subheaders */}
         <ContactHero />
 
         {/* Form and Support Info section */}
-        <section className="relative w-full py-16 md:py-24 overflow-hidden border-b border-white/5">
+        <section className="relative w-full py-16 md:py-24 overflow-hidden border-b border-[rgba(126,93,47,0.18)] bg-white">
           <div className="container-custom relative max-w-6xl">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 xl:gap-12">
               

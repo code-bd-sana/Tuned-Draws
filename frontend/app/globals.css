@@ -74,6 +74,535 @@
 .wedding-footer p, .wedding-footer li a { color: #b4aa9c; }
 .wedding-footer li a:hover { color: #e8c991; }
 
+/* --------------------------------------------------------------------------
+   Wedding Draws - Light Editorial Wedding Theme
+   An editorial ivory, paper, and champagne treatment for public pages,
+   scoped so dashboards and admin tools retain their application styles.
+   -------------------------------------------------------------------------- */
+.wedding-page {
+  --wd-ink: #1a1510;
+  --wd-muted: #6e6255;
+  --wd-paper: #ffffff;
+  --wd-paper-deep: #fbf9f5;
+  --wd-gold: #b8843d;
+  --wd-gold-dark: #8d632b;
+  background: #ffffff !important;
+  color: var(--wd-ink) !important;
+
+  /* Theme semantic tokens for light wedding palette */
+  --color-bg: #ffffff;
+  --color-surface: #ffffff;
+  --color-elevated: #fbf9f5;
+  --color-accent-bg: #fbf9f5;
+  --color-text-primary: #1a1510;
+  --color-text-secondary: #3b3229;
+  --color-text-muted: #6e6255;
+  --color-text-brand: #8d632b;
+  --color-text-accent: #8d632b;
+  --color-border: rgba(126, 93, 47, 0.18);
+  --color-border-medium: rgba(126, 93, 47, 0.28);
+  --color-divider: rgba(126, 93, 47, 0.12);
+}
+
+.wedding-page .wedding-title,
+.wedding-page h1,
+.wedding-page h2,
+.wedding-page h3,
+.wedding-page h4,
+.wedding-page .font-serif {
+  font-family: Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.035em;
+}
+
+/* Sections on light pages */
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) {
+  background-color: #ffffff !important;
+  border-color: rgba(126, 93, 47, .18) !important;
+  color: var(--wd-ink) !important;
+}
+
+/* Photographic sections retain high-contrast white text */
+.wedding-page .wedding-hero h1,
+.wedding-page .wedding-hero .wedding-title,
+.wedding-page .wedding-hero .text-white,
+.wedding-page .wedding-hero p {
+  color: #fffaf1 !important;
+}
+.wedding-page .wedding-hero .wedding-hero-description {
+  color: #eee7db !important;
+}
+.wedding-page .wedding-hero .wedding-hero-badge {
+  color: #edca8d !important;
+}
+.wedding-page .wedding-hero [class*="text-[#d4ad6f]"],
+.wedding-page .wedding-hero [class*="text-[#edca8d]"],
+.wedding-page .wedding-hero [class*="text-[#e6bd7c]"] {
+  color: #e6bd7c !important;
+}
+/* Ensure dark glass containers and cards inside hero headers keep high contrast text */
+.wedding-page .wedding-hero [class*="bg-[#211C18]"],
+.wedding-page .wedding-hero [class*="bg-[#14110F]"],
+.wedding-page .wedding-hero [class*="bg-black/"] {
+  background-color: rgba(33, 28, 24, 0.88) !important;
+  border-color: rgba(212, 168, 99, 0.35) !important;
+  color: #f7efe4 !important;
+}
+.wedding-page .wedding-hero [class*="bg-[#211C18]"] *,
+.wedding-page .wedding-hero [class*="bg-[#14110F]"] * {
+  color: #f7efe4 !important;
+}
+.wedding-page .wedding-hero [class*="bg-[#211C18]"] [class*="text-[#edca8d]"],
+.wedding-page .wedding-hero [class*="bg-[#211C18]"] [class*="text-[#D4A863]"],
+.wedding-page .wedding-hero [class*="bg-[#211C18]"] [class*="text-[#e6bd7c]"],
+.wedding-page .wedding-hero [class*="bg-[#14110F]"] [class*="text-[#edca8d]"],
+.wedding-page .wedding-hero [class*="bg-[#14110F]"] [class*="text-[#D4A863]"] {
+  color: #e6bd7c !important;
+}
+.wedding-page .wedding-hero span.animate-pulse {
+  background-color: #d4ad6f !important;
+}
+.wedding-page .wedding-supplier h2,
+.wedding-page .wedding-supplier .wedding-title,
+.wedding-page .wedding-supplier .text-white,
+.wedding-page .wedding-supplier p,
+.wedding-page .wedding-supplier li {
+  color: #ffffff !important;
+}
+.wedding-page .wedding-closing h2,
+.wedding-page .wedding-closing .wedding-title,
+.wedding-page .wedding-closing .text-white,
+.wedding-page .wedding-closing p {
+  color: #ffffff !important;
+}
+.wedding-page .wedding-closing .wedding-eyebrow {
+  color: #e1bd83 !important;
+}
+
+/* Benefits ribbon */
+.wedding-page .wedding-benefits {
+  background-color: #fbf9f5 !important;
+  border-color: rgba(126, 93, 47, 0.18) !important;
+}
+.wedding-page .wedding-benefits h2 {
+  color: var(--wd-ink) !important;
+}
+.wedding-page .wedding-benefits p {
+  color: var(--wd-muted) !important;
+}
+
+/* Subtle warm background grid */
+.wedding-page .bg-tachometer-grid {
+  background-image:
+    radial-gradient(ellipse at 0% 40%, rgba(184,132,61,.12), transparent 26%),
+    radial-gradient(ellipse at 100% 70%, rgba(184,132,61,.10), transparent 25%),
+    linear-gradient(90deg, rgba(255,255,255,.42), rgba(255,255,255,0)) !important;
+}
+
+/* Clear dark gradients and soften photographic backdrops in wedding-page (excluding dark hero & photographic closing sections) */
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) div[class*="from-[#14110F]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) div[class*="from-[#07080A]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) div[class*="from-[#211C18]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) div[class*="to-[#14110F]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) div[class*="to-[#07080A]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) div[class*="to-[#211C18]"] {
+  background: none !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) > img,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) > div > img[priority] {
+  opacity: 0.15 !important;
+}
+
+/* --------------------------------------------------------------------------
+   Text colors: Deep ink typography for light backgrounds
+   -------------------------------------------------------------------------- */
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .text-white,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing).text-white,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-white"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#E5DCCD]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#e5dbcd]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#fffaf1]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#fff8ed]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#eee7db]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#F3F4F6]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-text-primary"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-text-secondary"] {
+  color: var(--wd-ink) !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) h1,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) h2,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) h3,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) h4 {
+  color: var(--wd-ink) !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .text-\[\#B6AA9C\],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#B6AA9C]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#9CA3AF]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#6B7280]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#887d70]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#766c60]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#938575]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#817668]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#82786b]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#746c61]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-text-muted"] {
+  color: var(--wd-muted) !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .text-\[\#D4A863\],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#D4A863]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#d4a863]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#d4ad6f]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#edca8d]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#e6bd7c]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#e1bd83]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#9a713e]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#b69262]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-[#9B6A2F]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-text-brand"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="text-text-accent"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .wedding-eyebrow {
+  color: var(--wd-gold-dark) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Card and container surfaces on light pages
+   -------------------------------------------------------------------------- */
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .border-white\/10,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .border-white\/20,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .border-white\/15,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .border-white\/5,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="border-white/"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="border-border"] {
+  border-color: rgba(126, 93, 47, .2) !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .bg-\[\#14110F\],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .bg-\[\#211C18\],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-[#211C18]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-[#14110F]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-[#07080A]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-[#111210]"],
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .bg-surface,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-surface"] {
+  background-color: #fffdf8 !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-[#151722]"] {
+  background-color: #fbf9f5 !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .bg-elevated,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-elevated"] {
+  background-color: #fbf9f5 !important;
+}
+
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) .bg-bg,
+.wedding-page section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing) [class*="bg-bg"] {
+  background-color: #ffffff !important;
+}
+
+/* Cards, articles, details, and glass cards keep full structure and subtle luxury shadows */
+.wedding-page article,
+.wedding-page details,
+.wedding-page .carbon-glass {
+  background: #ffffff !important;
+  border: 1px solid rgba(126, 93, 47, 0.18) !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+.wedding-page .metallic-text {
+  background: none !important;
+  -webkit-text-fill-color: #1a1510 !important;
+  color: #1a1510 !important;
+}
+
+.wedding-page input:not([type="checkbox"]):not([type="radio"]),
+.wedding-page select,
+.wedding-page textarea {
+  background-color: #ffffff !important;
+  border-color: rgba(126, 93, 47, 0.25) !important;
+  color: #1a1510 !important;
+}
+
+.wedding-page input:not([type="checkbox"]):not([type="radio"])::placeholder,
+.wedding-page textarea::placeholder {
+  color: #887d70 !important;
+}
+
+.wedding-page input:not([type="checkbox"]):not([type="radio"]):focus,
+.wedding-page select:focus,
+.wedding-page textarea:focus {
+  border-color: #8d632b !important;
+}
+
+.wedding-page #how-it-works article > span[aria-hidden="true"] {
+  color: rgba(184, 132, 61, 0.16) !important;
+}
+
+/* Dividers and borders */
+.wedding-page [class*="divide-white/10"],
+.wedding-page [class*="divide-white/5"] {
+  border-color: rgba(126, 93, 47, 0.18) !important;
+}
+.wedding-page [class*="divide-white/10"] > *,
+.wedding-page [class*="divide-white/5"] > * {
+  border-color: rgba(126, 93, 47, 0.18) !important;
+}
+.wedding-page [class*="bg-white/10"],
+.wedding-page [class*="bg-white/5"] {
+  background-color: #f5ece0 !important;
+  border-color: rgba(126, 93, 47, 0.22) !important;
+}
+
+/* Initials and badge pills */
+.wedding-page [class*="bg-[#302820]"] {
+  background-color: #fbf5e9 !important;
+  border-color: rgba(126, 93, 47, 0.22) !important;
+  color: var(--wd-gold-dark) !important;
+}
+
+/* Status & verification pills */
+.wedding-page [class*="bg-emerald-950"],
+.wedding-page [class*="bg-[#1A230A]"] {
+  background-color: #edf7ee !important;
+  border-color: rgba(34, 197, 94, 0.35) !important;
+}
+.wedding-page [class*="bg-emerald-950"] [class*="text-emerald-400"],
+.wedding-page [class*="bg-emerald-950"] svg,
+.wedding-page [class*="bg-[#1A230A]"] [class*="text-[#8CB34A]"],
+.wedding-page [class*="bg-[#1A230A]"] [class*="text-[#8cb34a]"],
+.wedding-page [class*="bg-[#1A230A]"] svg {
+  color: #1b6336 !important;
+}
+
+/* WhatsApp action buttons and callout card */
+.wedding-page .whatsapp-callout-banner {
+  background-color: #edf7ee !important;
+  border-color: rgba(22, 163, 74, 0.35) !important;
+}
+.wedding-page .whatsapp-callout-banner h4 {
+  color: #14532d !important;
+}
+.wedding-page .whatsapp-callout-banner p {
+  color: #27673c !important;
+}
+
+.wedding-page [class*="bg-[#16a34a]"],
+.wedding-page [class*="bg-[#15803d]"],
+.wedding-page [class*="bg-[#22c55e]"],
+.wedding-page [class*="bg-[#25D366]"] {
+  background-color: #16a34a !important;
+  color: #ffffff !important;
+}
+.wedding-page [class*="bg-[#16a34a]"] *,
+.wedding-page [class*="bg-[#15803d]"] *,
+.wedding-page [class*="bg-[#22c55e]"] *,
+.wedding-page [class*="bg-[#25D366]"] * {
+  color: #ffffff !important;
+}
+.wedding-page [class*="bg-[#16a34a]"]:hover,
+.wedding-page [class*="bg-[#15803d]"]:hover,
+.wedding-page [class*="bg-[#22c55e]"]:hover,
+.wedding-page [class*="bg-[#25D366]"]:hover {
+  background-color: #15803d !important;
+}
+
+.wedding-page [class*="bg-[#1A1414]"],
+.wedding-page [class*="bg-red-950"] {
+  background-color: #fdf2f2 !important;
+  border-color: rgba(239, 68, 68, 0.3) !important;
+}
+.wedding-page [class*="bg-[#1A1414]"] *,
+.wedding-page [class*="bg-red-950"] * {
+  color: #991b1b !important;
+}
+
+.wedding-page button:disabled,
+.wedding-page button[disabled] {
+  opacity: 0.45 !important;
+  cursor: not-allowed !important;
+}
+
+.wedding-page .shadow-\[0_8px_30px_rgba\(0\,0\,0\,0\.5\)\],
+.wedding-page .shadow-\[0_10px_32px_rgba\(0\,0\,0\,0\.5\)\],
+.wedding-page .shadow-\[0_12px_35px_rgba\(0\,0\,0\,0\.5\)\],
+.wedding-page .shadow-\[0_20px_65px_rgba\(0\,0\,0\,0\.5\)\],
+.wedding-page .shadow-2xl,
+.wedding-page .shadow-xl {
+  box-shadow: 0 12px 26px rgba(64, 46, 25, .11) !important;
+}
+
+.wedding-page .carbon-glass {
+  background: #fffdf8 !important;
+  border: 1px solid rgba(126, 93, 47, 0.25) !important;
+  box-shadow: 0 12px 30px rgba(64, 46, 25, 0.1) !important;
+}
+
+.wedding-page .metallic-text {
+  background: none !important;
+  -webkit-text-fill-color: var(--wd-ink) !important;
+  color: var(--wd-ink) !important;
+}
+
+/* --------------------------------------------------------------------------
+   Buttons & Interactive Controls
+   -------------------------------------------------------------------------- */
+.wedding-page .btn-racing-red {
+  border: 1px solid #b98744;
+  border-radius: 2px !important;
+  background: linear-gradient(135deg, #e4c17e, #bd873d) !important;
+  color: #241a0e !important;
+  box-shadow: 0 7px 18px rgba(148, 103, 40, .2) !important;
+}
+.wedding-page .btn-racing-red:hover { transform: translateY(-1px); }
+
+/* Active filter tabs & buttons (amber button with white text) */
+.wedding-page button[class*="bg-[#94632F]"],
+.wedding-page [class*="bg-[#94632F]"] {
+  background-color: #94632F !important;
+  color: #ffffff !important;
+  border-color: #8d632b !important;
+}
+.wedding-page button[class*="bg-[#94632F]"] *,
+.wedding-page [class*="bg-[#94632F]"] * {
+  color: #ffffff !important;
+}
+
+/* Inactive filter buttons */
+.wedding-page button[class*="bg-[#211C18]"] {
+  background-color: #fffdf8 !important;
+  color: var(--wd-muted) !important;
+  border-color: rgba(126, 93, 47, 0.22) !important;
+}
+.wedding-page button[class*="bg-[#211C18]"]:hover {
+  background-color: #f7eddd !important;
+  color: var(--wd-ink) !important;
+  border-color: rgba(126, 93, 47, 0.4) !important;
+}
+
+/* Form inputs & controls in light wedding theme */
+.wedding-page input:not([type="checkbox"]):not([type="radio"]),
+.wedding-page textarea,
+.wedding-page select {
+  background-color: #ffffff !important;
+  color: var(--wd-ink) !important;
+  border-color: rgba(126, 93, 47, 0.28) !important;
+}
+.wedding-page select option {
+  background-color: #ffffff !important;
+  color: var(--wd-ink) !important;
+}
+.wedding-page input::placeholder,
+.wedding-page textarea::placeholder {
+  color: #9c8e7f !important;
+}
+
+/* Light theme for legal pages */
+.wedding-page .legal-campaign {
+  background: transparent !important;
+  color: var(--wd-ink) !important;
+}
+.wedding-page .legal-campaign > div:first-child {
+  background: #fffdf8 !important;
+  border-color: rgba(126, 93, 47, 0.2) !important;
+}
+.wedding-page .legal-campaign > div:first-child h1,
+.wedding-page .legal-campaign > div:first-child p,
+.wedding-page .legal-campaign > div:first-child span {
+  color: var(--wd-ink) !important;
+}
+.wedding-page .legal-campaign aside > div,
+.wedding-page .legal-campaign main > section,
+.wedding-page .cookie-policy aside > div,
+.wedding-page .cookie-policy main > section,
+.wedding-page .privacy-policy aside > div,
+.wedding-page .privacy-policy main > section {
+  background: #fffdf8 !important;
+  border-color: rgba(126, 93, 47, 0.2) !important;
+  box-shadow: 0 12px 26px rgba(64, 46, 25, .08) !important;
+  color: var(--wd-ink) !important;
+}
+.wedding-page .legal-campaign main > section > div,
+.wedding-page .cookie-policy main > section > div,
+.wedding-page .privacy-policy main > section > div {
+  background: #fdfaf5 !important;
+  border-color: rgba(126, 93, 47, 0.15) !important;
+  color: var(--wd-ink) !important;
+}
+.wedding-page .legal-campaign h2,
+.wedding-page .legal-campaign h3,
+.wedding-page .legal-campaign h4,
+.wedding-page .cookie-policy h2,
+.wedding-page .cookie-policy h3,
+.wedding-page .cookie-policy h4,
+.wedding-page .privacy-policy h2,
+.wedding-page .privacy-policy h3,
+.wedding-page .privacy-policy h4 {
+  color: var(--wd-ink) !important;
+}
+.wedding-page .legal-campaign main,
+.wedding-page .legal-campaign main p,
+.wedding-page .legal-campaign main li,
+.wedding-page .cookie-policy main,
+.wedding-page .cookie-policy main p,
+.wedding-page .cookie-policy main li,
+.wedding-page .privacy-policy main,
+.wedding-page .privacy-policy main p,
+.wedding-page .privacy-policy main li {
+  color: var(--wd-muted) !important;
+}
+.wedding-page .cookie-policy,
+.wedding-page .privacy-policy {
+  background-color: var(--wd-paper) !important;
+  color: var(--wd-muted) !important;
+}
+
+
+.wedding-footer {
+  background: #fbf9f5 !important;
+  border-color: rgba(126, 93, 47, 0.18) !important;
+  color: #1a1510 !important;
+}
+.wedding-footer h4 { color: #1a1510 !important; }
+.wedding-footer p, .wedding-footer li a { color: #6e6255 !important; }
+.wedding-footer li a:hover { color: #b8843d !important; }
+.wedding-footer [class*="text-[#B6AA9C]"] { color: #6e6255 !important; }
+.wedding-footer [class*="text-[#E5DCCD]"] { color: #1a1510 !important; }
+.wedding-footer [class*="text-white"] { color: #1a1510 !important; }
+.wedding-footer [class*="bg-[#211C18]"] {
+  background: #ffffff !important;
+  border-color: rgba(126, 93, 47, 0.18) !important;
+  color: #1a1510 !important;
+}
+
+/* Exempt high-contrast badge callouts from being forced to dark ink */
+.wedding-page .winner-feature-copy,
+.wedding-page .winner-feature-copy * {
+  color: #fffaf2 !important;
+}
+.wedding-page .winner-feature-copy [class*="text-[#efd2a2]"],
+.wedding-page .winner-feature-copy [class*="text-[#eed2a4]"] {
+  color: #efd2a2 !important;
+}
+
+/* Ensure mobile bottom dock remains dark luxury bar with gold icons across all pages */
+.wedding-page .fixed.bottom-0[class*="bg-[#14110F]"],
+.fixed.bottom-0[class*="bg-[#14110F]"] {
+  background-color: rgba(20, 17, 15, 0.96) !important;
+  border-color: rgba(255, 255, 255, 0.12) !important;
+}
+.wedding-page .fixed.bottom-0[class*="bg-[#14110F]"] [class*="text-[#B6AA9C]"],
+.fixed.bottom-0[class*="bg-[#14110F]"] [class*="text-[#B6AA9C]"] {
+  color: #B6AA9C !important;
+}
+.wedding-page .fixed.bottom-0[class*="bg-[#14110F]"] [class*="text-[#D4A863]"],
+.fixed.bottom-0[class*="bg-[#14110F]"] [class*="text-[#D4A863]"] {
+  color: #D4A863 !important;
+}
+
 :root {
   /* Semantic Colors - Tuned Draws Automotive Theme */
   --color-bg: #14110F;
@@ -252,6 +781,161 @@ body {
   box-shadow: 0 0 20px rgba(212,168,99, 0.25);
   color: #FFFFFF !important;
 }
+
+/* --------------------------------------------------------------------------
+   Website navbar treatment: Dark luxury aesthetic across all pages
+   matching the homepage reference.
+   -------------------------------------------------------------------------- */
+.wedding-nav,
+.wedding-nav.wedding-home-nav {
+  background: linear-gradient(180deg, rgba(9, 8, 7, .96), rgba(14, 11, 9, .90)) !important;
+  border-bottom: 1px solid rgba(230, 203, 157, .2) !important;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+}
+.wedding-nav-inner { max-width: 1420px; }
+.wedding-nav-logo { min-width: 132px; }
+.wedding-nav .wedding-nav-logo > div > div,
+.wedding-home-nav .wedding-nav-logo > div > div { color: #e7c48d !important; }
+.wedding-nav-link {
+  position: relative;
+  padding: 12px 0;
+  color: #fffaf2 !important;
+  font-size: 17px;
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
+  transition: color .2s ease;
+}
+.wedding-nav-link:hover, .wedding-nav-link.is-active { color: #f0cc90 !important; }
+.wedding-nav-link.is-active::after { content: ''; position: absolute; bottom: 0; left: 10%; width: 80%; height: 1px; background: #d4a863; }
+.wedding-nav-icon {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border: 0; background: transparent; color: #fff8ed !important;
+  transition: color .2s ease; cursor: pointer;
+}
+.wedding-nav-icon:hover { color: #d4a863 !important; }
+
+/* Mobile sidebar trigger: strictly hidden on desktop */
+.wedding-mobile-menu {
+  display: none !important;
+  align-items: center; justify-content: center;
+  width: 30px; height: 30px; border: 0; background: transparent; color: #fff8ed !important;
+  transition: color .2s ease; cursor: pointer;
+}
+.wedding-mobile-menu:hover { color: #d4a863 !important; }
+
+@media (max-width: 1023px) {
+  .wedding-mobile-menu {
+    display: inline-flex !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .wedding-mobile-menu {
+    display: none !important;
+  }
+  .wedding-nav-logo {
+    position: static !important;
+    transform: none !important;
+  }
+}
+.wedding-basket-count { position: absolute; top: 0; right: 0; min-width: 13px; height: 13px; padding: 0 3px; border-radius: 999px; background: #c5964e; color: #17110a; font-size: 8px; font-weight: 800; line-height: 13px; text-align: center; }
+.wedding-start-hosting { align-items: center; justify-content: center; min-height: 40px; margin-left: 5px; padding: 0 17px; border: 1px solid #deb979; background: linear-gradient(135deg, #efcb8e, #bc873f); color: #20160c; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; white-space: nowrap; transition: filter .2s ease; }
+.wedding-start-hosting:hover { filter: brightness(1.08); }
+.wedding-mobile-drawer { position: fixed; z-index: 50; top: 0; right: 0; display: flex; height: 100dvh; width: min(335px, 86vw); flex-direction: column; padding: 22px; background: #17120d; color: #fff8ed; box-shadow: -10px 0 35px rgba(0,0,0,.3); transition: transform .28s ease; }
+.wedding-drawer-link { border-bottom: 1px solid rgba(225, 190, 128, .13); padding: 15px 3px; color: #fff8ed; font-size: 16px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.wedding-drawer-link.is-active { color: #d9af68; }
+.wedding-drawer-login { margin-top: auto; border: 1px solid #d4a863; padding: 13px; color: #d4a863; font-size: 11px; font-weight: 700; text-align: center; text-transform: uppercase; letter-spacing: .12em; }
+
+.home-wedding { background: #fcfaf5 !important; color: #241c14 !important; }
+.home-wedding .wedding-hero { background: #100e0b; }
+.home-wedding .wedding-hero-overlay { background: linear-gradient(90deg, rgba(11, 9, 7, .92) 0%, rgba(11,9,7,.74) 34%, rgba(11,9,7,.09) 70%), linear-gradient(0deg, rgba(11,9,7,.3), transparent 38%); }
+.home-wedding .wedding-hero-content { padding-top: 90px; }
+.home-wedding .wedding-hero-badge { border: 0; background: transparent; padding: 0; border-radius: 0; }
+.home-wedding .wedding-hero-actions .btn-racing-red { border: 1px solid #e5c18a; background: linear-gradient(135deg, #e9c281, #bf883e); color: #21170d; box-shadow: none; }
+.home-wedding .wedding-hero-actions a:not(.btn-racing-red) {
+  background: #ffffff !important;
+  border: 2px solid #e7c48d !important;
+  color: #17120d !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35) !important;
+}
+.home-wedding .wedding-hero-actions a:not(.btn-racing-red):hover {
+  background: #e7c48d !important;
+  border-color: #e7c48d !important;
+  color: #17120d !important;
+  box-shadow: 0 0 25px rgba(231, 196, 141, 0.6) !important;
+}
+.home-wedding .wedding-benefits { background: #fffdfa; border-color: rgba(157, 113, 51, .24); color: #281e14; }
+.home-wedding .wedding-benefits h2 { color: #362717; font-size: 10px; }
+.home-wedding .wedding-benefits p { color: #756655; font-size: 10px; }
+.home-wedding .wedding-benefits svg { color: #b8843d; }
+.home-wedding section:not(.wedding-hero):not(.wedding-supplier):not(.wedding-closing):not(.wedding-newsletter) { background: #fcfaf5 !important; border-color: rgba(157,113,51,.16) !important; color: #241c14; }
+.home-wedding section[id="live-draws"], .home-wedding #how-it-works, .home-wedding #faq { background-image: radial-gradient(ellipse at 0% 35%, rgba(198,151,84,.11), transparent 30%), radial-gradient(ellipse at 100% 70%, rgba(198,151,84,.1), transparent 30%) !important; }
+.home-wedding h2, .home-wedding h3 { color: #2a1e13 !important; }
+.home-wedding [class*="text-[#B6AA9C]"] { color: #746654 !important; }
+.home-wedding [class*="text-[#D4A863]"] { color: #a77534 !important; }
+.home-wedding article, .home-wedding details { background: #fff !important; border-color: rgba(157,113,51,.2) !important; box-shadow: 0 8px 22px rgba(66,43,15,.08) !important; }
+.home-wedding article [class*="bg-[#211C18]"], .home-wedding details [class*="bg-[#211C18]"] { background: #fff !important; }
+.home-wedding #live-draws article { border-radius: 0; }
+.home-wedding #live-draws article h3 { min-height: auto; font-size: 17px; }
+.home-wedding #live-draws article .btn-racing-red, .home-wedding .btn-racing-red { border: 1px solid #dfbd84; background: linear-gradient(135deg, #e9c281, #bc873e); color: #251a0f; box-shadow: none; }
+.home-wedding #how-it-works article { border-radius: 0; text-align: center; }
+.home-wedding #how-it-works article > div:first-of-type { background: #fffdf8 !important; border-color: #c79a5b !important; border-radius: 999px; }
+.home-wedding .wedding-supplier { background-image: linear-gradient(90deg, rgba(11,9,7,.96) 0%, rgba(11,9,7,.78) 45%, rgba(11,9,7,.16) 100%), url('/images/wedding-reception.png'); }
+.home-wedding .wedding-supplier h2, .home-wedding .wedding-supplier p, .home-wedding .wedding-supplier li { color: #fff8ec !important; }
+.home-wedding .wedding-supplier .btn-racing-red { border-radius: 2px; }
+.home-wedding .wedding-closing { padding-top: 44px; padding-bottom: 44px; }
+.home-wedding .wedding-newsletter { background: #11100e !important; }
+.home-wedding .wedding-newsletter h2, .home-wedding .wedding-newsletter p { color: #fff8ed !important; }
+.home-wedding .wedding-newsletter p { color: #d8d0c2 !important; }
+.home-wedding .wedding-faq-section { background: #fcfaf5 !important; }
+.home-wedding .wedding-faq-section details { box-shadow: none !important; }
+.home-wedding + .wedding-footer { background: #11100e !important; border-color: rgba(212,168,99,.25) !important; color: #eee4d4 !important; }
+.home-wedding + .wedding-footer h4, .home-wedding + .wedding-footer [class*="text-[#E5DCCD]"] { color: #eee4d4 !important; }
+.home-wedding + .wedding-footer p, .home-wedding + .wedding-footer li a, .home-wedding + .wedding-footer [class*="text-[#B6AA9C]"] { color: #b9ac9a !important; }
+.home-wedding + .wedding-footer [class*="bg-[#211C18]"] { background: #201c17 !important; border-color: rgba(255,255,255,.1) !important; color: #eee4d4 !important; }
+
+/* Homepage spacing and contrast */
+.home-wedding .container-custom { max-width: 1280px; padding-inline: clamp(20px, 4vw, 48px); }
+.home-wedding #live-draws, .home-wedding #how-it-works, .home-wedding #recent-winners, .home-wedding #faq { padding-block: clamp(64px, 7vw, 96px); }
+.home-wedding h2 { line-height: 1.12; }
+.home-wedding .wedding-benefits > .container-custom { padding-block: 32px; }
+.home-wedding .wedding-benefits h2 { font-size: 12px; line-height: 1.4; }
+.home-wedding .wedding-benefits p { font-size: 13px; line-height: 1.5; }
+.home-wedding #live-draws article h3 { font-size: 19px; line-height: 1.3; }
+.home-wedding #live-draws article [class*="text-[#E5DCCD]"],
+.home-wedding #recent-winners article [class*="text-[#E5DCCD]"] { color: #35291c; }
+.home-wedding #live-draws > .container-custom > div > div[class*="bg-[#211C18]"] { background: #f5ede1; color: #493a2b; border-color: #dec9a8; }
+.home-wedding #how-it-works article > div:last-child { background: transparent !important; border: 0; border-radius: 0; }
+.home-wedding #how-it-works article p, .home-wedding #recent-winners article p { line-height: 1.65; }
+.home-wedding #how-it-works > div > div:last-child a,
+.home-wedding #recent-winners > div > div:first-child a {
+  background: #ffffff !important;
+  border: 2px solid #b8843d !important;
+  color: #1a1510 !important;
+  font-weight: 700 !important;
+  box-shadow: 0 4px 18px rgba(184, 132, 61, 0.18) !important;
+}
+.home-wedding #how-it-works > div > div:last-child a:hover,
+.home-wedding #recent-winners > div > div:first-child a:hover {
+  background: #b8843d !important;
+  border-color: #b8843d !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 25px rgba(184, 132, 61, 0.35) !important;
+}
+.home-wedding #recent-winners > div > div:nth-child(2) > div:last-child:not(:first-child) { background-color: #fffdf9; border-color: #e5d5bd; }
+.home-wedding .wedding-faq-section .wedding-faq { align-self: start; background: #fff !important; border: 1px solid #e4d8c7 !important; border-radius: 4px; padding-inline: 22px; }
+.home-wedding .wedding-faq-section summary { min-height: 64px; color: #2a1e13 !important; font-size: 15px; line-height: 1.5; }
+.home-wedding .wedding-faq-section summary:focus-visible { outline: 2px solid #a77534; outline-offset: 3px; }
+.home-wedding .wedding-faq-section details > p { color: #5b4d40 !important; font-size: 14px; line-height: 1.75; padding-bottom: 20px; }
+.home-wedding .wedding-newsletter { padding-block: 48px; }
+.home-wedding .wedding-newsletter h2 { color: #fff8ed !important; }
+.home-wedding .wedding-newsletter input { min-height: 48px; font-size: 14px; }
+.home-wedding .wedding-newsletter button { min-height: 48px; font-size: 11px; }
 
 /* Shared public legal-document treatment. Tuned Draws Automotive Luxury Theme */
 .legal-campaign {

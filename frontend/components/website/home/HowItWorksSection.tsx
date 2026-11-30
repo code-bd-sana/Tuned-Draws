@@ -9,35 +9,23 @@ const steps = [
 
 export default function HowItWorksSection() {
   return (
-    <section id="how-it-works" className="relative overflow-hidden border-t border-white/10 bg-[#14110F] bg-tachometer-grid py-20 sm:py-28 text-white">
+    <section id="how-it-works" className="romantic-steps relative overflow-hidden py-20 sm:py-28">
+      <div aria-hidden="true" className="romantic-steps-floral" />
       <div className="container-custom relative z-10">
         <div className="mx-auto mb-12 max-w-xl text-center sm:mb-16">
-          <p className="mb-3 flex items-center justify-center gap-3 text-[10px] font-bold uppercase tracking-[0.22em] text-[#D4A863]">
-            <span className="h-px w-8 bg-[#D4A863]/40" /> A little love, a little luck <span className="h-px w-8 bg-[#D4A863]/40" />
-          </p>
-          <h2 className="mt-4 font-serif text-4xl leading-tight text-white sm:text-5xl">
-            Three Simple <em className="font-normal text-[#D4A863]">Steps</em>
-          </h2>
-          <p className="mx-auto mt-4 max-w-sm text-sm leading-relaxed text-[#B6AA9C]">
-            From a little wish to a beautiful possibility, your journey begins here.
-          </p>
+          <p className="romantic-eyebrow"><span /> A little love, a little luck <span /></p>
+          <h2 className="mt-5 font-serif text-4xl leading-tight text-[#29211d] sm:text-5xl">Three Simple <em className="font-normal text-[#ae8351]">Steps</em></h2>
+          <p className="mx-auto mt-4 max-w-sm text-sm leading-relaxed text-[#776b60]">From a little wish to a beautiful possibility, your journey begins here.</p>
         </div>
         <div className="grid gap-4 md:grid-cols-3 md:gap-5">
           {steps.map(({ icon: Icon, title, text }, index) => (
-            <article
-              key={title}
-              className="group relative flex items-start gap-5 overflow-hidden rounded-2xl border border-white/10 bg-[#211C18] p-6 text-left shadow-[0_12px_35px_rgba(0,0,0,0.5)] transition-all hover:border-[#D4A863]/40 sm:p-8 md:min-h-[280px] md:flex-col md:items-center md:justify-center md:gap-0 md:text-center"
-            >
-              <span aria-hidden="true" className="absolute right-5 top-3 font-serif text-5xl leading-none text-white/5 transition-colors group-hover:text-[#D4A863]/20">
-                0{index + 1}
-              </span>
-              <div className="relative flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl border border-white/10 bg-[#302820] text-[#D4A863] transition-all group-hover:border-[#D4A863] group-hover:shadow-[0_0_20px_rgba(212,168,99,0.3)] md:mb-6 md:h-20 md:w-20">
-                <Icon className="h-7 w-7 md:h-8 md:w-8" strokeWidth={1.25} />
-              </div>
+            <article key={title} className="romantic-step-card group relative flex items-start gap-5 overflow-hidden rounded-xl border border-[#eaded0] bg-[#fffdf9]/90 p-6 text-left shadow-[0_12px_35px_rgba(89,59,30,0.05)] sm:p-8 md:min-h-[280px] md:flex-col md:items-center md:justify-center md:gap-0 md:text-center">
+              <span aria-hidden="true" className="romantic-step-number absolute right-5 top-3 font-serif text-5xl leading-none text-[#e8d8c4]">0{index + 1}</span>
+              <div className="romantic-step-icon relative flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-[#d9ba8f] bg-[#fbf5ed] text-[#a67940] md:mb-6 md:h-20 md:w-20"><Icon className="h-7 w-7 md:h-8 md:w-8" strokeWidth={1.15} /></div>
               <div className="relative min-w-0 pt-1 md:pt-0">
-                <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#D4A863]">Step 0{index + 1}</p>
-                <h3 className="mt-2 font-serif text-xl font-normal leading-tight text-white sm:text-2xl">{title}</h3>
-                <p className="mt-3 max-w-xs text-sm leading-relaxed text-[#B6AA9C]">{text}</p>
+                <p className="text-[9px] font-bold uppercase tracking-[0.22em] text-[#ae8351]">Step 0{index + 1}</p>
+                <h3 className="mt-2 font-serif text-xl font-normal leading-tight text-[#302820] sm:text-2xl">{title}</h3>
+                <p className="mt-3 max-w-xs text-sm leading-relaxed text-[#7b6f63]">{text}</p>
               </div>
             </article>
           ))}
@@ -45,7 +33,7 @@ export default function HowItWorksSection() {
         <div className="mt-10 text-center sm:mt-12">
           <Link
             href="/how-it-works"
-            className="group inline-flex items-center gap-3 rounded-full border border-white/20 bg-[#211C18] px-7 py-3.5 text-[11px] font-bold uppercase tracking-[0.12em] text-[#E5DCCD] transition hover:border-[#D4A863] hover:text-[#D4A863]"
+            className="group inline-flex items-center gap-3 rounded-full border-2 border-[#b8843d] bg-white px-8 py-4 text-xs font-bold uppercase tracking-wider text-[#1a1510] shadow-[0_4px_18px_rgba(184,132,61,0.18)] transition-all duration-300 hover:bg-[#b8843d] hover:text-white hover:shadow-[0_6px_25px_rgba(184,132,61,0.35)]"
           >
             Discover how it works <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Link>

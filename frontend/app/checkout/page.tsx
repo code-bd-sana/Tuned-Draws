@@ -246,10 +246,10 @@ export default function CheckoutPage() {
 
   if (!isInitialized || (isUserLoading && !user)) {
     return (
-      <div className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white selection:bg-[#94632F] selection:text-white">
+      <div className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510] selection:bg-[#94632F] selection:text-white">
         <WebsiteNavbar />
-        <div className="flex-1 flex items-center justify-center pt-24">
-          <div className="w-8 h-8 border-3 border-[#D4A863] border-t-transparent rounded-full animate-spin" />
+        <div className="flex-1 flex items-center justify-center pt-24 bg-white">
+          <div className="w-8 h-8 border-3 border-[#8d632b] border-t-transparent rounded-full animate-spin" />
         </div>
         <WebsiteFooter />
       </div>
@@ -257,36 +257,36 @@ export default function CheckoutPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white selection:bg-[#94632F] selection:text-white">
+    <div className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510] selection:bg-[#94632F] selection:text-white">
       <WebsiteNavbar />
 
-      <main className="flex-1 pt-28 pb-20">
+      <main className="flex-1 pt-28 pb-20 bg-white">
         <div className="container-custom max-w-5xl mx-auto px-4 sm:px-6">
           {/* Header Title */}
-          <div className="mb-8 pb-6 border-b border-white/10">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#211C18] border border-[#D4A863]/30 text-[10px] font-heading font-black uppercase tracking-widest text-[#D4A863] mb-2">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#94632F] animate-pulse" />
+          <div className="mb-8 pb-6 border-b border-[rgba(126,93,47,0.15)]">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#fbf9f5] border border-[rgba(126,93,47,0.25)] text-[10px] font-heading font-bold uppercase tracking-widest text-[#8d632b] mb-2 shadow-xs">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#8d632b] animate-pulse" />
               OFFICIAL ENTRY ALLOCATION
             </div>
-            <h1 className="font-heading font-black text-2xl sm:text-3xl text-white uppercase tracking-tight">
+            <h1 className="font-['Georgia',serif] font-normal text-2xl sm:text-3xl text-[#1a1510] tracking-tight">
               Checkout &amp; Delivery Details
             </h1>
-            <p className="font-sans text-xs text-[#B6AA9C] mt-1">
+            <p className="font-sans text-xs text-[#6e6255] mt-1">
               Provide your delivery address so we know where to ship your prizes when you win.
             </p>
           </div>
 
           {/* Unauthenticated User Notice */}
           {!user && (
-            <div className="mb-6 p-4 rounded-2xl bg-[#211C18] border border-[#D4A863]/30 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-sans shadow-xl">
-              <div className="flex items-center gap-2.5 text-[#E5DCCD]">
+            <div className="mb-6 p-4 rounded-2xl bg-[#fbf9f5] border border-[rgba(126,93,47,0.25)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-sans shadow-sm">
+              <div className="flex items-center gap-2.5 text-[#1a1510]">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
                   viewBox="0 0 24 24"
                   strokeWidth={2}
                   stroke="currentColor"
-                  className="w-5 h-5 shrink-0 text-[#D4A863]"
+                  className="w-5 h-5 shrink-0 text-[#8d632b]"
                 >
                   <path
                     strokeLinecap="round"
@@ -300,7 +300,7 @@ export default function CheckoutPage() {
               </div>
               <Link
                 href="/login?redirect=/checkout"
-                className="btn-racing-red px-5 py-2 rounded-xl text-white font-heading font-black uppercase text-xs tracking-wider self-start sm:self-auto shrink-0 shadow-[0_0_15px_rgba(212,168,99,0.35)]"
+                className="btn-racing-red px-5 py-2 rounded-xl text-white font-heading font-black uppercase text-xs tracking-wider self-start sm:self-auto shrink-0 shadow-[0_4px_14px_rgba(141,99,43,0.3)]"
               >
                 Log In
               </Link>
@@ -308,8 +308,8 @@ export default function CheckoutPage() {
           )}
 
           {serverError && (
-            <div className="mb-6 p-4 rounded-xl bg-red-500/10 border border-red-500/30 text-xs font-sans text-red-400">
-              <strong className="text-white">Checkout Alert:</strong> {serverError}
+            <div className="mb-6 p-4 rounded-xl bg-red-50 border border-red-200 text-xs font-sans text-red-700">
+              <strong className="text-red-900">Checkout Alert:</strong> {serverError}
             </div>
           )}
 
@@ -317,9 +317,9 @@ export default function CheckoutPage() {
             {/* Left Form: Contact & Shipping */}
             <form onSubmit={handleSubmit} className="lg:col-span-7 flex flex-col gap-6">
               {/* Contact Information */}
-              <div className="bg-[#211C18] border border-white/10 rounded-2xl p-6 shadow-xl flex flex-col gap-4">
-                <h2 className="font-heading font-black text-sm uppercase tracking-wider text-white pb-2 border-b border-white/10 flex items-center gap-2">
-                  <span className="w-5 h-5 rounded-full bg-[#94632F] text-white flex items-center justify-center text-[10px] font-black shadow-xs">
+              <div className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-6 shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col gap-4">
+                <h2 className="font-['Georgia',serif] font-normal text-base text-[#1a1510] pb-2 border-b border-[rgba(126,93,47,0.15)] flex items-center gap-2">
+                  <span className="w-5 h-5 rounded-full bg-[#8d632b] text-white flex items-center justify-center text-[10px] font-bold shadow-xs">
                     1
                   </span>
                   Contact Information
@@ -327,7 +327,7 @@ export default function CheckoutPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="flex flex-col gap-1.5">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       First Name <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -336,8 +336,8 @@ export default function CheckoutPage() {
                       value={formData.firstName}
                       onChange={handleChange}
                       placeholder="First Name"
-                      className={`h-11 px-3.5 rounded-xl border bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary transition-all ${
-                        errors.firstName ? "border-red-500" : "border-border-medium"
+                      className={`h-11 px-3.5 rounded-xl border bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] focus:ring-1 focus:ring-[#8d632b] transition-all ${
+                        errors.firstName ? "border-red-500" : "border-[rgba(126,93,47,0.25)]"
                       }`}
                     />
                     {errors.firstName && (
@@ -346,7 +346,7 @@ export default function CheckoutPage() {
                   </div>
 
                   <div className="flex flex-col gap-1.5">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Last Name <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -355,8 +355,8 @@ export default function CheckoutPage() {
                       value={formData.lastName}
                       onChange={handleChange}
                       placeholder="Last Name"
-                      className={`h-11 px-3.5 rounded-xl border bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary transition-all ${
-                        errors.lastName ? "border-red-500" : "border-border-medium"
+                      className={`h-11 px-3.5 rounded-xl border bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] focus:ring-1 focus:ring-[#8d632b] transition-all ${
+                        errors.lastName ? "border-red-500" : "border-[rgba(126,93,47,0.25)]"
                       }`}
                     />
                     {errors.lastName && (
@@ -365,7 +365,7 @@ export default function CheckoutPage() {
                   </div>
 
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Email Address (Ticket Confirmation) <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -374,8 +374,8 @@ export default function CheckoutPage() {
                       value={formData.email}
                       onChange={handleChange}
                       placeholder="your.email@example.com"
-                      className={`h-11 px-3.5 rounded-xl border bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary transition-all ${
-                        errors.email ? "border-red-500" : "border-border-medium"
+                      className={`h-11 px-3.5 rounded-xl border bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] focus:ring-1 focus:ring-[#8d632b] transition-all ${
+                        errors.email ? "border-red-500" : "border-[rgba(126,93,47,0.25)]"
                       }`}
                     />
                     {errors.email && (
@@ -384,7 +384,7 @@ export default function CheckoutPage() {
                   </div>
 
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Contact Phone (Delivery Notifications) <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -393,8 +393,8 @@ export default function CheckoutPage() {
                       value={formData.phone}
                       onChange={handleChange}
                       placeholder="+44 7700 900123"
-                      className={`h-11 px-3.5 rounded-xl border bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary transition-all ${
-                        errors.phone ? "border-red-500" : "border-border-medium"
+                      className={`h-11 px-3.5 rounded-xl border bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] focus:ring-1 focus:ring-[#8d632b] transition-all ${
+                        errors.phone ? "border-red-500" : "border-[rgba(126,93,47,0.25)]"
                       }`}
                     />
                     {errors.phone && (
@@ -404,15 +404,15 @@ export default function CheckoutPage() {
 
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
                     <div className="flex items-center justify-between">
-                      <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                      <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                         Date of Birth (18+ Only) <span className="text-red-500">*</span>
                       </label>
                       {formData.dateOfBirth && (
                         <span
                           className={`text-[10px] font-sans font-bold ${
                             calculateAge(formData.dateOfBirth) < 18
-                              ? "text-[#D4A863]"
-                              : "text-emerald-400"
+                              ? "text-red-600"
+                              : "text-emerald-600"
                           }`}
                         >
                           {calculateAge(formData.dateOfBirth) < 18
@@ -438,7 +438,7 @@ export default function CheckoutPage() {
                     {errors.dateOfBirth ? (
                       <span className="text-[10px] text-red-500 font-bold">{errors.dateOfBirth}</span>
                     ) : (
-                      <span className="text-[10px] text-text-muted">
+                      <span className="text-[10px] text-[#6e6255]">
                         You must be 18 years or older to participate. Automatically saved to your profile.
                       </span>
                     )}
@@ -447,9 +447,9 @@ export default function CheckoutPage() {
               </div>
 
               {/* Shipping Address */}
-              <div className="bg-[#211C18] border border-white/10 rounded-2xl p-6 shadow-xl flex flex-col gap-4">
-                <h2 className="font-heading font-black text-sm uppercase tracking-wider text-white pb-2 border-b border-white/10 flex items-center gap-2">
-                  <span className="w-5 h-5 rounded-full bg-[#94632F] text-white flex items-center justify-center text-[10px] font-black shadow-xs">
+              <div className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-6 shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col gap-4">
+                <h2 className="font-['Georgia',serif] font-normal text-base text-[#1a1510] pb-2 border-b border-[rgba(126,93,47,0.15)] flex items-center gap-2">
+                  <span className="w-5 h-5 rounded-full bg-[#8d632b] text-white flex items-center justify-center text-[10px] font-bold shadow-xs">
                     2
                   </span>
                   Prize Shipping Address
@@ -457,7 +457,7 @@ export default function CheckoutPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Address Line 1 <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -466,8 +466,8 @@ export default function CheckoutPage() {
                       value={formData.addressLine1}
                       onChange={handleChange}
                       placeholder="House number and street name"
-                      className={`h-11 px-3.5 rounded-xl border bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary transition-all ${
-                        errors.addressLine1 ? "border-red-500" : "border-border-medium"
+                      className={`h-11 px-3.5 rounded-xl border bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] focus:ring-1 focus:ring-[#8d632b] transition-all ${
+                        errors.addressLine1 ? "border-red-500" : "border-[rgba(126,93,47,0.25)]"
                       }`}
                     />
                     {errors.addressLine1 && (
@@ -476,7 +476,7 @@ export default function CheckoutPage() {
                   </div>
 
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Address Line 2 (Optional)
                     </label>
                     <input
@@ -485,12 +485,12 @@ export default function CheckoutPage() {
                       value={formData.addressLine2}
                       onChange={handleChange}
                       placeholder="Apartment, suite, unit, building floor"
-                      className="h-11 px-3.5 rounded-xl border border-border-medium bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary transition-all"
+                      className="h-11 px-3.5 rounded-xl border border-[rgba(126,93,47,0.25)] bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] focus:ring-1 focus:ring-[#8d632b] transition-all"
                     />
                   </div>
 
                   <div className="flex flex-col gap-1.5">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Town / City <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -499,8 +499,8 @@ export default function CheckoutPage() {
                       value={formData.city}
                       onChange={handleChange}
                       placeholder="e.g. Manchester"
-                      className={`h-11 px-3.5 rounded-xl border bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary transition-all ${
-                        errors.city ? "border-red-500" : "border-border-medium"
+                      className={`h-11 px-3.5 rounded-xl border bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] focus:ring-1 focus:ring-[#8d632b] transition-all ${
+                        errors.city ? "border-red-500" : "border-[rgba(126,93,47,0.25)]"
                       }`}
                     />
                     {errors.city && (
@@ -509,7 +509,7 @@ export default function CheckoutPage() {
                   </div>
 
                   <div className="flex flex-col gap-1.5">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Postal Code <span className="text-red-500">*</span>
                     </label>
                     <input
@@ -518,8 +518,8 @@ export default function CheckoutPage() {
                       value={formData.postcode}
                       onChange={handleChange}
                       placeholder="e.g. M1 1AA"
-                      className={`h-11 px-3.5 rounded-xl border bg-elevated text-xs font-sans text-text-primary outline-none focus:border-primary uppercase transition-all ${
-                        errors.postcode ? "border-red-500" : "border-border-medium"
+                      className={`h-11 px-3.5 rounded-xl border bg-white text-xs font-sans text-[#1a1510] outline-none focus:border-[#8d632b] uppercase transition-all ${
+                        errors.postcode ? "border-red-500" : "border-[rgba(126,93,47,0.25)]"
                       }`}
                     />
                     {errors.postcode && (
@@ -528,7 +528,7 @@ export default function CheckoutPage() {
                   </div>
 
                   <div className="flex flex-col gap-1.5 sm:col-span-2">
-                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-text-muted">
+                    <label className="font-sans font-bold text-[11px] uppercase tracking-wider text-[#6e6255]">
                       Country
                     </label>
                     <input
@@ -536,7 +536,7 @@ export default function CheckoutPage() {
                       name="country"
                       value={formData.country}
                       disabled
-                      className="h-11 px-3.5 rounded-xl border border-border-medium/60 bg-elevated text-xs font-sans text-text-muted outline-none cursor-not-allowed"
+                      className="h-11 px-3.5 rounded-xl border border-[rgba(126,93,47,0.2)] bg-[#fbf9f5] text-xs font-sans text-[#6e6255] outline-none cursor-not-allowed"
                     />
                   </div>
 
@@ -548,9 +548,9 @@ export default function CheckoutPage() {
                         name="saveToProfile"
                         checked={formData.saveToProfile}
                         onChange={handleChange}
-                        className="w-4 h-4 rounded text-primary focus:ring-primary accent-[#D4A863] cursor-pointer"
+                        className="w-4 h-4 rounded text-[#8d632b] focus:ring-[#8d632b] accent-[#8d632b] cursor-pointer"
                       />
-                      <label htmlFor="saveToProfile" className="text-xs font-sans text-white cursor-pointer select-none">
+                      <label htmlFor="saveToProfile" className="text-xs font-sans text-[#1a1510] cursor-pointer select-none">
                         Save this shipping address to my profile for future competitions
                       </label>
                     </div>
@@ -567,7 +567,7 @@ export default function CheckoutPage() {
                     items.length === 0 ||
                     (!!formData.dateOfBirth && calculateAge(formData.dateOfBirth) < 18)
                   }
-                  className="btn-racing-red w-full h-14 rounded-xl font-heading font-black text-sm uppercase tracking-wider text-white shadow-[0_0_20px_rgba(212,168,99,0.35)] active:scale-98 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
+                  className="btn-racing-red w-full h-14 rounded-xl font-heading font-black text-sm uppercase tracking-wider text-white shadow-[0_4px_14px_rgba(141,99,43,0.3)] active:scale-98 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed"
                 >
                   {isSubmitting ? (
                     <div className="flex items-center gap-2">
@@ -587,25 +587,25 @@ export default function CheckoutPage() {
 
             {/* Right Column: Order Summary */}
             <div className="lg:col-span-5 flex flex-col gap-6 sticky top-24">
-              <div className="bg-[#211C18] border border-white/10 rounded-2xl p-6 shadow-2xl flex flex-col gap-4">
-                <div className="flex items-center justify-between pb-3 border-b border-white/10">
-                  <h3 className="font-heading font-black text-sm uppercase tracking-wider text-white">
+              <div className="bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] rounded-2xl p-6 shadow-md flex flex-col gap-4">
+                <div className="flex items-center justify-between pb-3 border-b border-[rgba(126,93,47,0.15)]">
+                  <h3 className="font-['Georgia',serif] font-normal text-base text-[#1a1510]">
                     Order Summary
                   </h3>
                   <Link
                     href="/basket"
-                    className="font-sans text-xs text-[#D4A863] hover:underline font-bold"
+                    className="font-sans text-xs text-[#8d632b] hover:underline font-bold"
                   >
                     Edit Basket
                   </Link>
                 </div>
 
                 {/* Items in basket */}
-                <div className="flex flex-col divide-y divide-white/10 max-h-[300px] overflow-y-auto">
+                <div className="flex flex-col divide-y divide-[rgba(126,93,47,0.15)] max-h-[300px] overflow-y-auto">
                   {items.map((item) => (
                     <div key={item.raffleId} className="py-3 flex items-center justify-between gap-3">
                       <div className="flex items-center gap-3 min-w-0">
-                        <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-[#302820] shrink-0 border border-white/10">
+                        <div className="relative w-12 h-12 rounded-xl overflow-hidden bg-white shrink-0 border border-[rgba(126,93,47,0.18)]">
                           <Image
                             src={
                               item.image ||
@@ -618,15 +618,15 @@ export default function CheckoutPage() {
                           />
                         </div>
                         <div className="flex flex-col min-w-0">
-                          <span className="font-heading font-black text-xs text-white truncate">
+                          <span className="font-['Georgia',serif] font-normal text-xs text-[#1a1510] truncate">
                             {item.title}
                           </span>
-                          <span className="font-sans text-[11px] text-[#B6AA9C]">
+                          <span className="font-sans text-[11px] text-[#6e6255]">
                             {item.quantity} × £{item.pricePerTicket.toFixed(2)}
                           </span>
                         </div>
                       </div>
-                      <span className="font-heading font-bold text-xs text-white shrink-0">
+                      <span className="font-['Georgia',serif] font-bold text-xs text-[#8d632b] shrink-0">
                         £{(item.pricePerTicket * item.quantity).toFixed(2)}
                       </span>
                     </div>
@@ -634,22 +634,22 @@ export default function CheckoutPage() {
                 </div>
 
                 {/* Pricing summary */}
-                <div className="pt-3 border-t border-white/10 flex flex-col gap-2">
+                <div className="pt-3 border-t border-[rgba(126,93,47,0.15)] flex flex-col gap-2">
                   <div className="flex items-center justify-between text-xs font-sans">
-                    <span className="text-[#B6AA9C]">Subtotal</span>
-                    <span className="font-semibold text-white">
+                    <span className="text-[#6e6255]">Subtotal</span>
+                    <span className="font-semibold text-[#1a1510]">
                       £{totalPrice.toFixed(2)}
                     </span>
                   </div>
                   <div className="flex items-center justify-between text-xs font-sans">
-                    <span className="text-[#B6AA9C]">Transaction Fee</span>
-                    <span className="font-bold text-emerald-400">FREE</span>
+                    <span className="text-[#6e6255]">Transaction Fee</span>
+                    <span className="font-bold text-emerald-600">FREE</span>
                   </div>
-                  <div className="pt-3 border-t border-white/10 flex items-center justify-between">
-                    <span className="font-heading font-bold text-sm text-white uppercase">
+                  <div className="pt-3 border-t border-[rgba(126,93,47,0.15)] flex items-center justify-between">
+                    <span className="font-sans font-bold text-sm text-[#1a1510] uppercase tracking-wide">
                       Total Due
                     </span>
-                    <span className="font-heading font-black text-2xl text-[#D4A863] drop-shadow-[0_0_12px_rgba(212,168,99,0.5)]">
+                    <span className="font-['Georgia',serif] font-bold text-2xl text-[#8d632b]">
                       £{totalPrice.toFixed(2)}
                     </span>
                   </div>
@@ -665,7 +665,7 @@ export default function CheckoutPage() {
                       items.length === 0 ||
                       (!!formData.dateOfBirth && calculateAge(formData.dateOfBirth) < 18)
                     }
-                    className="btn-racing-red w-full h-12 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_0_20px_rgba(212,168,99,0.35)] active:scale-98 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
+                    className="btn-racing-red w-full h-12 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_4px_14px_rgba(141,99,43,0.3)] active:scale-98 transition-all flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50"
                   >
                     {isSubmitting
                       ? "Processing..."
@@ -677,17 +677,17 @@ export default function CheckoutPage() {
                   </button>
                 </div>
 
-                <div className="pt-4 border-t border-white/10 text-[10px] text-[#B6AA9C] flex flex-col gap-1.5">
+                <div className="pt-4 border-t border-[rgba(126,93,47,0.15)] text-[10px] text-[#6e6255] flex flex-col gap-1.5">
                   <div className="flex items-center gap-1.5">
-                    <span className="text-emerald-400 font-bold">🔒</span>
+                    <span className="text-emerald-600 font-bold">🔒</span>
                     <span>
                       {totalPrice === 0
                         ? "100% Free Entry — No Payment Gateway Required"
-                        : "256-Bit SSL Encrypted & Cashflows Protected Checkout"}
+                        : "256-Bit SSL Encrypted & Secure Protected Checkout"}
                     </span>
                   </div>
                   <div className="flex items-center gap-1.5">
-                    <span className="text-emerald-400 font-bold">🎯</span>
+                    <span className="text-emerald-600 font-bold">🎯</span>
                     <span>Random ticket numbers generated immediately upon receipt</span>
                   </div>
                 </div>

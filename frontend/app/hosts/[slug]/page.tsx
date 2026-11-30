@@ -52,12 +52,12 @@ export default async function HostProfilePage({ params }: PageProps) {
     return (
       <>
         <WebsiteNavbar />
-        <main className="flex min-h-screen items-center justify-center bg-[#14110F] bg-tachometer-grid pt-[80px] text-white">
-          <div className="mx-auto flex w-full max-w-[500px] flex-col items-center justify-center gap-4 rounded-2xl border border-white/10 bg-[#211C18]/90 px-8 py-16 text-center shadow-2xl backdrop-blur-md">
-            <span className="flex h-14 w-14 items-center justify-center rounded-2xl border border-white/10 bg-white/5 text-2xl">🔒</span>
-            <span className="font-heading text-[10px] font-black tracking-[.2em] text-[#D4A863] uppercase">Host Profile</span>
-            <h1 className="font-heading text-2xl font-black text-white uppercase tracking-tight">Host Unavailable</h1>
-            <p className="max-w-[340px] font-sans text-xs leading-relaxed text-[#B6AA9C]">
+        <main className="wedding-page flex min-h-screen items-center justify-center bg-white pt-[80px] text-[#1a1510]">
+          <div className="mx-auto flex w-full max-w-[500px] flex-col items-center justify-center gap-4 rounded-2xl border border-[rgba(126,93,47,0.18)] bg-white px-8 py-16 text-center shadow-lg backdrop-blur-md">
+            <span className="flex h-14 w-14 items-center justify-center rounded-2xl border border-[rgba(126,93,47,0.22)] bg-[#fbf5e9] text-2xl">🔒</span>
+            <span className="font-heading text-[10px] font-bold tracking-[.2em] text-[#8d632b] uppercase">Host Profile</span>
+            <h1 className="font-serif text-2xl font-bold text-[#1a1510]">Host Unavailable</h1>
+            <p className="max-w-[340px] font-sans text-xs leading-relaxed text-[#6e6255]">
               This host profile is currently unverified, pending admin review, or has been deactivated.
             </p>
           </div>
@@ -74,8 +74,8 @@ export default async function HostProfilePage({ params }: PageProps) {
     <>
       <WebsiteNavbar />
       
-      <main className="min-h-screen bg-[#14110F] bg-tachometer-grid pt-[80px] md:pt-[90px] text-white">
-        <section className="py-8 md:py-12">
+      <main className="wedding-page min-h-screen bg-white pt-[80px] md:pt-[90px] text-[#1a1510]">
+        <section className="py-8 md:py-12 bg-white">
           <div className="container-custom">
             
             <div className="max-w-[1200px] mx-auto w-full flex flex-col gap-6">

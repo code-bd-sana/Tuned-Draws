@@ -139,12 +139,12 @@ function BasketQuantityControl({
   const isIncrementDisabled = effectiveQty >= maxAllowed;
 
   return (
-    <div className="flex items-center border border-border-medium rounded-xl overflow-hidden h-9 bg-surface">
+    <div className="flex items-center border border-[rgba(126,93,47,0.25)] rounded-xl overflow-hidden h-9 bg-white shadow-sm">
       <button
         type="button"
         onClick={handleDecrement}
         disabled={isDecrementDisabled}
-        className="w-8 h-full flex items-center justify-center text-text-primary font-bold hover:bg-elevated transition-colors cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed select-none"
+        className="w-8 h-full flex items-center justify-center text-[#1a1510] font-bold hover:bg-[#fbf9f5] transition-colors cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed select-none"
         aria-label="Decrease quantity"
       >
         -
@@ -162,7 +162,7 @@ function BasketQuantityControl({
         }}
         onBlur={handleBlur}
         onKeyDown={handleKeyDown}
-        className="w-12 sm:w-14 h-full text-center font-heading font-bold text-xs text-text-primary border-x border-border-medium bg-transparent focus:outline-none focus:bg-elevated/60 transition-colors tabular-nums"
+        className="w-12 sm:w-14 h-full text-center font-heading font-bold text-xs text-[#1a1510] border-x border-[rgba(126,93,47,0.18)] bg-transparent focus:outline-none focus:bg-[#fbf9f5] transition-colors tabular-nums"
         aria-label={`Quantity for ${item.title}`}
       />
 
@@ -170,7 +170,7 @@ function BasketQuantityControl({
         type="button"
         onClick={handleIncrement}
         disabled={isIncrementDisabled}
-        className="w-8 h-full flex items-center justify-center text-text-primary font-bold hover:bg-elevated transition-colors cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed select-none"
+        className="w-8 h-full flex items-center justify-center text-[#1a1510] font-bold hover:bg-[#fbf9f5] transition-colors cursor-pointer disabled:opacity-30 disabled:cursor-not-allowed select-none"
         aria-label="Increase quantity"
       >
         +
@@ -192,22 +192,22 @@ export default function BasketPage() {
   } = useBasket();
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white selection:bg-[#94632F] selection:text-white">
+    <div className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510] selection:bg-[#94632F] selection:text-white">
       <WebsiteNavbar />
 
-      <main className="flex-1 pt-28 pb-20">
+      <main className="flex-1 pt-28 pb-20 bg-white">
         <div className="container-custom max-w-5xl mx-auto px-4 sm:px-6">
           {/* Header Title */}
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 pb-6 border-b border-white/10">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8 pb-6 border-b border-[rgba(126,93,47,0.15)]">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#211C18] border border-[#D4A863]/30 text-[10px] font-heading font-black uppercase tracking-widest text-[#D4A863] mb-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-[#94632F] animate-pulse" />
-                SECURE PIT LANE CHECKOUT
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#fbf9f5] border border-[rgba(126,93,47,0.25)] text-[10px] font-heading font-bold uppercase tracking-widest text-[#8d632b] mb-2 shadow-xs">
+                <span className="w-1.5 h-1.5 rounded-full bg-[#8d632b] animate-pulse" />
+                SECURE WEDDING CHECKOUT
               </div>
-              <h1 className="font-heading font-black text-2xl sm:text-3xl text-white uppercase tracking-tight">
+              <h1 className="font-['Georgia',serif] font-normal text-2xl sm:text-3xl text-[#1a1510] tracking-tight">
                 Your Basket
               </h1>
-              <p className="font-sans text-xs text-[#B6AA9C] mt-1">
+              <p className="font-sans text-xs text-[#6e6255] mt-1">
                 Review your competition entries before proceeding to secure checkout.
               </p>
             </div>
@@ -216,7 +216,7 @@ export default function BasketPage() {
               <button
                 type="button"
                 onClick={clearBasket}
-                className="self-start sm:self-auto text-xs font-heading font-bold text-[#D4A863] hover:text-[#9B6A2F] uppercase tracking-wider transition-colors cursor-pointer"
+                className="self-start sm:self-auto text-xs font-sans font-bold text-[#8d632b] hover:text-[#b8843d] uppercase tracking-wider transition-colors cursor-pointer"
               >
                 Clear Entire Basket
               </button>
@@ -224,14 +224,14 @@ export default function BasketPage() {
           </div>
 
           {!isInitialized ? (
-            <div className="bg-[#211C18] border border-white/10 rounded-2xl p-12 text-center shadow-2xl">
-              <div className="w-8 h-8 border-3 border-[#D4A863] border-t-transparent rounded-full animate-spin mx-auto mb-3" />
-              <p className="font-sans text-xs text-[#B6AA9C]">Loading your basket...</p>
+            <div className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-12 text-center shadow-[0_4px_20px_rgba(0,0,0,0.05)]">
+              <div className="w-8 h-8 border-3 border-[#8d632b] border-t-transparent rounded-full animate-spin mx-auto mb-3" />
+              <p className="font-sans text-xs text-[#6e6255]">Loading your basket...</p>
             </div>
           ) : items.length === 0 ? (
             /* Empty State */
-            <div className="bg-[#211C18] border border-white/10 rounded-2xl p-12 text-center shadow-2xl flex flex-col items-center">
-              <div className="w-16 h-16 rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-[#D4A863] mb-4 shadow-inner">
+            <div className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-12 text-center shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col items-center">
+              <div className="w-16 h-16 rounded-2xl bg-[#fbf9f5] border border-[rgba(126,93,47,0.2)] flex items-center justify-center text-[#8d632b] mb-4 shadow-sm">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   fill="none"
@@ -247,15 +247,15 @@ export default function BasketPage() {
                   />
                 </svg>
               </div>
-              <h2 className="font-heading font-black text-xl text-white uppercase tracking-wider mb-2">
+              <h2 className="font-['Georgia',serif] font-normal text-xl text-[#1a1510] tracking-normal mb-2">
                 Your basket is empty
               </h2>
-              <p className="font-sans text-xs text-[#B6AA9C] max-w-md mb-6 leading-relaxed">
+              <p className="font-sans text-xs text-[#6e6255] max-w-md mb-6 leading-relaxed">
                 You haven&apos;t added any competition entries yet. Browse active competitions and win luxury wedding packages, designer bridal wear &amp; dream honeymoons!
               </p>
               <Link
                 href="/live-raffles"
-                className="btn-racing-red px-7 py-3.5 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_0_20px_rgba(212,168,99,0.35)] active:scale-98 transition-all"
+                className="btn-racing-red px-7 py-3.5 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_4px_14px_rgba(141,99,43,0.3)] active:scale-98 transition-all"
               >
                 Browse Live Competitions →
               </Link>
@@ -272,10 +272,10 @@ export default function BasketPage() {
                   return (
                     <div
                       key={item.raffleId}
-                      className="bg-[#211C18] border border-white/10 rounded-2xl p-4 sm:p-5 shadow-xl flex flex-col sm:flex-row items-start sm:items-center gap-4 transition-all hover:border-[#D4A863]/40"
+                      className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-4 sm:p-5 shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col sm:flex-row items-start sm:items-center gap-4 transition-all hover:border-[#8d632b]/40"
                     >
                       {/* Image Thumbnail */}
-                      <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden bg-[#302820] shrink-0 border border-white/10">
+                      <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-xl overflow-hidden bg-[#fbf9f5] shrink-0 border border-[rgba(126,93,47,0.18)]">
                         <Image
                           src={item.image || "https://placehold.co/400x300/12141C/FF1E27?text=Draw"}
                           alt={item.title}
@@ -288,26 +288,26 @@ export default function BasketPage() {
                       {/* Details */}
                       <div className="flex-1 min-w-0">
                         {item.category && (
-                          <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#D4A863]/10 border border-[#D4A863]/30 text-[#D4A863] font-sans font-bold text-[9px] uppercase tracking-wider mb-1">
+                          <span className="inline-block px-2.5 py-0.5 rounded-full bg-[#fbf9f5] border border-[rgba(126,93,47,0.25)] text-[#8d632b] font-sans font-bold text-[9px] uppercase tracking-wider mb-1">
                             {item.category}
                           </span>
                         )}
                         <Link
                           href={`/live-raffles/${item.slug}`}
-                          className="font-heading font-black text-sm sm:text-base text-white hover:text-[#D4A863] line-clamp-1 transition-colors block"
+                          className="font-['Georgia',serif] font-normal text-sm sm:text-base text-[#1a1510] hover:text-[#8d632b] line-clamp-1 transition-colors block"
                         >
                           {item.title}
                         </Link>
-                        <p className="font-sans text-xs text-[#B6AA9C] mt-0.5">
+                        <p className="font-sans text-xs text-[#6e6255] mt-0.5">
                           £{item.pricePerTicket.toFixed(2)} per ticket
                         </p>
                         {item.maxTickets && (
-                          <span className="font-sans text-[10px] text-[#B6AA9C] block mt-0.5">
+                          <span className="font-sans text-[10px] text-[#6e6255] block mt-0.5">
                             Max {item.maxTickets} tickets per person
                           </span>
                         )}
                         {remaining < 20 && (
-                          <span className="font-sans text-[10px] text-amber-400 font-semibold block">
+                          <span className="font-sans text-[10px] text-amber-600 font-semibold block">
                             Only {remaining} left!
                           </span>
                         )}
@@ -323,10 +323,10 @@ export default function BasketPage() {
 
                         {/* Price Subtotal */}
                         <div className="text-right min-w-[70px]">
-                          <span className="font-heading font-black text-sm text-white block">
+                          <span className="font-['Georgia',serif] font-bold text-sm text-[#8d632b] block">
                             £{itemSubtotal.toFixed(2)}
                           </span>
-                          <span className="text-[10px] font-sans text-[#B6AA9C]">
+                          <span className="text-[10px] font-sans text-[#6e6255]">
                             ({item.quantity} {item.quantity === 1 ? "ticket" : "tickets"})
                           </span>
                         </div>
@@ -335,7 +335,7 @@ export default function BasketPage() {
                         <button
                           type="button"
                           onClick={() => removeItem(item.raffleId)}
-                          className="p-1.5 text-[#B6AA9C] hover:text-[#D4A863] transition-colors cursor-pointer rounded-lg hover:bg-white/5"
+                          className="p-1.5 text-[#6e6255] hover:text-[#8d632b] transition-colors cursor-pointer rounded-lg hover:bg-[#fbf9f5]"
                           aria-label={`Remove ${item.title} from basket`}
                         >
                           <svg
@@ -362,7 +362,7 @@ export default function BasketPage() {
                 <div className="pt-2">
                   <Link
                     href="/live-raffles"
-                    className="inline-flex items-center gap-1.5 text-xs font-sans font-bold text-[#D4A863] hover:text-[#9B6A2F] uppercase tracking-wider"
+                    className="inline-flex items-center gap-1.5 text-xs font-sans font-bold text-[#8d632b] hover:text-[#b8843d] uppercase tracking-wider"
                   >
                     ← Continue exploring competitions
                   </Link>
@@ -370,29 +370,29 @@ export default function BasketPage() {
               </div>
 
               {/* Order Summary Sidebar */}
-              <div className="lg:col-span-4 bg-[#211C18] border border-white/10 rounded-2xl p-6 shadow-2xl sticky top-24">
-                <h3 className="font-heading font-black text-sm uppercase tracking-wider text-white pb-3 border-b border-white/10 mb-4">
+              <div className="lg:col-span-4 bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] rounded-2xl p-6 shadow-md sticky top-24">
+                <h3 className="font-['Georgia',serif] font-normal text-base text-[#1a1510] pb-3 border-b border-[rgba(126,93,47,0.15)] mb-4">
                   Basket Summary
                 </h3>
 
                 <div className="flex flex-col gap-3 text-xs font-sans">
-                  <div className="flex items-center justify-between text-[#B6AA9C]">
+                  <div className="flex items-center justify-between text-[#6e6255]">
                     <span>Active Competitions</span>
-                    <span className="font-semibold text-white">{itemCount}</span>
+                    <span className="font-semibold text-[#1a1510]">{itemCount}</span>
                   </div>
-                  <div className="flex items-center justify-between text-[#B6AA9C]">
+                  <div className="flex items-center justify-between text-[#6e6255]">
                     <span>Total Ticket Entries</span>
-                    <span className="font-semibold text-white">{totalTickets}</span>
+                    <span className="font-semibold text-[#1a1510]">{totalTickets}</span>
                   </div>
-                  <div className="flex items-center justify-between text-[#B6AA9C]">
+                  <div className="flex items-center justify-between text-[#6e6255]">
                     <span>Delivery &amp; Shipping</span>
-                    <span className="font-bold text-emerald-400">FREE TRACKED</span>
+                    <span className="font-bold text-emerald-600">FREE TRACKED</span>
                   </div>
-                  <div className="pt-3 border-t border-white/10 flex items-center justify-between">
-                    <span className="font-heading font-bold text-sm text-white uppercase">
+                  <div className="pt-3 border-t border-[rgba(126,93,47,0.15)] flex items-center justify-between">
+                    <span className="font-sans font-bold text-sm text-[#1a1510] uppercase tracking-wide">
                       Total Payable
                     </span>
-                    <span className="font-heading font-black text-2xl text-[#D4A863] drop-shadow-[0_0_12px_rgba(212,168,99,0.5)]">
+                    <span className="font-['Georgia',serif] font-bold text-2xl text-[#8d632b]">
                       £{totalPrice.toFixed(2)}
                     </span>
                   </div>
@@ -400,23 +400,23 @@ export default function BasketPage() {
 
                 <Link
                   href="/checkout"
-                  className="mt-6 w-full h-12 rounded-xl btn-racing-red font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_0_20px_rgba(212,168,99,0.35)] active:scale-98 flex items-center justify-center gap-2 transition-all cursor-pointer"
+                  className="mt-6 w-full h-12 rounded-xl btn-racing-red font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_4px_14px_rgba(141,99,43,0.3)] active:scale-98 flex items-center justify-center gap-2 transition-all cursor-pointer"
                 >
                   <span>Proceed to Checkout</span>
                   <span>→</span>
                 </Link>
 
-                <div className="mt-4 pt-4 border-t border-white/10 flex flex-col gap-2 text-[10px] text-[#B6AA9C]">
+                <div className="mt-4 pt-4 border-t border-[rgba(126,93,47,0.15)] flex flex-col gap-2 text-[10px] text-[#6e6255]">
                   <div className="flex items-center gap-1.5">
-                    <span className="text-emerald-400 font-bold">✓</span>
+                    <span className="text-emerald-600 font-bold">✓</span>
                     <span>100% fair and transparent certified draws</span>
                   </div>
                   <div className="flex items-center gap-1.5">
-                    <span className="text-emerald-400 font-bold">✓</span>
+                    <span className="text-emerald-600 font-bold">✓</span>
                     <span>Automated ticket number assignment</span>
                   </div>
                   <div className="flex items-center gap-1.5">
-                    <span className="text-emerald-400 font-bold">✓</span>
+                    <span className="text-emerald-600 font-bold">✓</span>
                     <span>Instant win prize notifications</span>
                   </div>
                 </div>

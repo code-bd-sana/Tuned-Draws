@@ -50,27 +50,26 @@ export default function PrivacyContent() {
   };
 
   return (
-    <div className="privacy-policy w-full overflow-hidden bg-[#14110F] bg-tachometer-grid pt-20 pb-20 text-white">
+    <div className="privacy-policy w-full overflow-hidden bg-white pt-20 pb-20 text-[#1a1510]">
       
       {/* Top Banner */}
-      <div className="relative isolate overflow-hidden border-b border-white/10 py-16 sm:py-20 mb-12 bg-[#14110F]">
-        <Image src="/images/wedding-hero.png" alt="Wedding Draws Competitions" fill priority className="z-0 object-cover object-center opacity-65" />
-        <div className="absolute inset-0 z-[1] bg-gradient-to-r from-[#14110F] via-[#14110F]/85 to-[#14110F]/50" />
+      <div className="relative isolate overflow-hidden border-b border-[rgba(126,93,47,0.15)] py-16 sm:py-20 mb-12 bg-white">
+        <Image src="/images/wedding-hero.png" alt="Wedding Draws Competitions" fill priority className="z-0 object-cover object-center opacity-15" />
         <div className="container-custom relative z-10 max-w-6xl mx-auto px-4">
           <div className="flex max-w-2xl flex-col gap-4">
-            <div className="inline-flex items-center gap-2 rounded-full border border-[#D4A863]/30 bg-[#211C18]/90 px-4 py-2 text-xs font-semibold tracking-[0.12em] text-[#E5DCCD] w-fit">
-              <span>🔒 Data Protection & Compliance</span>
+            <div className="inline-flex items-center gap-2 rounded-full border border-[rgba(126,93,47,0.25)] bg-[#fbf9f5] px-4 py-2 text-xs font-semibold tracking-[0.12em] text-[#8d632b] w-fit shadow-xs">
+              <span>🔒 Data Protection &amp; Compliance</span>
             </div>
-            <h1 className="font-heading font-extrabold text-4xl sm:text-6xl text-white tracking-tight">
+            <h1 className="font-['Georgia',serif] font-normal text-4xl sm:text-6xl text-[#1a1510] tracking-tight">
               Privacy Policy
             </h1>
-            <p className="rounded-2xl border border-white/10 bg-[#211C18]/80 p-4 font-sans text-sm sm:text-base leading-relaxed text-[#B6AA9C] max-w-2xl backdrop-blur-sm">
+            <p className="rounded-2xl border border-[rgba(126,93,47,0.18)] bg-[#fbf9f5] p-4 font-sans text-sm sm:text-base leading-relaxed text-[#6e6255] max-w-2xl shadow-xs">
               Learn how Wedding Draws collects, protects, processes, and respects your personal data under UK GDPR and data protection laws.
             </p>
-            <div className="flex items-center gap-4 text-xs font-sans font-medium text-white/75 pt-1">
+            <div className="flex items-center gap-4 text-xs font-sans font-medium text-[#6e6255] pt-1">
               <span>Last Updated: 01/04/2026</span>
               <span>•</span>
-              <span>Compliant with UK GDPR & DPA 2018</span>
+              <span>Compliant with UK GDPR &amp; DPA 2018</span>
             </div>
           </div>
         </div>
@@ -82,8 +81,8 @@ export default function PrivacyContent() {
           
           {/* Left Table of Contents */}
           <aside className="lg:col-span-4 hidden lg:block">
-            <div className="sticky top-28 bg-[#211C18] border border-white/10 rounded-2xl p-5 space-y-2 shadow-xl">
-              <h3 className="font-heading font-bold text-xs text-white uppercase tracking-wider mb-3 px-2">
+            <div className="sticky top-28 bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] rounded-2xl p-5 space-y-2 shadow-sm">
+              <h3 className="font-sans font-bold text-xs text-[#1a1510] uppercase tracking-wider mb-3 px-2">
                 Table of Contents
               </h3>
               <nav className="flex flex-col space-y-1">
@@ -94,8 +93,8 @@ export default function PrivacyContent() {
                     className={cn(
                       "text-left px-3 py-2 rounded-xl text-xs font-sans transition-all duration-200 truncate cursor-pointer",
                       activeSection === sec.id
-                        ? "bg-[#94632F] text-white font-semibold border-l-2 border-white pl-3 shadow-md"
-                        : "text-[#B6AA9C] hover:bg-[#302820] hover:text-white"
+                        ? "bg-white text-[#8d632b] font-bold border-l-2 border-[#8d632b] pl-3 shadow-xs"
+                        : "text-[#6e6255] hover:bg-white hover:text-[#1a1510]"
                     )}
                   >
                     {sec.title}
@@ -103,10 +102,10 @@ export default function PrivacyContent() {
                 ))}
               </nav>
               
-              <div className="pt-4 border-t border-white/10 mt-4">
+              <div className="pt-4 border-t border-[rgba(126,93,47,0.15)] mt-4">
                 <Link
                   href="/contact"
-                  className="w-full py-2.5 px-4 rounded-xl bg-[#94632F] hover:bg-[#9B6A2F] border border-[#D4A863] text-white text-xs font-semibold flex items-center justify-center gap-2 transition-colors shadow-md"
+                  className="w-full btn-racing-red py-2.5 px-4 rounded-xl text-white text-xs font-semibold flex items-center justify-center gap-2 transition-colors shadow-sm"
                 >
                   ✉️ Contact Data Privacy Manager
                 </Link>

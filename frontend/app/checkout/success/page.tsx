@@ -110,18 +110,18 @@ function CheckoutSuccessContent() {
   return (
     <div className="container-custom max-w-3xl mx-auto px-4 sm:px-6">
       {isLoading ? (
-        <div className="bg-[#211C18] border border-white/10 rounded-2xl p-12 text-center shadow-2xl flex flex-col items-center">
-          <div className="w-10 h-10 border-3 border-[#D4A863] border-t-transparent rounded-full animate-spin mb-4" />
-          <h2 className="font-heading font-bold text-base uppercase tracking-wider text-white mb-1">
+        <div className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-12 text-center shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col items-center">
+          <div className="w-10 h-10 border-3 border-[#8d632b] border-t-transparent rounded-full animate-spin mb-4" />
+          <h2 className="font-['Georgia',serif] font-normal text-lg text-[#1a1510] mb-1">
             Confirming Your Entries...
           </h2>
-          <p className="font-sans text-xs text-[#B6AA9C]">
+          <p className="font-sans text-xs text-[#6e6255]">
             Communicating with payment gateway and assigning your unique ticket numbers.
           </p>
         </div>
       ) : error ? (
-        <div className="bg-[#211C18] border border-white/10 rounded-2xl p-10 text-center shadow-2xl flex flex-col items-center">
-          <div className="w-14 h-14 rounded-2xl bg-red-500/10 border border-red-500/30 text-[#D4A863] flex items-center justify-center mb-4 shadow-[0_0_20px_rgba(212,168,99,0.25)]">
+        <div className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-10 text-center shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col items-center">
+          <div className="w-14 h-14 rounded-2xl bg-red-50 border border-red-200 text-red-600 flex items-center justify-center mb-4 shadow-sm">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
@@ -133,22 +133,22 @@ function CheckoutSuccessContent() {
               <path strokeLinecap="round" strokeLinejoin="round" d="M6 18 18 6M6 6l12 12" />
             </svg>
           </div>
-          <h2 className="font-heading font-bold text-lg uppercase tracking-wider text-white mb-2">
+          <h2 className="font-['Georgia',serif] font-normal text-xl text-[#1a1510] mb-2">
             Payment Not Completed
           </h2>
-          <p className="font-sans text-xs text-[#B6AA9C] mb-6">{error}</p>
+          <p className="font-sans text-xs text-[#6e6255] mb-6">{error}</p>
           <Link
             href="/basket"
-            className="btn-racing-red px-6 py-2.5 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_0_20px_rgba(212,168,99,0.35)]"
+            className="btn-racing-red px-6 py-2.5 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_4px_14px_rgba(141,99,43,0.3)]"
           >
             Return to Basket
           </Link>
         </div>
       ) : (
         /* Order Confirmed View */
-        <div className="bg-[#211C18] border border-white/10 rounded-2xl p-6 sm:p-10 shadow-2xl flex flex-col items-center text-center animate-fadeIn">
+        <div className="bg-white border border-[rgba(126,93,47,0.18)] rounded-2xl p-6 sm:p-10 shadow-[0_4px_20px_rgba(0,0,0,0.05)] flex flex-col items-center text-center animate-fadeIn">
           {/* Green checkmark badge */}
-          <div className="w-16 h-16 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 flex items-center justify-center mb-4 shadow-[0_0_25px_rgba(16,185,129,0.25)]">
+          <div className="w-16 h-16 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-600 flex items-center justify-center mb-4 shadow-sm">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               fill="none"
@@ -161,42 +161,42 @@ function CheckoutSuccessContent() {
             </svg>
           </div>
 
-          <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/25 text-emerald-400 font-sans font-bold text-[10px] uppercase tracking-wider mb-2">
+          <span className="px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 font-sans font-bold text-[10px] uppercase tracking-wider mb-2">
             Payment &amp; Entry Confirmed
           </span>
 
-          <h1 className="font-heading font-black text-2xl sm:text-3xl text-white uppercase tracking-tight mb-2">
+          <h1 className="font-['Georgia',serif] font-normal text-2xl sm:text-3xl text-[#1a1510] tracking-tight mb-2">
             You&apos;re In The Draw!
           </h1>
 
-          <p className="font-sans text-xs sm:text-sm text-[#B6AA9C] max-w-lg mb-6">
+          <p className="font-sans text-xs sm:text-sm text-[#6e6255] max-w-lg mb-6">
             Thank you for participating. Your payment was verified and your official ticket numbers
             have been assigned below. Best of luck!
           </p>
 
           {orderRef && (
-            <div className="mb-6 px-4 py-2 rounded-xl bg-[#302820] border border-white/10 text-xs font-sans text-[#B6AA9C]">
-              Order Reference: <strong className="text-white font-mono">{orderRef}</strong>
+            <div className="mb-6 px-4 py-2 rounded-xl bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] text-xs font-sans text-[#6e6255]">
+              Order Reference: <strong className="text-[#1a1510] font-mono">{orderRef}</strong>
             </div>
           )}
 
           {/* Instant Wins Banner (if any) */}
           {instantWins.length > 0 && (
-            <div className="w-full mb-6 p-4 rounded-2xl bg-gradient-to-r from-amber-500/15 via-yellow-500/10 to-amber-500/15 border border-amber-500/30 text-left">
+            <div className="w-full mb-6 p-4 rounded-2xl bg-gradient-to-r from-amber-50 via-yellow-50 to-amber-50 border border-amber-300 text-left">
               <div className="flex items-center gap-2 mb-2">
                 <span className="text-xl">🏆</span>
-                <span className="font-heading font-black text-sm uppercase tracking-wider text-amber-400">
+                <span className="font-['Georgia',serif] font-normal text-base text-amber-900">
                   Instant Win Prize Detected!
                 </span>
               </div>
-              <p className="font-sans text-xs text-amber-200/80 mb-3">
+              <p className="font-sans text-xs text-amber-800 mb-3">
                 One or more of your allocated tickets hit an Instant Win prize:
               </p>
               <div className="flex flex-wrap gap-2">
                 {instantWins.map((iw: any, idx: number) => (
                   <span
                     key={idx}
-                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-300 font-heading font-bold text-xs shadow-xs"
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white border border-amber-300 text-amber-900 font-sans font-bold text-xs shadow-xs"
                   >
                     <span>🎉</span>
                     <span>{iw.prizeName || iw.title || "Instant Prize"}</span>
@@ -208,12 +208,12 @@ function CheckoutSuccessContent() {
 
           {/* Allocated Tickets Breakdown */}
           {tickets.length > 0 && (
-            <div className="w-full mb-8 text-left bg-[#302820] border border-white/10 rounded-2xl p-5">
-              <div className="flex items-center justify-between pb-3 border-b border-white/10 mb-4">
-                <span className="font-heading font-bold text-xs uppercase tracking-wider text-white">
+            <div className="w-full mb-8 text-left bg-[#fbf9f5] border border-[rgba(126,93,47,0.18)] rounded-2xl p-5">
+              <div className="flex items-center justify-between pb-3 border-b border-[rgba(126,93,47,0.15)] mb-4">
+                <span className="font-['Georgia',serif] font-normal text-sm text-[#1a1510]">
                   Assigned Ticket Numbers ({tickets.length})
                 </span>
-                <span className="text-[10px] font-sans text-emerald-400 font-semibold">Certified Random</span>
+                <span className="text-[10px] font-sans text-emerald-600 font-semibold">Certified Random</span>
               </div>
 
               <div className="flex flex-wrap gap-2 max-h-56 overflow-y-auto pr-1">
@@ -227,8 +227,8 @@ function CheckoutSuccessContent() {
                       key={idx}
                       className={`inline-flex items-center px-3 py-1.5 rounded-lg text-xs font-mono font-bold border transition-all ${
                         isWinningTicket
-                          ? "bg-amber-500/20 border-amber-500/40 text-amber-300 shadow-xs ring-2 ring-amber-500/30"
-                          : "bg-[#211C18] border-white/10 text-white"
+                          ? "bg-amber-100 border-amber-400 text-amber-900 shadow-xs ring-2 ring-amber-300"
+                          : "bg-white border-[rgba(126,93,47,0.2)] text-[#1a1510]"
                       }`}
                     >
                       #{t.ticketNumber}
@@ -244,7 +244,7 @@ function CheckoutSuccessContent() {
           <div className="flex flex-col sm:flex-row items-center gap-3 w-full justify-center">
             <Link
               href="/dashboard/user/tickets"
-              className="btn-racing-red w-full sm:w-auto px-8 py-3.5 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_0_20px_rgba(212,168,99,0.35)] active:scale-98 transition-all flex items-center justify-center gap-2"
+              className="btn-racing-red w-full sm:w-auto px-8 py-3.5 rounded-xl font-heading font-black text-xs uppercase tracking-wider text-white shadow-[0_4px_14px_rgba(141,99,43,0.3)] active:scale-98 transition-all flex items-center justify-center gap-2"
             >
               <span>View In My Tickets</span>
               <span>→</span>
@@ -252,13 +252,13 @@ function CheckoutSuccessContent() {
 
             <Link
               href="/live-raffles"
-              className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white/5 border border-white/10 hover:bg-white/10 text-[#E5DCCD] hover:text-white font-heading font-bold text-xs uppercase tracking-wider transition-all text-center"
+              className="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white border border-[rgba(126,93,47,0.25)] hover:bg-[#fbf9f5] text-[#1a1510] font-sans font-bold text-xs uppercase tracking-wider transition-all text-center shadow-xs"
             >
               Explore More Draws
             </Link>
           </div>
 
-          <p className="mt-8 text-[11px] font-sans text-[#B6AA9C]">
+          <p className="mt-8 text-[11px] font-sans text-[#6e6255]">
             A confirmation receipt and ticket breakdown has been sent to your email address.
           </p>
         </div>
@@ -277,14 +277,14 @@ function CheckoutSuccessContent() {
 
 export default function CheckoutSuccessPage() {
   return (
-    <div className="min-h-screen flex flex-col bg-[#14110F] bg-tachometer-grid text-white selection:bg-[#94632F] selection:text-white">
+    <div className="wedding-page min-h-screen flex flex-col bg-white text-[#1a1510] selection:bg-[#94632F] selection:text-white">
       <WebsiteNavbar />
 
-      <main className="flex-1 pt-28 pb-20">
+      <main className="flex-1 pt-28 pb-20 bg-white">
         <Suspense
           fallback={
             <div className="flex items-center justify-center py-20">
-              <div className="w-8 h-8 border-3 border-[#D4A863] border-t-transparent rounded-full animate-spin" />
+              <div className="w-8 h-8 border-3 border-[#8d632b] border-t-transparent rounded-full animate-spin" />
             </div>
           }
         >

@@ -94,10 +94,10 @@ export default function ContactInfoCards() {
               href={item.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3.5 py-1.5 rounded-lg bg-[#25D366]/15 border border-[#25D366]/40 text-[#25D366] font-heading text-xs font-black uppercase hover:bg-[#25D366] hover:text-black transition-all shrink-0 flex items-center gap-1.5 shadow-[0_0_10px_rgba(37,211,102,0.2)]"
+              className="px-3.5 py-1.5 rounded-xl bg-[#16a34a] hover:bg-[#15803d] text-white font-heading text-xs font-black uppercase tracking-wider transition-all shrink-0 flex items-center gap-1.5 shadow-sm"
             >
               <span>Chat</span>
-              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
+              <svg className="w-3.5 h-3.5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
               </svg>
             </a>
@@ -107,26 +107,29 @@ export default function ContactInfoCards() {
 
       {/* Direct WhatsApp Callout Banner */}
       <a
-        href="https://wa.me/447466347548?text=Hello%20Tuned%20Draws%20Customer%20Service%2C%20I%20have%20an%20inquiry"
+        href="https://wa.me/447466347548?text=Hello%20Wedding%20Draws%20Customer%20Service%2C%20I%20have%20an%20inquiry"
         target="_blank"
         rel="noopener noreferrer"
-        className="bg-gradient-to-r from-[#0d2818]/90 via-[#211C18] to-[#0d2818]/90 border border-[#25D366]/40 rounded-2xl p-5 flex items-center justify-between group hover:shadow-[0_0_25px_rgba(37,211,102,0.25)] transition-all duration-300"
+        className="whatsapp-callout-banner rounded-2xl border-2 border-[#16a34a]/30 bg-[#edf7ee] p-5 flex items-center justify-between gap-4 group hover:border-[#16a34a] hover:shadow-md transition-all duration-300 shadow-sm"
       >
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-[#25D366]/20 border border-[#25D366]/50 text-[#25D366] flex items-center justify-center font-bold shrink-0 shadow-md">
-            💬
+        <div className="flex items-center gap-3.5 min-w-0">
+          <div className="w-11 h-11 rounded-xl bg-[#16a34a] text-white flex items-center justify-center shrink-0 shadow-sm">
+            <svg className="w-6 h-6 fill-current text-white" viewBox="0 0 24 24">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.285-.143-1.685-.832-1.944-.927-.258-.094-.447-.143-.636.143-.189.285-.733.927-.899 1.116-.165.189-.33.214-.615.071-2.034-1.021-3.376-1.815-4.717-4.116-.356-.612.356-.568.955-1.764.107-.214.054-.403-.027-.546-.081-.143-.636-1.534-.871-2.096-.229-.547-.462-.473-.636-.482-.165-.008-.354-.01-.543-.01s-.497.071-.757.356c-.26.285-1.002.979-1.002 2.387 0 1.408 1.025 2.769 1.168 2.96.143.189 2.018 3.081 4.889 4.321 2.871 1.24 2.871.827 3.39.771.519-.057 1.685-.688 1.921-1.354.236-.665.236-1.236.165-1.354-.071-.118-.26-.189-.545-.332z" />
+            </svg>
           </div>
-          <div>
-            <h4 className="font-heading font-black text-xs uppercase tracking-wider text-white group-hover:text-[#25D366] transition-colors">
+          <div className="min-w-0">
+            <h4 className="font-heading font-black text-sm uppercase tracking-wider text-[#14532d] group-hover:text-[#16a34a] transition-colors truncate">
               Chat on WhatsApp
             </h4>
-            <p className="font-sans text-xs text-[#B6AA9C]">
+            <p className="font-sans text-xs text-[#27673c] font-medium mt-0.5">
               Instant access to Wedding Draws team (07466 347548)
             </p>
           </div>
         </div>
-        <span className="font-heading text-xs font-black uppercase text-[#25D366] group-hover:translate-x-1 transition-transform">
-          Open &rarr;
+        <span className="px-4 py-2 rounded-xl bg-[#16a34a] hover:bg-[#15803d] text-white font-heading text-xs font-black uppercase tracking-wider shadow-sm flex items-center gap-1.5 shrink-0 group-hover:scale-105 transition-all">
+          <span>Open</span>
+          <span className="group-hover:translate-x-1 transition-transform">&rarr;</span>
         </span>
       </a>
 

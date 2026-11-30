@@ -3,7 +3,7 @@ import { Check } from 'lucide-react';
 
 export default function FinalCtaSection() {
   return (
-    <section className="wedding-supplier relative overflow-hidden border-t border-white/10 bg-[#111] text-white">
+    <section className="wedding-supplier relative overflow-hidden bg-[#111] text-white">
       <div className="container-custom relative z-10 py-16 md:py-20">
         <div className="max-w-xl">
           <p className="mb-3 text-xs font-bold uppercase tracking-[0.28em] text-[#d4a863]">For wedding suppliers</p>

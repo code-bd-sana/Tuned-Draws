@@ -41,7 +41,7 @@ export default function AuthNavigationTabs({
   return (
     <div
       className={cn(
-        "w-full bg-[#211C18] border border-white/10 p-1.5 rounded-2xl flex items-center shadow-[0_12px_36px_rgba(0,0,0,0.6)] backdrop-blur-xl relative overflow-hidden",
+        "w-full bg-[#fbf9f5] border border-[rgba(126,93,47,0.2)] p-1.5 rounded-2xl flex items-center shadow-sm relative overflow-hidden",
         className
       )}
     >
@@ -54,8 +54,8 @@ export default function AuthNavigationTabs({
             className={cn(
               "flex-1 py-3 text-center rounded-xl font-heading font-black text-xs sm:text-sm tracking-wider uppercase transition-all duration-300 flex items-center justify-center gap-2 select-none",
               isActive
-                ? "btn-racing-red text-white shadow-[0_0_20px_rgba(212,168,99,0.4)]"
-                : "text-[#B6AA9C] hover:text-white hover:bg-white/5"
+                ? "btn-racing-red text-white shadow-[0_4px_14px_rgba(141,99,43,0.3)]"
+                : "text-[#6e6255] hover:text-[#1a1510] hover:bg-white"
             )}
           >
             {tab.icon}

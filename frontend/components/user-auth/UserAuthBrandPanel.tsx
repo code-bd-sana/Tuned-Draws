@@ -29,11 +29,7 @@ export default function UserAuthBrandPanel({ mode }: UserAuthBrandPanelProps) {
   ];
 
   return (
-    <div className="relative isolate flex h-full flex-col justify-between overflow-hidden border-b border-white/10 bg-[#14110F] bg-tachometer-grid px-6 py-8 md:px-[60px] lg:px-[70px] md:py-[50px] lg:py-[64px] lg:min-h-screen lg:border-r lg:border-b-0 text-white">
-      {/* Ambient Crimson Red Lighting */}
-      <div className="pointer-events-none absolute top-0 left-0 w-80 h-80 bg-[#94632F] opacity-[0.09] blur-[130px] rounded-full" />
-      <div className="pointer-events-none absolute bottom-1/4 right-0 w-64 h-64 bg-[#9B6A2F] opacity-[0.06] blur-[110px] rounded-full" />
-
+    <div className="relative isolate flex h-full flex-col justify-between overflow-hidden border-b border-[rgba(126,93,47,0.18)] bg-[#fbf9f5] px-6 py-8 md:px-[60px] lg:px-[70px] md:py-[50px] lg:py-[64px] lg:min-h-screen lg:border-r lg:border-b-0 text-[#1a1510]">
       {/* Top Branding Logo */}
       <div className="relative z-10">
         <TunedDrawsBrandLogo />
@@ -42,33 +38,33 @@ export default function UserAuthBrandPanel({ mode }: UserAuthBrandPanelProps) {
       {/* Center Body Panel */}
       <div className="relative z-10 my-10 lg:my-auto flex flex-col gap-7 w-full max-w-lg">
         {/* Community Pill Badge */}
-        <div className="self-start bg-[#211C18] border border-[#D4A863]/30 px-3.5 py-1.5 rounded-full shadow-[0_0_12px_rgba(212,168,99,0.15)] flex items-center gap-2">
-          <span className="w-2 h-2 rounded-full bg-[#94632F] animate-pulse" />
-          <p className="font-sans font-bold text-[10px] md:text-xs text-[#D4A863] tracking-widest uppercase">
+        <div className="self-start bg-[#fbf5e9] border border-[rgba(126,93,47,0.25)] px-3.5 py-1.5 rounded-full shadow-xs flex items-center gap-2">
+          <span className="w-2 h-2 rounded-full bg-[#8d632b] animate-pulse" />
+          <p className="font-sans font-bold text-[10px] md:text-xs text-[#8d632b] tracking-widest uppercase">
             WEDDING COMPETITIONS
           </p>
         </div>
 
         {/* Hero Headlines */}
         <div className="flex flex-col gap-3">
-          <h1 className="font-heading font-black text-3xl md:text-[44px] text-white leading-[1.1] tracking-tight select-none">
+          <h1 className="font-serif font-bold text-3xl md:text-[40px] text-[#1a1510] leading-[1.15] tracking-tight select-none">
             {mode === "login" ? (
               <>
-                <span className="metallic-text block">WELCOME BACK.</span>
-                <span className="text-[#D4A863] drop-shadow-[0_0_20px_rgba(212,168,99,0.5)]">
-                  YOUR NEXT CHANCE AWAITS.
+                <span className="block">Welcome back.</span>
+                <span className="italic text-[#8d632b]">
+                  Your next prize awaits.
                 </span>
               </>
             ) : (
               <>
-                  <span className="metallic-text block">DREAM A LITTLE BIGGER.</span>
-                <span className="text-[#D4A863] drop-shadow-[0_0_20px_rgba(212,168,99,0.5)]">
-                  DISCOVER WEDDING PRIZES.
+                <span className="block">Dream a little bigger.</span>
+                <span className="italic text-[#8d632b]">
+                  Discover wedding prizes.
                 </span>
               </>
             )}
           </h1>
-          <p className="font-sans font-normal text-sm md:text-base text-[#9CA3AF] leading-relaxed">
+          <p className="font-sans font-normal text-sm md:text-base text-[#6e6255] leading-relaxed">
             {mode === "login"
               ? "Access your dashboard, manage active ticket entries, and monitor upcoming live draws in real time."
               : "Create your official account to enter draws, track ticket purchases, and view live verifiable winners."}
@@ -80,16 +76,16 @@ export default function UserAuthBrandPanel({ mode }: UserAuthBrandPanelProps) {
           {trustStats.map((stat, i) => (
             <div
               key={i}
-              className="flex items-start gap-3.5 p-3.5 rounded-xl bg-[#211C18]/80 border border-white/5 hover:border-[#D4A863]/30 transition-all duration-200 group"
+              className="flex items-start gap-3.5 p-3.5 rounded-xl bg-white border border-[rgba(126,93,47,0.18)] shadow-xs transition-all duration-200 group"
             >
-              <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-[#302820] border border-[#D4A863]/25 shrink-0 group-hover:scale-105 transition-transform shadow-[0_0_10px_rgba(212,168,99,0.15)]">
+              <div className="flex items-center justify-center w-9 h-9 rounded-xl bg-[#fbf5e9] border border-[rgba(126,93,47,0.22)] shrink-0 shadow-xs">
                 {stat.icon}
               </div>
               <div className="flex flex-col gap-0.5">
-                <span className="font-sans font-bold text-xs md:text-sm text-white group-hover:text-[#D4A863] transition-colors">
+                <span className="font-serif font-bold text-sm text-[#1a1510] group-hover:text-[#8d632b] transition-colors">
                   {stat.label}
                 </span>
-                <span className="font-sans text-[11px] text-[#B6AA9C] leading-snug">
+                <span className="font-sans text-[11px] text-[#6e6255] leading-snug">
                   {stat.description}
                 </span>
               </div>
