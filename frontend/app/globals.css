@@ -1037,9 +1037,13 @@ body {
   -webkit-backdrop-filter: blur(16px) !important;
 }
 .wedding-nav-inner { max-width: 1420px; }
-.wedding-nav-logo { min-width: 132px; }
-.wedding-nav .wedding-nav-logo > div > div,
-.wedding-home-nav .wedding-nav-logo > div > div { color: #e7c48d !important; }
+.wedding-nav .brand-logo-image,
+.wedding-mobile-drawer .brand-logo-image,
+.home-wedding + .wedding-footer .brand-logo-image {
+  mix-blend-mode: screen;
+  -webkit-mask-image: radial-gradient(ellipse, #000 80%, transparent 100%);
+  mask-image: radial-gradient(ellipse, #000 80%, transparent 100%);
+}
 .wedding-nav-link {
   position: relative;
   padding: 12px 0;

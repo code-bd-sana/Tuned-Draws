@@ -48,7 +48,7 @@ export default function WebsiteFooter() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-14">
           {/* Brand Column */}
           <div className="lg:col-span-2 flex flex-col gap-5">
-            <TunedDrawsBrandLogo size="lg" />
+            <TunedDrawsBrandLogo size="lg" className="self-start" />
 
             <p className="font-sans text-xs text-[#B6AA9C] leading-relaxed max-w-sm">
               Discover beautiful prizes and memorable experiences for your special day, from wedding suppliers and hosts.

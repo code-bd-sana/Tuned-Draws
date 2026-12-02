@@ -1048,65 +1048,65 @@ export default function HostRegistrationForm({
           {step === 8 && (
             <div className="flex flex-col gap-6 animate-fadeIn">
               {/* Step Title Header */}
-              <div className="flex flex-col gap-2 pb-5 border-b border-white/10">
+              <div className="flex flex-col gap-2 pb-5 border-b border-[#e8dccb]">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase tracking-wider text-[#B6AA9C]">
+                  <span className="text-xs font-bold uppercase tracking-wider text-[#88796a]">
                     Step 5 of 5
                   </span>
-                  <span className="text-[11px] bg-[#302820] border border-emerald-500/40 px-2.5 py-0.5 rounded-full text-emerald-400 font-bold uppercase tracking-wider">
+                  <span className="text-[11px] bg-[#f8f0e3] border border-[#e4d1b3] px-2.5 py-1 rounded-full text-[#805824] font-bold uppercase tracking-wider">
                     Ready For Review
                   </span>
                 </div>
                 <h2 className="font-heading font-black text-2xl sm:text-3xl metallic-text uppercase tracking-wide">
                   Ready to Go Live?
                 </h2>
-                <p className="font-sans text-xs sm:text-sm text-[#9CA3AF]">
+                <p className="font-sans text-xs sm:text-sm text-[#716356]">
                   Review your setup and launch your host profile on the platform.
                 </p>
               </div>
 
               {/* Onboarding Checklist Summary Box */}
-              <div className="bg-[#211C18] border border-[#D4A863]/25 p-5 rounded-xl flex flex-col gap-3 select-none">
-                <p className="font-heading font-bold text-xs sm:text-sm text-white flex items-center gap-2">
-                  <Sparkles className="w-4 h-4 text-[#D4A863]" />
+              <div className="bg-[#fbf7ef] border border-[#e5d7c2] p-5 sm:p-6 rounded-xl flex flex-col gap-4 select-none">
+                <p className="font-heading font-bold text-sm text-[#35291e] flex items-center gap-2">
+                  <Sparkles className="w-4 h-4 text-[#a77737]" />
                   <span>Onboarding Summary</span>
                 </p>
                 <div className="flex flex-col gap-2.5">
                   <div className="flex items-center gap-2.5 text-xs sm:text-sm">
-                    <span className="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">
+                    <span className="w-5 h-5 rounded-full bg-[#e1f0e4] text-[#347347] flex items-center justify-center font-bold text-xs">
                       ✓
                     </span>
-                    <span className="text-[#E5DCCD] font-medium">Account created</span>
+                    <span className="text-[#514335] font-medium">Account created</span>
                   </div>
                   <div className="flex items-center gap-2.5 text-xs sm:text-sm">
-                    <span className="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">
+                    <span className="w-5 h-5 rounded-full bg-[#e1f0e4] text-[#347347] flex items-center justify-center font-bold text-xs">
                       ✓
                     </span>
-                    <span className="text-[#E5DCCD] font-medium">Host profile set up</span>
+                    <span className="text-[#514335] font-medium">Host profile set up</span>
                   </div>
                   <div className="flex items-center gap-2.5 text-xs sm:text-sm">
-                    <span className="w-5 h-5 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center font-bold text-xs">
+                    <span className="w-5 h-5 rounded-full bg-[#e1f0e4] text-[#347347] flex items-center justify-center font-bold text-xs">
                       ✓
                     </span>
-                    <span className="text-[#E5DCCD] font-medium">Business details submitted</span>
+                    <span className="text-[#514335] font-medium">Business details submitted</span>
                   </div>
                   <div className="flex items-center gap-2.5 text-xs sm:text-sm">
-                    <span className="w-5 h-5 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center font-bold text-xs">
+                    <span className="w-5 h-5 rounded-full bg-[#f9eacb] text-[#95641e] flex items-center justify-center font-bold text-xs">
                       !
                     </span>
-                    <span className="text-[#E5DCCD] font-medium">Verification pending</span>
+                    <span className="text-[#514335] font-medium">Verification pending</span>
                   </div>
                 </div>
               </div>
 
               {/* Public Profile Preview Card */}
-              <div className="bg-[#211C18] border border-white/10 p-5 rounded-xl flex flex-col gap-3">
-                <p className="font-heading font-bold text-xs sm:text-sm text-white select-none">
+              <div className="bg-[#fbf7ef] border border-[#e5d7c2] p-5 sm:p-6 rounded-xl flex flex-col gap-4">
+                <p className="font-heading font-bold text-sm text-[#35291e] select-none">
                   Your Public Profile Preview
                 </p>
-                <div className="flex items-center gap-4 bg-[#302820] p-4 rounded-xl border border-white/5">
+                <div className="flex flex-wrap sm:flex-nowrap items-center gap-4 bg-white p-4 rounded-xl border border-[#e9ddcc]">
                   {/* Logo Avatar */}
-                  <div className="w-14 h-14 rounded-full bg-[#211C18] border border-[#D4A863]/30 overflow-hidden flex items-center justify-center select-none shrink-0 shadow-[0_0_12px_rgba(212,168,99,0.2)]">
+                  <div className="w-14 h-14 rounded-full bg-[#f3e9da] border border-[#e1ceb0] overflow-hidden flex items-center justify-center select-none shrink-0">
                     {formData.businessLogo ? (
                       <img
                         src={formData.businessLogo}
@@ -1120,30 +1120,30 @@ export default function HostRegistrationForm({
                         className="w-full h-full object-cover"
                       />
                     ) : (
-                      <User className="w-6 h-6 text-[#B6AA9C]" />
+                      <User className="w-6 h-6 text-[#8d7354]" />
                     )}
                   </div>
                   {/* Name and Meta */}
                   <div className="flex flex-col gap-1 min-w-0">
-                    <p className="font-heading font-bold text-sm md:text-base text-white truncate">
+                    <p className="font-heading font-bold text-sm md:text-base text-[#35291e] truncate">
                       {formData.businessName ||
                         `${formData.firstName} ${formData.lastName}` ||
                         "Your Business Name"}
                     </p>
-                    <div className="flex items-center gap-3 text-[10px] md:text-xs text-[#B6AA9C] select-none">
-                      <span className="inline-flex items-center gap-1 text-[#D4A863] font-semibold">
+                    <div className="flex items-center gap-3 text-[10px] md:text-xs text-[#716356] select-none">
+                      <span className="inline-flex items-center gap-1 text-[#94632f] font-semibold">
                         <Star className="w-3.5 h-3.5 fill-current" />
                         <span>New Host</span>
                       </span>
-                      <span className="inline-flex items-center gap-1 text-[#9CA3AF]">
-                        <MapPin className="w-3.5 h-3.5 text-[#B6AA9C]" />
+                      <span className="inline-flex items-center gap-1 text-[#716356]">
+                        <MapPin className="w-3.5 h-3.5 text-[#8d7354]" />
                         <span>{formData.country}</span>
                       </span>
                     </div>
                   </div>
                   {/* Verified badge */}
-                  <div className="ml-auto select-none bg-[#211C18] border border-[#D4A863]/40 px-3 py-1 rounded-full shadow-[0_0_10px_rgba(212,168,99,0.2)] shrink-0">
-                    <span className="font-sans font-bold text-[9px] md:text-[10px] text-[#D4A863] uppercase tracking-wider whitespace-nowrap">
+                  <div className="ml-auto select-none bg-[#f7eddd] border border-[#e1cba9] px-3 py-1 rounded-full shrink-0">
+                    <span className="font-sans font-bold text-[9px] md:text-[10px] text-[#805824] uppercase tracking-wider whitespace-nowrap">
                       Verified Host
                     </span>
                   </div>
@@ -1151,7 +1151,7 @@ export default function HostRegistrationForm({
               </div>
 
               {/* Guidelines Agreement Alert */}
-              <div className="bg-[#211C18] border border-white/10 p-4.5 rounded-xl flex gap-3.5 items-start">
+              <div className="bg-[#fbf7ef] border border-[#e5d7c2] p-5 rounded-xl flex gap-3.5 items-start">
                 <div className="pt-0.5 shrink-0">
                   <input
                     type="checkbox"
@@ -1160,18 +1160,18 @@ export default function HostRegistrationForm({
                     checked={formData.acceptedTerms}
                     onChange={handleInputChange}
                     disabled={formState.isSubmitting}
-                    className="w-4.5 h-4.5 rounded border border-white/20 bg-[#302820] text-[#D4A863] focus:ring-0 focus:ring-offset-0 focus:outline-none accent-[#D4A863] transition-all duration-200 cursor-pointer"
+                    className="w-4.5 h-4.5 rounded border border-[#cbb99f] bg-white accent-[#94632f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#94632f] cursor-pointer"
                   />
                 </div>
                 <label
                   htmlFor="acceptedTerms"
-                  className="font-sans text-xs md:text-sm text-[#E5DCCD] leading-relaxed select-none cursor-pointer"
+                  className="font-sans text-xs md:text-sm text-[#514335] leading-relaxed select-none cursor-pointer"
                 >
                   By going live, you confirm that all information is accurate and agree to our{" "}
                   <button
                     type="button"
                     onClick={() => showToast("Host Guidelines document will open shortly.")}
-                    className="text-[#D4A863] hover:underline font-bold"
+                    className="text-[#94632f] hover:underline font-bold"
                   >
                     Host Guidelines
                   </button>{" "}
@@ -1179,7 +1179,7 @@ export default function HostRegistrationForm({
                   <button
                     type="button"
                     onClick={() => showToast("Platform Rules document will open shortly.")}
-                    className="text-[#D4A863] hover:underline font-bold"
+                    className="text-[#94632f] hover:underline font-bold"
                   >
                     Platform Rules
                   </button>
@@ -1188,13 +1188,13 @@ export default function HostRegistrationForm({
               </div>
 
               {/* Bottom Actions Row */}
-              <div className="flex items-center justify-between mt-4 pt-4 border-t border-white/10">
+              <div className="flex flex-wrap gap-3 items-center justify-between mt-4 pt-5 border-t border-[#e8dccb]">
                 <button
                   type="button"
                   onClick={handleBack}
                   disabled={formState.isSubmitting}
                   className={cn(
-                    "inline-flex items-center gap-2 font-sans font-bold text-xs uppercase tracking-wider text-[#B6AA9C] hover:text-white cursor-pointer select-none transition-colors px-3 py-2 rounded-lg hover:bg-white/5",
+                    "inline-flex items-center gap-2 font-sans font-bold text-xs uppercase tracking-wider text-[#716356] hover:text-[#94632f] cursor-pointer select-none transition-colors px-3 py-2 rounded-lg hover:bg-[#f8f0e3]",
                     formState.isSubmitting && "opacity-50 cursor-not-allowed"
                   )}
                 >
@@ -1206,7 +1206,7 @@ export default function HostRegistrationForm({
                   disabled={formState.isSubmitting}
                   className="btn-racing-red py-3.5 px-8 rounded-xl text-white font-heading font-black text-xs uppercase tracking-widest shadow-[0_0_20px_rgba(212,168,99,0.35)] hover:shadow-[0_0_30px_rgba(212,168,99,0.6)] transition-all flex items-center gap-2 cursor-pointer select-none disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  <span>{formState.isSubmitting ? "Submitting..." : "🚀 Launch Host Profile"}</span>
+                  <span>{formState.isSubmitting ? "Submitting..." : "Launch Host Profile"}</span>
                 </button>
               </div>
             </div>
