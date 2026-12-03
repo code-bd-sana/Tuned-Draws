@@ -26,7 +26,7 @@ export default function AdminSettings() {
             <label className="font-sans font-bold text-xs text-[#E5DCCD] uppercase tracking-wider">Email Address</label>
             <input 
               type="email" 
-              defaultValue="info@tuneddraws.com" 
+              defaultValue="info@weddingdraws.com" 
               className="w-full h-11 bg-[#302820] border border-white/10 rounded-xl px-4 text-sm text-white outline-none focus:border-[#D4A863]/50 focus:ring-1 focus:ring-[#D4A863] transition-all"
             />
           </div>

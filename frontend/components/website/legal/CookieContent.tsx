@@ -249,7 +249,7 @@ export default function CookieContent() {
               </div>
 
               <p className="text-xs text-[#B6AA9C] pt-3">
-                For further information on managing your data, please contact our team at <a href="mailto:info@weddingdraws.com" className="text-[#D4A863] underline">info@weddingdraws.com</a>.
+                For further information on managing your data, please contact Wedding Draws Ltd (Company No. 17521527), Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom, or email our team at <a href="mailto:info@weddingdraws.com" className="text-[#D4A863] underline">info@weddingdraws.com</a>.
               </p>
             </section>
 

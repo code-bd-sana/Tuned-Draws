@@ -1,6 +1,13 @@
 import React from "react";
 import Link from "next/link";
-import { FOOTER_SECTIONS, BRAND_NAME, SOCIAL_LINKS } from "../../../lib/constants";
+import {
+  FOOTER_SECTIONS,
+  SOCIAL_LINKS,
+  COMPANY_LEGAL_NAME,
+  COMPANY_NUMBER,
+  CONTACT_EMAIL,
+  COMPANY_ADDRESS_SINGLE_LINE,
+} from "../../../lib/constants";
 import TunedDrawsBrandLogo from "../../shared/TunedDrawsBrandLogo";
 
 /**
@@ -73,6 +80,23 @@ export default function WebsiteFooter() {
               <span>100% Secure · UK Prize Competition Compliant</span>
             </div>
 
+            {/* Contact & Registered Office */}
+            <div className="flex flex-col gap-1.5 text-xs font-sans text-[#B6AA9C] leading-relaxed">
+              <p>
+                <span className="font-semibold text-[#E5DCCD]">Email:</span>{" "}
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  className="text-[#D4A863] hover:underline font-medium"
+                >
+                  {CONTACT_EMAIL}
+                </a>
+              </p>
+              <p>
+                <span className="font-semibold text-[#E5DCCD]">Address:</span>{" "}
+                {COMPANY_ADDRESS_SINGLE_LINE}
+              </p>
+            </div>
+
             {/* Social Icons */}
             <div className="flex items-center gap-2.5 mt-1">
               {SOCIAL_LINKS.map((link) => (
@@ -117,7 +141,13 @@ export default function WebsiteFooter() {
         <div className="border-t border-white/10 pt-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 text-[11px] text-[#B6AA9C] leading-relaxed">
           <div className="max-w-3xl">
             <p className="mb-1.5 font-semibold text-[#E5DCCD]">
-              © {new Date().getFullYear()} {BRAND_NAME} Ltd. All rights reserved. Registered in England &amp; Wales.
+              © {new Date().getFullYear()} {COMPANY_LEGAL_NAME} · Company No. {COMPANY_NUMBER}. All rights reserved. Registered in England &amp; Wales.
+            </p>
+            <p className="mb-1.5">
+              Registered Office: {COMPANY_ADDRESS_SINGLE_LINE} ·{" "}
+              <a href={`mailto:${CONTACT_EMAIL}`} className="text-[#D4A863] hover:underline">
+                {CONTACT_EMAIL}
+              </a>
             </p>
             <p>
               Prize competitions are operated in accordance with the UK Gambling Act 2005. Participation is restricted to individuals aged 18 or older. Ticket purchases are subject to competition terms and free postal entry is always available.

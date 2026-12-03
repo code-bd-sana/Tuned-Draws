@@ -398,6 +398,27 @@ export default function UserSupportPage() {
                 </span>
               </div>
             </div>
+
+            {/* Registered Office Card */}
+            <div className="flex items-start gap-3.5 p-4 rounded-xl bg-[#14110F] border border-white/10">
+              <div className="w-10 h-10 shrink-0 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-[#B6AA9C]">
+                <svg className="w-5 h-5 text-[#D4A863]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+                </svg>
+              </div>
+              <div className="flex flex-col">
+                <span className="font-heading font-bold text-xs text-white uppercase tracking-wider">
+                  Registered Office
+                </span>
+                <span className="font-sans text-xs text-[#E5DCCD] font-semibold mt-0.5">
+                  Wedding Draws Ltd &middot; Company No. 17521527
+                </span>
+                <span className="font-sans text-xs text-[#B6AA9C] mt-0.5 leading-relaxed">
+                  Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom
+                </span>
+              </div>
+            </div>
           </div>
 
           {/* Quick FAQ Accordion */}

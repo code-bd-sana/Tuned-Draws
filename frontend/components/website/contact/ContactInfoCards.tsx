@@ -34,6 +34,28 @@ export default function ContactInfoCards() {
             <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.285-.143-1.685-.832-1.944-.927-.258-.094-.447-.143-.636.143-.189.285-.733.927-.899 1.116-.165.189-.33.214-.615.071-2.034-1.021-3.376-1.815-4.717-4.116-.356-.612.356-.568.955-1.764.107-.214.054-.403-.027-.546-.081-.143-.636-1.534-.871-2.096-.229-.547-.462-.473-.636-.482-.165-.008-.354-.01-.543-.01s-.497.071-.757.356c-.26.285-1.002.979-1.002 2.387 0 1.408 1.025 2.769 1.168 2.96.143.189 2.018 3.081 4.889 4.321 2.871 1.24 2.871.827 3.39.771.519-.057 1.685-.688 1.921-1.354.236-.665.236-1.236.165-1.354-.071-.118-.26-.189-.545-.332z"/>
           </svg>
         );
+      case "address":
+        return (
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            strokeWidth={2}
+            stroke="currentColor"
+            className="w-5 h-5 text-text-brand"
+          >
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"
+            />
+            <path
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z"
+            />
+          </svg>
+        );
       case "time":
       default:
         return (
@@ -80,6 +102,17 @@ export default function ContactInfoCards() {
                 >
                   {item.value}
                 </a>
+              ) : item.lines && item.lines.length > 0 ? (
+                <div className="font-sans text-xs text-[#B6AA9C] mt-1 space-y-0.5 leading-relaxed">
+                  {item.lines.map((line, idx) => (
+                    <p
+                      key={line}
+                      className={idx === 0 ? "font-semibold text-[#E5DCCD]" : undefined}
+                    >
+                      {line}
+                    </p>
+                  ))}
+                </div>
               ) : (
                 <span className="font-sans text-xs text-[#B6AA9C] truncate mt-0.5">
                   {item.value}
@@ -139,7 +172,7 @@ export default function ContactInfoCards() {
           Looking for quick answers?
         </h4>
         <p className="font-sans text-xs sm:text-[13px] text-[#B6AA9C] leading-relaxed mb-4">
-          Our FAQ covers ticket draws, random number generation, parts delivery, workshop bookings, and host subscriptions.
+          Our FAQ covers ticket draws, random number generation, postal entries, instant wins, and host subscriptions.
         </p>
         <Link
           href="/pricing#faq"
@@ -153,7 +186,7 @@ export default function ContactInfoCards() {
       {/* Support Hours Card */}
       <div className="flex flex-col rounded-2xl border border-white/10 bg-[#211C18]/80 p-6 shadow-xl">
         <h4 className="font-heading font-black text-xs uppercase tracking-wider text-white mb-4">
-          Pit Crew Support Hours
+          Concierge Support Hours
         </h4>
         <div className="flex flex-col font-sans text-xs md:text-sm">
           {/* Mon-Fri */}
@@ -169,7 +202,7 @@ export default function ContactInfoCards() {
           {/* Sun */}
           <div className="flex justify-between py-2">
             <span className="text-[#B6AA9C]">Sunday</span>
-            <span className="font-heading font-bold text-xs uppercase text-[#D4A863]">Paddock Closed</span>
+            <span className="font-heading font-bold text-xs uppercase text-[#D4A863]">Closed</span>
           </div>
         </div>
       </div>
@@ -180,7 +213,7 @@ export default function ContactInfoCards() {
           Connect With Us
         </h4>
         <p className="font-sans text-xs sm:text-[13px] text-[#B6AA9C] leading-relaxed mb-4">
-          Follow official channels for live draw streams, build walk-arounds, and winner reveals.
+          Follow official channels for live draw streams, prize previews, and winner reveals.
         </p>
         <div className="flex items-center gap-3">
           {SOCIAL_LINKS.map((link) => (

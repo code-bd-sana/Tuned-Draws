@@ -1,13 +1,33 @@
 import { ContactInfoCardItem } from "../../types/contact.types";
+import {
+  COMPANY_ADDRESS,
+  COMPANY_ADDRESS_SINGLE_LINE,
+  COMPANY_LEGAL_NAME,
+  COMPANY_NUMBER,
+  CONTACT_EMAIL,
+} from "../../lib/constants";
 
 export const CONTACT_INFO_ITEMS: ContactInfoCardItem[] = [
   {
     id: "email",
     title: "Email Support",
     description: "Get in touch via official email.",
-    value: "info@tuneddraws.com",
-    href: "mailto:info@tuneddraws.com",
+    value: CONTACT_EMAIL,
+    href: `mailto:${CONTACT_EMAIL}`,
     type: "email",
+  },
+  {
+    id: "address",
+    title: "Registered Office & Address",
+    description: `${COMPANY_LEGAL_NAME} · Company No. ${COMPANY_NUMBER}`,
+    value: COMPANY_ADDRESS_SINGLE_LINE,
+    lines: [
+      `${COMPANY_LEGAL_NAME} · Company No. ${COMPANY_NUMBER}`,
+      `${COMPANY_ADDRESS.line1}, ${COMPANY_ADDRESS.line2}`,
+      `${COMPANY_ADDRESS.city}, ${COMPANY_ADDRESS.postcode}`,
+      COMPANY_ADDRESS.country,
+    ],
+    type: "address",
   },
   {
     id: "whatsapp",

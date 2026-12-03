@@ -13,6 +13,12 @@ import {
   Lock 
 } from 'lucide-react';
 import TunedDrawsBrandLogo from '../../components/shared/TunedDrawsBrandLogo';
+import {
+  COMPANY_LEGAL_NAME,
+  COMPANY_NUMBER,
+  COMPANY_ADDRESS_SINGLE_LINE,
+  CONTACT_EMAIL,
+} from '../../lib/constants';
 
 function ComingSoonContent() {
   const searchParams = useSearchParams();
@@ -139,7 +145,10 @@ function ComingSoonContent() {
       <footer className="relative z-10 border-t border-[rgba(126,93,47,0.15)] py-5 bg-[#fbf9f5]">
         <div className="container-custom flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
           <p className="text-xs text-[#6e6255]">
-            © {new Date().getFullYear()} Wedding Draws. Certified Wedding Competitions Platform.
+            © {new Date().getFullYear()} {COMPANY_LEGAL_NAME} (Company No. {COMPANY_NUMBER}) · {COMPANY_ADDRESS_SINGLE_LINE} ·{" "}
+            <a href={`mailto:${CONTACT_EMAIL}`} className="text-[#8d632b] hover:underline">
+              {CONTACT_EMAIL}
+            </a>
           </p>
           <div className="flex items-center gap-4 text-xs font-sans text-[#6e6255]">
             <Link href="/" className="hover:text-[#1a1510] transition-colors">Home</Link>

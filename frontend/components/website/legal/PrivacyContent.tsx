@@ -133,10 +133,13 @@ export default function PrivacyContent() {
                   Legal Entity Name: <strong>Wedding Draws Ltd</strong>
                 </p>
                 <p className="text-xs text-[#B6AA9C]">
+                  Company No: <strong>17521527</strong>
+                </p>
+                <p className="text-xs text-[#B6AA9C]">
                   Data Privacy Manager: <strong>Platform Compliance Office</strong>
                 </p>
                 <p className="text-xs text-[#B6AA9C]">
-                  Correspondence Address: Synergy House, Lawson Street, North Shields, NE29 6TG
+                  Correspondence Address: Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom
                 </p>
                 <p className="text-xs text-[#B6AA9C]">
                   Email: <a href="mailto:info@weddingdraws.com" className="text-[#D4A863] hover:underline">info@weddingdraws.com</a>

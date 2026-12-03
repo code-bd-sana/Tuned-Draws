@@ -19,7 +19,7 @@ export default function HeroSection() {
         </div>
         <div className="wedding-hero-overlay absolute inset-0" />
         <div className="wedding-hero-content container-custom relative z-10 py-20 text-center lg:text-left">
-          <div className="max-w-[650px]">
+          <div className="mx-auto max-w-[650px] lg:mx-0">
             <p className="wedding-hero-badge mb-7 inline-flex items-center gap-2 rounded-full border border-[#d4ad6f]/40 bg-black/30 px-4 py-2 text-[10px] font-bold uppercase tracking-[0.23em] text-[#edca8d] sm:text-xs"><Sparkles className="h-3 w-3" /> Exclusive wedding competitions <Sparkles className="h-3 w-3" /></p>
             <h1 className="wedding-title text-[clamp(2.6rem,7vw,6.4rem)] leading-[0.98] text-[#fffaf1]">Win Your<br /><span className="italic text-[#e6bd7c]">Dream Wedding</span></h1>
             <p className="wedding-hero-description mx-auto mt-6 max-w-md text-base leading-relaxed text-[#eee7db]/85 lg:mx-0 sm:text-lg">Discover beautiful prizes, unforgettable experiences and special touches for your big day from wedding suppliers.</p>
@@ -27,7 +27,7 @@ export default function HeroSection() {
               <Link href="/live-raffles" className="btn-racing-red inline-flex items-center justify-center gap-4 rounded-full px-8 py-4 text-xs font-bold uppercase tracking-wider">Explore competitions <ArrowRight className="h-4 w-4" /></Link>
               <Link href="/how-it-works" className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-[#e7c48d] bg-white px-8 py-4 text-xs font-bold uppercase tracking-wider text-[#17120d] shadow-[0_4px_24px_rgba(0,0,0,0.35)] transition-all duration-300 hover:bg-[#e7c48d] hover:border-[#e7c48d] hover:text-[#17120d] hover:shadow-[0_0_25px_rgba(231,196,141,0.6)]">How it works</Link>
             </div>
-            <div className="mt-10 hidden max-w-xl grid-cols-3 gap-4 border-t border-[#d8c3a0]/25 pt-6 text-left md:grid">
+            <div className="mx-auto mt-10 hidden max-w-xl grid-cols-3 gap-4 border-t border-[#d8c3a0]/25 pt-6 text-left md:grid lg:mx-0">
               <div className="flex items-center gap-3"><Diamond className="h-6 w-6 shrink-0 text-[#d4ad6f]" strokeWidth={1.4} /><span className="text-[10px] uppercase tracking-wider text-white/70"><strong className="block font-serif text-sm normal-case tracking-normal text-[#edca8d]">Special prizes</strong>For your big day</span></div>
               <div className="flex items-center gap-3"><Heart className="h-6 w-6 shrink-0 text-[#d4ad6f]" strokeWidth={1.4} /><span className="text-[10px] uppercase tracking-wider text-white/70"><strong className="block font-serif text-sm normal-case tracking-normal text-[#edca8d]">Made for couples</strong>Memorable moments</span></div>
               <div className="flex items-center gap-3"><ShieldCheck className="h-6 w-6 shrink-0 text-[#d4ad6f]" strokeWidth={1.4} /><span className="text-[10px] uppercase tracking-wider text-white/70"><strong className="block font-serif text-sm normal-case tracking-normal text-[#edca8d]">Simple &amp; secure</strong>Enter with confidence</span></div>

@@ -103,7 +103,7 @@ async function getRaffle(slug: string): Promise<RaffleDetail | undefined> {
         "All winners will be contacted by email within 48 hours of the draw.",
         "Prizes are non-transferable and no cash alternative is offered.",
         "By entering you agree to be bound by these terms and conditions.",
-        "Free postal entry: send your name and address on a postcard to: Wedding Draws Ltd, Synergy House, Lawson Street, North Shields, NE29 6TG."
+        "Free postal entry: send your name and address on a postcard to: Wedding Draws Ltd, Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom."
       ],
       instantWinPrizes: Array.isArray(draw.instantWins) ? draw.instantWins.map((iw: any) => ({
         id: iw.id,

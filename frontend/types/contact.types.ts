@@ -3,8 +3,9 @@ export interface ContactInfoCardItem {
   title: string;
   description: string;
   value: string;
+  lines?: string[];
   href?: string;
-  type: "email" | "chat" | "time" | "faq" | "hours" | "whatsapp";
+  type: "email" | "chat" | "time" | "faq" | "hours" | "whatsapp" | "address" | "company";
 }
 
 export interface ContactFormValues {

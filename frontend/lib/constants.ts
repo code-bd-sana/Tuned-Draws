@@ -1,6 +1,18 @@
 import { NavLink, SocialLink } from "../types/common.types";
 
 export const BRAND_NAME = "Wedding Draws";
+export const COMPANY_LEGAL_NAME = "Wedding Draws Ltd";
+export const COMPANY_NUMBER = "17521527";
+export const CONTACT_EMAIL = "info@weddingdraws.com";
+export const COMPANY_ADDRESS = {
+  line1: "Synergy House",
+  line2: "Lawson Street",
+  city: "North Shields",
+  postcode: "NE29 6TG",
+  country: "United Kingdom",
+} as const;
+export const COMPANY_ADDRESS_SINGLE_LINE =
+  "Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom";
 
 export const NAV_LINKS: NavLink[] = [
   { label: "Home", href: "/" },

@@ -42,7 +42,7 @@ export const raffleDetailsData: RaffleDetail[] = [
       "Prizes are non-transferable and no cash alternative is offered.",
       "By entering you agree to be bound by these terms and conditions.",
       "Full T&Cs available on request.",
-      "Free postal entry: send your name and address on a postcard to: Wedding Draws Ltd, Synergy House, Lawson Street, North Shields, NE29 6TG. One postal entry per household per draw.",
+      "Free postal entry: send your name and address on a postcard to: Wedding Draws Ltd, Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom. One postal entry per household per draw.",
     ],
     instantWinPrizes: [
       {

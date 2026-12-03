@@ -55,7 +55,8 @@ export default async function FreeEntryPage({ params }: PageProps) {
                   Wedding Draws Ltd<br />
                   Synergy House, Lawson Street<br />
                   North Shields<br />
-                  NE29 6TG
+                  NE29 6TG<br />
+                  United Kingdom
                 </p>
               </div>
               

@@ -241,11 +241,14 @@ export class AuthService {
     // 2. If not found and input does not have '@', check common username aliases
     if (!user && !normalizedEmail.includes('@')) {
       const candidateEmails = [
+        `${normalizedEmail}@weddingdraws.com`,
         `${normalizedEmail}@tuneddraws.com`,
         `${normalizedEmail}@turneddraws.com`,
         `${normalizedEmail}@gmail.com`,
         ...(normalizedEmail === 'admin' || normalizedEmail === 'info'
           ? [
+              'info@weddingdraws.com',
+              'admin@weddingdraws.com',
               'info@tuneddraws.com',
               'admin@tuneddraws.com',
               'admin@turneddraws.com',

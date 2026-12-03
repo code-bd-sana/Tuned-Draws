@@ -102,7 +102,7 @@ export default function InvoiceReceiptModal({
                 Official Wedding Competitions &amp; Host Management
               </p>
               <p className="font-sans text-[11px] text-text-muted mt-0.5">
-                Wedding Draws Ltd &bull; Synergy House, Lawson Street, North Shields, NE29 6TG &bull; info@weddingdraws.com
+                Wedding Draws Ltd &bull; Company No. 17521527 &bull; Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom &bull; info@weddingdraws.com
               </p>
             </div>
 

@@ -21,7 +21,7 @@ export class MailService {
   }
 
   async sendContactFormEmail(dto: ContactFormDto) {
-    const adminEmail = process.env.ADMIN_EMAIL || process.env.SMTP_USER || 'info@tuneddraws.com';
+    const adminEmail = process.env.ADMIN_EMAIL || process.env.SMTP_USER || 'info@weddingdraws.com';
     const subject = `[Contact Form] ${dto.subject || 'New Inquiry from ' + dto.name}`;
 
     try {
@@ -82,7 +82,7 @@ export class MailService {
 
                   <!-- Footer -->
                   <div style="margin-top: 32px; padding-top: 20px; border-top: 1px solid #EFF4ED; text-align: center;">
-                    <p style="font-size: 12px; color: #5e766c; margin: 0;">Wedding Draws Ltd • Sent via Wedding Draws Contact Form</p>
+                    <p style="font-size: 12px; color: #5e766c; margin: 0;">Wedding Draws Ltd &bull; Company No. 17521527 &bull; Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom &bull; info@weddingdraws.com</p>
                   </div>
 
                 </div>
@@ -144,6 +144,7 @@ export class MailService {
                 <p style="color: #5e766c; font-size: 12px; margin-bottom: 4px;">Or copy this link into your browser:</p>
                 <p style="word-break: break-all; margin-top: 0;"><a href="${verificationUrl}" style="color: #0b4d35; font-size: 12px;">${verificationUrl}</a></p>
                 <p style="color: #5e766c; font-size: 12px; margin-top: 24px; border-top: 1px solid #EFF4ED; padding-top: 16px;">This link will expire in 24 hours.</p>
+                <p style="color: #5e766c; font-size: 11px; margin-top: 12px;">Wedding Draws Ltd &bull; Company No. 17521527 &bull; Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom &bull; info@weddingdraws.com</p>
               </div>
 
             </div>
@@ -195,6 +196,7 @@ export class MailService {
                 <p style="color: #5e766c; font-size: 12px; margin-bottom: 4px;">Or copy this link into your browser:</p>
                 <p style="word-break: break-all; margin-top: 0;"><a href="${resetUrl}" style="color: #dc2626; font-size: 12px;">${resetUrl}</a></p>
                 <p style="color: #5e766c; font-size: 12px; margin-top: 24px; border-top: 1px solid #EFF4ED; padding-top: 16px;">This link will expire in 1 hour. If you didn't request this, you can safely ignore this email.</p>
+                <p style="color: #5e766c; font-size: 11px; margin-top: 12px;">Wedding Draws Ltd &bull; Company No. 17521527 &bull; Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom &bull; info@weddingdraws.com</p>
               </div>
 
             </div>

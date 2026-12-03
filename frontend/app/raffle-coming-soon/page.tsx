@@ -6,6 +6,12 @@ import ComingSoonHero from "../../components/website/coming-soon/ComingSoonHero"
 import EarlyAccessForm from "../../components/website/coming-soon/EarlyAccessForm";
 import InterestBenefits from "../../components/website/coming-soon/InterestBenefits";
 import TunedDrawsBrandLogo from "../../components/shared/TunedDrawsBrandLogo";
+import {
+  COMPANY_LEGAL_NAME,
+  COMPANY_NUMBER,
+  COMPANY_ADDRESS_SINGLE_LINE,
+  CONTACT_EMAIL,
+} from "../../lib/constants";
 
 export const metadata: Metadata = {
   title: "Early Access VIP | Wedding Draws",
@@ -71,7 +77,10 @@ export default function RaffleComingSoonPage() {
           <div className="container-custom flex flex-col sm:flex-row items-center justify-between gap-4">
             <TunedDrawsBrandLogo size="sm" href="/" />
             <p className="font-sans text-xs text-[#6e6255] text-center sm:text-right">
-              © {new Date().getFullYear()} Wedding Draws Ltd · UK Registered · All Rights Reserved
+              © {new Date().getFullYear()} {COMPANY_LEGAL_NAME} · Company No. {COMPANY_NUMBER} · {COMPANY_ADDRESS_SINGLE_LINE} ·{" "}
+              <a href={`mailto:${CONTACT_EMAIL}`} className="text-[#8d632b] hover:underline">
+                {CONTACT_EMAIL}
+              </a>
             </p>
           </div>
         </div>
