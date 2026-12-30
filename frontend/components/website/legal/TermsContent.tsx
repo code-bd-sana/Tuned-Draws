@@ -124,10 +124,10 @@ export default function TermsContent() {
                 1. The Promoter
               </h2>
               <p>
-                1.1. The Promoter is: <strong className="text-white">Wedding Draws Ltd — Company No. 17521527</strong> (&quot;Wedding Draws&quot;), part of House A Draw Group, whose registered office is at Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom.
+                1.1. The Promoter is <strong className="text-white">Tactical Competitions LTD (Company Registration No. 17309651)</strong>, trading as <strong className="text-white">Wedding Draws</strong>, whose registered office is at Synergy House, Lawson Street, North Shields, NE29 6TG.
               </p>
               <p>
-                1.2. Our correspondence address is: <span className="text-white font-medium">Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom</span>.
+                1.2. Our correspondence address is: <span className="text-white font-medium">Synergy House, Lawson Street, North Shields, NE29 6TG</span>.
               </p>
               <p>
                 1.3. If you wish to contact us for any reason, please email us at{" "}
@@ -198,7 +198,7 @@ export default function TermsContent() {
                   You may enter any competition for free by post by complying with the following conditions:
                 </p>
                 <ul className="list-disc list-inside space-y-1.5 text-xs text-[#E5DCCD] pl-2">
-                  <li>Send your entry on an unenclosed postcard by 1st or 2nd class post to: <strong className="text-white">Wedding Draws Ltd, Synergy House, Lawson Street, North Shields, NE29 6TG, United Kingdom</strong>.</li>
+                  <li>Send your entry on an unenclosed postcard by 1st or 2nd class post to: <strong className="text-white">Tactical Competitions LTD (trading as Wedding Draws), Synergy House, Lawson Street, North Shields, NE29 6TG</strong>.</li>
                   <li>Include your full name, postal address, contact phone number, email address, and the exact Competition Name.</li>
                   <li><strong className="text-white">Mandatory Requirement:</strong> You MUST have created a free registered account on the Website for the free entry to be processed. Details on the postcard MUST correspond exactly to your registered account.</li>
                   <li>Each free entry must be posted separately on an individual postcard. Bulk entries in an envelope will count as only one single entry.</li>
@@ -284,10 +284,10 @@ export default function TermsContent() {
                 8.1. <strong className="text-white">21-Day Claim Limit:</strong> Winners have 21 days from notification to claim their prize. If uncontactable after 21 days or if a winner fails to provide required verification details, an alternate winner will be selected via random redraw.
               </p>
               <p>
-                8.2. Cash prizes will be transferred directly to the winner's verified UK bank account. The winner must prove sole or joint beneficiary ownership of the account.
+                8.2. Cash prizes will be transferred directly to the winner&apos;s verified UK bank account. The winner must prove sole or joint beneficiary ownership of the account.
               </p>
               <p>
-                8.3. Physical prizes will be dispatched via tracked courier to the UK address associated with the winner's verified account within 14 days of successful verification.
+                8.3. Physical prizes will be dispatched via tracked courier to the UK address associated with the winner&apos;s verified account within 14 days of successful verification.
               </p>
             </section>
 
